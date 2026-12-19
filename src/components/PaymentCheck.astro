@@ -1,0 +1,50 @@
+<section class="card" id="payment-check" hidden>
+  <h2>3.3% payment calculator</h2>
+  <p>Use this only if your payment statement shows 3.3% withholding. Check the rate with your payer for the payment year. This estimate excludes other deductions and cannot predict a tax refund.</p>
+  <label for="fee"><strong>Gross fee before withholding (KRW)</strong></label>
+  <input id="fee" type="text" inputmode="numeric" autocomplete="off" placeholder="2,000,000" aria-describedby="fee-help" />
+  <p id="fee-help" class="meta">Enter whole won. The calculation runs in your browser and rounds withholding to the nearest won. Your statement may use different rounding.</p>
+  <div role="status">
+    <p id="fee-error" hidden>Enter a positive amount of up to 12 digits in whole won.</p>
+    <dl hidden>
+      <dt>Estimated withholding (3.3%)</dt><dd></dd>
+      <dt>Estimated bank deposit</dt><dd></dd>
+    </dl>
+  </div>
+  <a href="#official-sources">Check the official withholding guidance</a>
+</section>
+<script>
+  const panel = document.querySelector<HTMLElement>('#payment-check');
+  if (panel) {
+    panel.hidden = false;
+    const input = panel.querySelector('input')!;
+    const error = panel.querySelector<HTMLElement>('#fee-error')!;
+    const amounts = panel.querySelector('dl')!;
+    const outputs = amounts.querySelectorAll('dd');
+    const won = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'KRW' });
+    function calculate() {
+      const raw = input.value.trim();
+      const digits = raw.replaceAll(',', '');
+      const gross = Number(digits);
+      const valid = /^(?:\d+|\d{1,3}(?:,\d{3})+)$/.test(raw) && digits.length <= 12 && gross > 0;
+      error.hidden = !raw || valid;
+      input.setAttribute('aria-invalid', String(!error.hidden));
+      amounts.hidden = !valid;
+      if (!valid) return;
+      const withheld = Math.round(gross * 33 / 1000);
+      outputs[0].textContent = won.format(withheld);
+      outputs[1].textContent = won.format(gross - withheld);
+    }
+    input.addEventListener('input', calculate);
+    calculate();
+  }
+</script>
+<style>
+  h2 { margin-top: 0 }
+  dl:not([hidden]) { display: grid; grid-template-columns: 1fr auto; gap: 12px }
+  dd { margin: 0; font-weight: bold; text-align: right }
+  @media (max-width: 520px) {
+    dl:not([hidden]) { display: block }
+    dd { margin-bottom: 12px; text-align: left }
+  }
+</style>

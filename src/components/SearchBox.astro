@@ -1,19 +1,28 @@
 ---
-const { placeholder = 'Search by topic, visa type, or keyword', target = '[data-search-card]' } = Astro.props;
+import type { CollectionEntry } from 'astro:content';
+interface Props {
+  entries: (CollectionEntry<'guides'> | CollectionEntry<'procedures'>)[];
+}
+const { entries } = Astro.props;
 ---
 <div class="card">
-  <label for="site-search"><strong>Search guides</strong></label>
-  <input id="site-search" type="search" placeholder={placeholder} data-search-input />
-  <p class="meta">Try: freelancer, 3.3%, Hometax, year-end settlement, E-2, D-2, tax refund, income certificate, visa extension, flat tax, tax residency.</p>
+  <label for="site-search"><strong>Search guides and procedures</strong></label>
+  <input id="site-search" type="search" placeholder="Try 3.3%, D-2 or income certificate" autocomplete="off" />
+  <div role="status" class="meta" data-count></div>
+  <ul hidden id="matches">
+    {entries.map(({ collection, slug, data }) => (
+      <li data-tags={[data.category, ...data.tags, data.description].join(' ')}>
+        <a href={`/${collection}/${slug}/`}>{data.title}</a>
+      </li>
+    ))}
+  </ul>
 </div>
-<script is:inline define:vars={{ target }}>
-  const input = document.querySelector('[data-search-input]');
-  const cards = Array.from(document.querySelectorAll(target));
-  input?.addEventListener('input', () => {
-    const query = input.value.trim().toLowerCase();
-    cards.forEach((card) => {
-      const text = card.textContent.toLowerCase() + ' ' + (card.dataset.tags || '') + ' ' + (card.dataset.category || '');
-      card.classList.toggle('hidden', Boolean(query) && !text.includes(query));
-    });
-  });
+<style>
+  input { margin: 8px 0 }
+  ul { max-height: 20rem; overflow-y: auto; list-style: none; padding: 0 }
+  a { display: block; padding: 10px 4px; border-top: 1px solid var(--line) }
+</style>
+<script>
+  import { setupSearch } from '../utils/search';
+  setupSearch('#site-search', '#matches li', document.querySelector<HTMLUListElement>('#matches'));
 </script>

@@ -123,3 +123,12 @@ input, select {
   .article table { display: block; min-width: 0; overflow-x: auto; }
   .article th, .article td { min-width: 140px; }
 }
+
+:target { scroll-margin-top: 84px; }
+summary { cursor: pointer; color: var(--primary); font-weight: 650; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+@media (max-width: 720px) {
+  .site-header { position: static; }
+  :target { scroll-margin-top: 12px; }
+  .hero { padding: 32px 0; }
+}

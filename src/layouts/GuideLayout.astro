@@ -1,4 +1,5 @@
 ---
+import PaymentCheck from '../components/PaymentCheck.astro';
 import BaseLayout from './BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import CategoryPill from '../components/CategoryPill.astro';
@@ -11,6 +12,7 @@ import { formatKoreaDate } from '../utils/date';
 
 type Faq = { question: string; answer: string };
 const { entry } = Astro.props as { entry: any };
+const showPaymentCheck = entry.slug === 'freelancer-3-3-tax-refund-korea';
 const url = `/guides/${entry.slug}/`;
 const jsonLd = [
   {
@@ -66,6 +68,7 @@ const jsonLd = [
       <strong>Table of contents</strong>
       <a href="#who-this-guide-is-for">Who this guide is for</a>
       <a href="#quick-answer">Quick answer</a>
+      {showPaymentCheck && <a href="#payment-check">3.3% payment calculator</a>}
       <a href="#key-points">Key points</a>
       <a href="#step-by-step">Detailed explanation</a>
       <a href="#documents">Documents you may need</a>
@@ -80,6 +83,7 @@ const jsonLd = [
       <ul>{entry.data.audience.map((item: string) => <li>{item}</li>)}</ul>
     </section>
     <QuickAnswerBox text={entry.data.quickAnswer} />
+    {showPaymentCheck && <PaymentCheck />}
     <section id="key-points">
       <h2>Key points</h2>
       <ul>{entry.data.keyPoints.map((item: string) => <li>{item}</li>)}</ul>

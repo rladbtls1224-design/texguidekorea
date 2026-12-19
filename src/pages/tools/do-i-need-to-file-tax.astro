@@ -4,14 +4,14 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import OfficialSources from '../../components/OfficialSources.astro';
 import DisclaimerBlock from '../../components/DisclaimerBlock.astro';
 const questions = [
-  'Are you an employee in Korea?',
-  'Did your employer complete year-end settlement?',
-  'Did you receive freelance income with 3.3% tax withheld?',
-  'Did you have income from more than one employer?',
-  'Did you run a business in Korea?',
-  'Do you need tax documents for visa extension?',
-  'Did you have income from outside Korea?',
-  'Are you unsure whether you are a Korean tax resident?'
+  ['Are you an employee in Korea?', 'Review year-end settlement for employees', 'year-end-tax-settlement-foreigners'],
+  ['Did your employer complete year-end settlement?', 'Compare settlement with a separate tax return', 'year-end-settlement-vs-tax-filing-korea'],
+  ['Did you receive freelance income with 3.3% tax withheld?', 'Check the payment and withholding figures', 'freelancer-3-3-tax-refund-korea'],
+  ['Did you have income from more than one employer?', 'Check how different employers reported your income', 'job-change-year-end-settlement-korea-foreigners'],
+  ['Did you run a business in Korea?', 'Review global income tax filing', 'global-income-tax-filing-korea-foreigners'],
+  ['Do you need tax documents for visa extension?', 'Match your visa request to a tax document', 'tax-documents-visa-extension-korea'],
+  ['Did you have income from outside Korea?', 'Review foreign income and residency considerations', 'korea-tax-residency-foreigners'],
+  ['Are you unsure whether you are a Korean tax resident?', 'Read about the 183-day rule and other residency factors', 'korea-tax-residency-183-day-rule']
 ];
 const links = [
   ['Korea Income Tax Filing Guide for Foreigners', '/guides/korea-income-tax-filing-foreigners/'],
@@ -48,13 +48,18 @@ const jsonLd = {
       </ol>
     </section>
     <form class="grid" data-tax-tool>
-      {questions.map((question, index) => (
+      {questions.map(([question], index) => (
         <label class="card"><input type="checkbox" name={`q${index}`} /> {question}</label>
       ))}
+      <button class="button secondary" type="reset">Clear selections</button>
     </form>
-    <section class="summary-box" data-result>
-      <h2>Suggested next step</h2>
-      <p>Select any situation above to see general guidance.</p>
+    <section class="summary-box" data-result aria-live="polite">
+      <h2>Suggested next steps</h2>
+      <p>Select a situation above to see what to read next.</p>
+      <ul hidden>
+        {questions.map(([, title, slug]) => <li hidden><a href={`/guides/${slug}/`}>{title}</a></li>)}
+      </ul>
+      <noscript>Use the related links below or enable JavaScript for matching suggestions.</noscript>
     </section>
     <section class="card">
       <h2>Related links</h2>
@@ -63,22 +68,26 @@ const jsonLd = {
     <OfficialSources sources={officialSources} />
     <DisclaimerBlock />
   </main>
-  <script is:inline>
-    const form = document.querySelector('[data-tax-tool]');
-    const result = document.querySelector('[data-result] p');
-    const messages = {
-      default: 'You may not have enough information yet. Start by checking your income type, whether tax was withheld, and whether you need documents for another purpose.',
-      filing: 'You may need to check whether you should file Global Income Tax in May. Start with the Global Income Tax Guide and Hometax filing procedure.',
-      documents: 'If you need documents for visa extension, banking, employment, or income proof, start with the tax document guide and income certificate procedure.',
-      residency: 'If tax residency or overseas income is unclear, review the tax residency guide and consider asking a qualified tax professional.'
-    };
-    form?.addEventListener('change', () => {
-      const checked = Array.from(form.querySelectorAll('input')).map((input) => input.checked);
-      let message = messages.default;
-      if (checked[2] || checked[3] || checked[4]) message = messages.filing;
-      if (checked[5]) message = messages.documents;
-      if (checked[6] || checked[7]) message = messages.residency;
-      result.textContent = message;
-    });
+  <script>
+    const form = document.querySelector<HTMLFormElement>('[data-tax-tool]')!;
+    const inputs = form.querySelectorAll<HTMLInputElement>('input');
+    const result = document.querySelector<HTMLElement>('[data-result]')!;
+    const rows = result.querySelectorAll('li');
+    function update() {
+      rows.forEach((row, i) => row.hidden = !inputs[i].checked);
+      const selected = !!form.querySelector(':checked');
+      result.querySelector('p')!.hidden = selected;
+      result.querySelector('ul')!.hidden = !selected;
+    }
+    form.addEventListener('change', update);
+    form.addEventListener('reset', () => requestAnimationFrame(update));
+    window.addEventListener('pageshow', update);
+    update();
   </script>
 </BaseLayout>
+<style>
+  label { display: flex; gap: 12px; align-items: center; cursor: pointer }
+  input { width: 20px; min-height: 20px; flex: none; accent-color: var(--primary) }
+  label:has(:checked) { border-color: var(--primary); background: var(--surface-soft) }
+  button { justify-self: start; cursor: pointer }
+</style>

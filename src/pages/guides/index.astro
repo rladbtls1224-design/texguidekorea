@@ -10,33 +10,6 @@ import { isGuidePublic } from '../../data/recommendedGuidePublication';
 
 const guides = (await getCollection('guides', (entry) => isGuidePublic(entry.slug))).sort((a, b) => b.data.updatedDate.valueOf() - a.data.updatedDate.valueOf());
 const categories = [...new Set(guides.map((guide) => guide.data.category))];
-const expandedGuideSlugs = [
-  'why-income-missing-hometax',
-  'korean-visa-types-tax-documents',
-  'korea-tax-refund-e2-teachers',
-  'korea-year-end-settlement-documents-foreign-workers',
-  'certificate-of-income-korea',
-  'korea-33-tax-refund-english-teachers',
-  'd2-student-part-time-work-tax-korea',
-  'f6-visa-income-proof-tax-documents',
-  'korea-tax-residency-183-day-rule',
-  'korea-local-income-tax-foreigners',
-  'pay-korean-tax-from-abroad',
-  'hometax-login-problems-foreigners',
-  'year-end-settlement-vs-tax-filing-korea',
-  'what-is-33-tax-korea',
-  'd4-language-student-tax-korea',
-  'korean-withholding-tax-foreign-freelancers',
-  'withholding-tax-receipt-korea',
-  'korean-tax-documents-visa-extension',
-  'global-income-tax-filing-korea-foreigners',
-  'korean-tax-refund-timeline-foreigners',
-  'hometax-guide-foreigners',
-  'korean-tax-glossary-foreigners'
-];
-const expandedGuides = expandedGuideSlugs
-  .map((slug) => guides.find((guide) => guide.slug === slug))
-  .filter(Boolean);
 const officialSources = [
   { title: 'National Tax Service - English Website', url: 'https://www.nts.go.kr/english/main.do', type: 'official' },
   { title: 'Hometax - Online Tax Filing and Certificates', url: 'https://www.hometax.go.kr/', type: 'official' },
@@ -52,12 +25,14 @@ const jsonLd = {
   ]
 };
 ---
-<BaseLayout title="Korea Tax Guides for Foreigners" description="Browse Korea tax guides for foreign employees, freelancers, students, and expats. Filter by topic, difficulty, and keyword." canonical="/guides/" jsonLd={jsonLd}>
+<BaseLayout title="Korea Tax Guides for Foreigners" description="Browse Korea tax guides for foreign employees, freelancers, students, and expats. Filter by category and keyword." canonical="/guides/" jsonLd={jsonLd}>
   <main class="section container">
     <Breadcrumbs items={[{ label: 'Guides' }]} />
     <p class="eyebrow">Guides</p>
     <h1>Korea Tax Guides for Foreigners</h1>
     <p class="meta">Browse practical guides for income tax filing, year-end settlement, 3.3% freelancer withholding, tax residency, flat tax, and visa documents.</p>
+    <details>
+      <summary>New to Korean taxes? See the suggested reading order and topics</summary>
     <section class="summary-box">
       <h2>Who this section is for</h2>
       <p>Use this guide hub if you are a foreign employee, E-2 teacher, D-2 or D-4 student, freelancer, F-6 resident, or foreign worker trying to understand Korean tax filing, Hometax, refunds, certificates, or visa-related income proof.</p>
@@ -88,22 +63,16 @@ const jsonLd = {
         ))}
       </div>
     </section>
-    <section>
-      <h2>Expanded guides for 2026</h2>
-      <p class="meta">New practical guides for E-2 teachers, D-2 and D-4 students, F-6 visa holders, Hometax users, freelancers, refunds, certificates, and Korean tax terms.</p>
-      <div class="grid cards">
-        {expandedGuides.map((guide) => (
-          <GuideCard entry={guide} />
-        ))}
-      </div>
-    </section>
+    </details>
+    <h2>All guides</h2>
     <div class="filterbar">
-      <input type="search" placeholder="Search guides" data-list-search />
-      <select data-category-filter>
+      <input aria-label="Search guides" type="search" placeholder="Search guides" data-list-search />
+      <select aria-label="Filter by category" data-category-filter>
         <option value="">All categories</option>
         {categories.map((category) => <option value={category}>{category}</option>)}
       </select>
     </div>
+    <p class="meta" role="status" data-count></p>
     <div class="grid cards">
       {guides.map((guide) => (
         <div data-list-card data-category={guide.data.category} data-tags={guide.data.tags.join(' ').toLowerCase()}>
@@ -114,21 +83,8 @@ const jsonLd = {
     <OfficialSources sources={officialSources} />
     <DisclaimerBlock />
   </main>
-  <script is:inline>
-    const search = document.querySelector('[data-list-search]');
-    const category = document.querySelector('[data-category-filter]');
-    const cards = Array.from(document.querySelectorAll('[data-list-card]'));
-    function applyFilters() {
-      const query = search.value.trim().toLowerCase();
-      const selected = category.value;
-      cards.forEach((card) => {
-        const text = card.textContent.toLowerCase() + ' ' + card.dataset.tags;
-        const matchesQuery = !query || text.includes(query);
-        const matchesCategory = !selected || card.dataset.category === selected;
-        card.classList.toggle('hidden', !(matchesQuery && matchesCategory));
-      });
-    }
-    search?.addEventListener('input', applyFilters);
-    category?.addEventListener('change', applyFilters);
+  <script>
+    import { setupSearch } from '../../utils/search';
+    setupSearch('[data-list-search]', '[data-list-card]');
   </script>
 </BaseLayout>
