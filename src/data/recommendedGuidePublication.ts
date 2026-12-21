@@ -1,6 +1,7 @@
 // These guides are intentionally kept out of the public build until released
 // one at a time through `npm run promote:guide -- <number>`.
 export const controlledRecommendedGuideSlugs = [
+  'korea-business-car-expenses-mileage-log-foreigners',
   'korea-business-equipment-depreciation-foreign-freelancers',
   'korea-tax-refund-bank-account-foreigners',
   'korea-childbirth-parental-leave-pay-tax-foreigners',
@@ -62,6 +63,7 @@ export const controlledRecommendedGuideSlugs = [
 
 // The promotion script replaces this list when a numbered guide is released.
 export const publishedRecommendedGuideSlugs: string[] = [
+  'korea-business-car-expenses-mileage-log-foreigners',
   'korea-business-equipment-depreciation-foreign-freelancers',
   'korea-tax-refund-bank-account-foreigners',
   'korea-childbirth-parental-leave-pay-tax-foreigners',
