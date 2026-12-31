@@ -1,9 +1,9 @@
 ---
 title: "Certificate of Income in Korea: What Foreigners Need to Know"
-seoTitle: "Certificate of Income in Korea for Foreigners"
-description: "Learn what a Korean certificate of income is, when foreigners may need it, and how it connects to Hometax, visas, and income proof."
+seoTitle: "Korea Certificate of Income (소득금액증명): How to Get It"
+description: "Find the income year available on Hometax and compare a Korean income certificate with a wage receipt for visa, bank or employment requests."
 pubDate: 2026-07-05
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-08-29
 category: "Tax Documents"
 difficulty: "Beginner"
@@ -31,6 +31,10 @@ sources:
   - {"title":"Government24 – Government Services and Certificates","url":"https://www.gov.kr/","type":"official"}
   - {"title":"National Tax Service – English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
 ---
+
+### Request the certificate in Korean
+
+“소득금액증명은 어느 귀속연도까지 발급 가능한가요?” asks which income years are available. Use the [issuance steps](/procedures/how-to-get-income-certificate/) to obtain the document. For an [E-7 application](/guides/e7-visa-tax-documents-income-proof-korea/), compare the certificate year with the employment dates before explaining a salary difference.
 
 ### What does a certificate of income show?
 

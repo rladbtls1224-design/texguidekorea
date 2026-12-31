@@ -1,8 +1,8 @@
 ---
 title: "Capital Gains Tax on Korean Property for Foreigners"
-seoTitle: "Korean Property Capital Gains Tax for Foreigners"
 thumbnailSuggestion: "Korean apartment sale contract, before-and-after price chart, calculator, and two-month deadline calendar."
-description: "A practical guide to Korean capital gains tax when a foreigner sells Korean property, including residence, basis, deductions, withholding, and deadlines."
+seoTitle: "Selling Property in Korea: Capital Gains Tax for Foreigners"
+description: "Trace the sale price, purchase costs and mortgage payoff on a Korean property sale. Check residency, withholding and filing questions before closing."
 pubDate: 2026-08-02
 updatedDate: 2027-01-01
 lastReviewed: 2026-08-02

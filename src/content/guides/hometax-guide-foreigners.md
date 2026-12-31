@@ -1,6 +1,7 @@
 ---
 title: "Hometax Guide for Foreigners: What You Can Do Online"
-description: "A practical overview of what foreigners can use Hometax for, including filing, certificates, tax payment, refund checks, and records."
+seoTitle: "Hometax Korea in English: Login, Tax Filing and Refunds"
+description: "Find the Korean Hometax service you need with English instructions and Korean search terms for login, income tax filing, certificates and refund checks."
 pubDate: 2026-07-05
 updatedDate: 2027-01-01
 lastReviewed: 2026-07-05
@@ -35,38 +36,17 @@ Hometax is the main online tax portal in Korea. Foreigners may use it for income
 
 The hardest part is often access. If your name, phone, registration details, or authentication method does not match, login can fail.
 
-### Common tasks on Hometax
+### Find the right Hometax service
 
-<table>
-  <thead>
-    <tr>
-      <th>Task</th>
-      <th>Related guide</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Sign up or log in</td>
-      <td>Hometax sign-up guide</td>
-    </tr>
-    <tr>
-      <td>File income tax</td>
-      <td>Hometax filing procedure</td>
-    </tr>
-    <tr>
-      <td>Get income certificate</td>
-      <td>Income certificate procedure</td>
-    </tr>
-    <tr>
-      <td>Check refund</td>
-      <td>Refund status procedure</td>
-    </tr>
-  </tbody>
-</table>
+Start at [Hometax](https://www.hometax.go.kr/). If sign-in fails, check the [login troubleshooting guide](/guides/hometax-login-problems-foreigners/). After signing in, search for the Korean term in the middle column.
 
-### How should foreigners use this guide?
-
-Use this page as a map. Choose the task you need, then follow the more specific procedure. For login issues, read [Hometax Login Problems for Foreigners](/guides/hometax-login-problems-foreigners/).
+| What you need | Search in Korean | English instructions |
+| --- | --- | --- |
+| File a return | 종합소득세 신고 | [File in six steps](/procedures/how-to-file-income-tax-on-hometax/) |
+| Check a payer | 지급명세서 | [Trace missing income](/guides/why-income-missing-hometax/) |
+| Prove income | 소득금액증명 | [Choose the certificate year](/guides/certificate-of-income-korea/) |
+| Find a refund | 국세환급금 | [Check refund status](/procedures/how-to-check-tax-refund-status/) |
+| Change a bank account | 환급계좌개설(변경)신고 | [Update the refund account](/guides/korea-tax-refund-bank-account-foreigners/) |
 
 ### Use the Korean search term that matches your goal
 

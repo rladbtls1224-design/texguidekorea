@@ -1,8 +1,9 @@
 ---
 title: "Do Foreigners Report Overseas Income in Korea?"
-description: "Learn when overseas income may matter for foreigners in Korea, including tax residency, Korean-source income, foreign-source income, and treaty questions."
+seoTitle: "Overseas Income in Korea: What Foreign Residents Should Check"
+description: "Separate overseas salary, client fees and dividends. Map work locations, foreign tax and money transfers before reviewing your Korean tax return."
 pubDate: 2026-07-08
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-08
 category: "Visa & Tax"
 difficulty: "Intermediate"
@@ -35,6 +36,11 @@ sources:
 Foreigners in Korea often ask whether overseas income must be reported in Korea. The answer depends on several facts: whether you are a Korean tax resident, where the income is sourced, whether a treaty applies, whether foreign tax was already paid, and what kind of income it is.
 
 Visa type alone does not answer the question. A student, employee, spouse visa holder, remote worker, or long-term resident may each have different facts. The 183-day rule is also not a complete answer by itself.
+
+### Separate the work date from the transfer date
+A consultant finishes a project in Seoul in November. A foreign client pays into an overseas account in December. In February the consultant transfers that balance to Korea along with a dividend received in January.
+
+Build two rows. For the consulting fee, record the work location, service dates, invoice and customer. For the dividend, keep the [broker voucher and foreign withholding](/guides/interest-dividend-tax-korea-foreigners/). Link both to the February transfer. This lets an adviser consider residence, income source and any relevant remittance rule separately without counting the same cash movement as another job.
 
 ### Separate the income first
 

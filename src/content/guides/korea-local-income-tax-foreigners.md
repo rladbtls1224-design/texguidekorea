@@ -1,6 +1,7 @@
 ---
 title: "Korea Local Income Tax for Foreigners"
-description: "A simple guide to local income tax in Korea for foreigners, including how it relates to national income tax, payment, and records."
+seoTitle: "Korea Local Income Tax: Check Your Wetax Filing and Payment"
+description: "Find the local filing receipt after using Hometax. Compare Wetax records with national tax payments and trace a missing local payment after a move."
 pubDate: 2026-07-05
 updatedDate: 2027-01-01
 lastReviewed: 2026-07-05
@@ -33,6 +34,17 @@ sources:
 Local income tax is connected to income tax, but it can appear separately in notices, payment screens, and certificates. For foreigners, this can be confusing because the main tax filing conversation often focuses on Hometax and the National Tax Service. However, local tax may still need to be checked when paying, confirming status, or preparing documents.
 
 If you are not sure what a notice means, identify the tax type first. A payment amount may relate to national tax, local income tax, or another local tax item.
+
+### When the screen says submitted but the bill remains
+Match the Korean label in the record to the action you took. The national return, local return and money transfer can each have a different reference.
+
+| Record you have | Next check |
+| --- | --- |
+| 종합소득세 신고 접수증 | Look for a separate personal local income tax submission |
+| 개인지방소득세 신고 접수증 | Compare the amount due with the payment history for that period |
+| Bank debit without a matching payment | Ask the municipality to trace the transaction using the payment reference |
+
+For a combined filing session, return to [the local step in the Hometax procedure](/procedures/how-to-file-income-tax-on-hometax/). A new submission could duplicate an existing record, so look up the accepted version first.
 
 ### How should foreigners handle payment checks?
 

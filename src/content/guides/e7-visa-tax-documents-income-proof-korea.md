@@ -1,8 +1,9 @@
 ---
 title: "E-7 Visa Tax Documents and Income Proof in Korea"
-description: "Learn which Korean tax documents E-7 workers may need for visa extension, income proof, Hometax records, and employer paperwork."
+seoTitle: "E-7 Visa Income Proof in Korea: Which Documents to Ask For"
+description: "Match an E-7 document request to an income certificate, wage receipt or employment letter. See how to explain a pay rise or a change of employer."
 pubDate: 2026-07-08
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-08
 category: "Visa & Tax"
 difficulty: "Beginner"
@@ -37,6 +38,11 @@ sources:
 E-7 visa holders are usually tied to specialized employment, so tax documents often start with salary records. But an employment contract, a payslip, and an official tax certificate are not the same document. One proves the job relationship, one shows payment details, and one reflects reported tax records.
 
 If you need documents for visa extension, job change, banking, housing, or income proof, confirm the exact request before issuing anything. The safest question is not "What tax document do foreigners need?" but "Which Korean document name, which year, and which issuer does this office require?"
+
+### Explain a partial year without annualizing it
+An employee starts in October on a ₩3 million monthly base salary. The employment contract quotes ₩36 million per year, but the three base payments total ₩9 million. Write the employment start date next to the first payslip and identify any separate bonus or allowance.
+
+Ask the receiving office whether it needs the contractual annual salary, the amount reported for the last completed income year or recent payroll evidence. If it asks for 소득금액증명, [check the available income year](/guides/certificate-of-income-korea/) before ordering. Keep your annual salary calculation separate from the figure on the issued certificate.
 
 ### Common documents for E-7 workers
 

@@ -1,8 +1,9 @@
 ---
 title: "Korea Tax Residency Rules for Foreigners"
-description: "A cautious overview of Korean tax residency for foreigners, including stay period, living base, income source, and treaty questions."
+seoTitle: "Korea Tax Residency for Foreigners: Beyond the 183-Day Rule"
+description: "Check how time in Korea, your home, work and family ties affect tax residency. Build a dated record for a move or a year split between countries."
 pubDate: 2026-07-04
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-05
 category: "Visa & Tax"
 difficulty: "Intermediate"
@@ -28,6 +29,10 @@ sources:
   - {"title":"National Tax Service – English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
   - {"title":"Korean Law Information Center – Korean Laws and Regulations","url":"https://www.law.go.kr/","type":"official"}
 ---
+
+### Connect your timeline to your income
+
+Mark a change of home, a change of workplace and the first payment after the move on the same calendar. For [overseas income](/guides/overseas-income-tax-korea-foreigners/), add where you performed the work. If you plan to leave, [save your records before departure](/guides/leaving-korea-tax-checklist-foreigners/) while your Korean phone and accounts still work.
 
 ### Why tax residency matters
 

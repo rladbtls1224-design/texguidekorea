@@ -1,6 +1,7 @@
 ---
 title: "Korean Tax Notices and Letters for Foreigners"
-description: "How foreigners should read and respond to Korean tax notices, payment letters, refund notices, or correction requests."
+seoTitle: "Korean Tax Notices Explained: What to Check Before Paying"
+description: "Read the Korean labels on a tax letter, identify the deadline and tell a request for evidence from a payment notice. Includes questions to ask the office."
 pubDate: 2026-07-18
 updatedDate: 2027-01-01
 lastReviewed: 2026-07-18
@@ -33,6 +34,17 @@ sources:
 ### Verify before paying
 
 A real tax notice should be checked through official channels. Be careful with payment links, messages, or requests that do not match your records.
+
+### Ask the issuing office to identify the action
+Use the number listed in the official directory of the issuing office. Have the tax year and document heading ready. These questions help you record the answer in the same terms as the notice.
+
+| Ask in Korean | What to write down |
+| --- | --- |
+| 자료를 제출해야 하나요, 납부해야 하나요? | Whether the office needs evidence, payment or both |
+| 제출 기한과 납부 기한이 각각 언제인가요? | Each deadline separately |
+| 어디에서 접수 여부를 확인할 수 있나요? | Where you can confirm receipt |
+
+If the notice refers to 지방소득세, [match the local reference](/guides/korea-local-income-tax-foreigners/) before searching for it among national payments.
 
 ### Read the key fields
 

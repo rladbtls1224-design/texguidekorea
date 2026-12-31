@@ -1,8 +1,8 @@
 ---
 title: "Korea Tax-Free Shopping and Airport VAT Refund Guide"
-seoTitle: "Korea Tax-Free Shopping and Airport VAT Refund Guide"
 thumbnailSuggestion: "16:9 editorial travel sequence showing a Korean store receipt moving through passport eligibility, customs validation, airport kiosk, and card or cash refund; navy, teal, and bright red wayfinding accents; no retailer or refund-company logos, dense text, or cash piles."
-description: "A practical guide to Korea's immediate and general tourist tax refunds, including eligible purchases, receipts, customs validation, airport kiosks, and common failures."
+seoTitle: "Korea VAT Refund for Tourists: Shop and Airport Steps"
+description: "Check whether you already received a tax refund at the store, which receipts to keep and when to show purchases at the airport before departure."
 pubDate: 2026-09-25
 updatedDate: 2027-01-01
 lastReviewed: 2026-09-25

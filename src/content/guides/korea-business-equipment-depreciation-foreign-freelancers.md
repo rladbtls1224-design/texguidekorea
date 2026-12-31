@@ -1,11 +1,11 @@
 ---
 {
   "title": "Business Equipment Depreciation in Korea for Foreign Freelancers",
-  "seoTitle": "Korea Equipment Depreciation for Foreign Freelancers",
+  "seoTitle": "Equipment Depreciation in Korea: A Freelancer’s Asset Log",
   "thumbnailSuggestion": "1200x630 navy and teal editorial illustration showing a laptop and camera beside a multi-year asset ledger. Headline EQUIPMENT TAX.",
-  "description": "Learn when Korean freelancers can expense equipment immediately, how to record depreciation, and what to keep when an asset is sold.",
+  "description": "Track equipment purchases, business use, upgrades and disposal in Korea. See a sample asset record and compare expensing with depreciation.",
   "pubDate": "2026-12-04",
-  "updatedDate": "2026-12-31",
+  "updatedDate": "2027-01-01",
   "lastReviewed": "2026-12-04",
   "category": "Income Tax",
   "difficulty": "Intermediate",
@@ -116,6 +116,18 @@ Start with what you bought, when it went into business use and how you file. A r
 | Personal computer or peripherals | Check the listed-asset rule and the expense entry in the first business-use year |
 | Other durable equipment | Confirm the asset class, tax method and useful life |
 | Repair or upgrade | Check whether it restores normal function or adds value or useful life |
+
+### A sample asset record for a laptop replacement
+A designer pays ₩2.4 million for a laptop and ₩240,000 for a separate support subscription. The old device stays in use for two weeks while files move across.
+
+| Asset register field | Example entry |
+| --- | --- |
+| New device | Laptop B, vendor invoice 42, ₩2.4 million |
+| Available for work | March 16, first client project on March 18 |
+| Separate service | Annual support, ₩240,000, agreement attached |
+| Old device | Laptop A, transferred to buyer March 30, receipt attached |
+
+Use the two identifiers to track the overlap. Keep the purchase date and first use date separate. If your register also covers a vehicle, follow the [business car rules](/guides/korea-business-car-expenses-mileage-log-foreigners/) before applying the equipment calculation.
 
 ### When can you expense equipment immediately?
 

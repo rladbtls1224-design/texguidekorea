@@ -1,11 +1,11 @@
 ---
 {
   "title": "How to Register or Change a Korean Tax Refund Bank Account",
-  "seoTitle": "Korea Tax Refund Bank Account: Register or Change It",
+  "seoTitle": "Korea Tax Refund Bank Account: How to Update It on Hometax",
   "thumbnailSuggestion": "1200x630 navy and teal editorial illustration: a refund notice connected to a bank-account confirmation card. Headline REFUND ACCOUNT. No government seals, real personal details or guaranteed payment claims.",
-  "description": "Register or change a Korean national tax refund account, check account ownership and payment status, and distinguish employer and local-tax refunds.",
+  "description": "Find the Korean account registration service for national tax refunds. Check what to do if the old account closed or a transfer was already sent.",
   "pubDate": "2026-10-30",
-  "updatedDate": "2026-12-31",
+  "updatedDate": "2027-01-01",
   "lastReviewed": "2026-10-30",
   "category": "Hometax Guides",
   "difficulty": "Beginner",
@@ -138,6 +138,17 @@ Before changing bank details, find the tax year, tax type, payer and payment sta
 | Local income-tax refund | Local authority or Wetax |
 
 The [NTS's 2026 payroll-refund guidance](https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2307&nttSn=1349564) explains that employers may settle refunds through withholding adjustments or their own funds, so employees' actual receipt dates can vary. Special cases involving qualifying failed or closed employers have a separate direct-refund application. Changing an ordinary Hometax account is not a substitute for that application.
+
+### What to ask when the refund and account records disagree
+A successful account change and a successful payment have different timestamps. Compare the filing receipt, the account change confirmation and the refund status before contacting the office.
+
+| What you see | Question for the issuing office |
+| --- | --- |
+| New account accepted, payment pending | Which account is assigned to this payment? |
+| Payment sent before the change | Has the bank returned the transfer? |
+| National refund received, local amount missing | Which municipality is handling the [local refund](/guides/korea-local-income-tax-foreigners/)? |
+
+For a payment already sent, ask “환급금이 이전 계좌로 지급되었나요? 반송 여부를 확인할 수 있나요?” This asks whether the old account received the payment and whether the transfer came back. Keep account numbers out of public messages.
 
 ### Where do I register or change the account?
 

@@ -1,9 +1,9 @@
 ---
 {
   "title": "How to File Income Tax on Hometax as a Foreigner",
-  "description": "Choose the correct Korean income-tax filing route, reconcile records, save the national return receipt, and check the separate local-tax submission.",
+  "description": "File a Korean income tax return on Hometax in six steps. Match payer records, save the submission receipt and check your local tax filing on Wetax.",
   "pubDate": "2026-07-04",
-  "updatedDate": "2026-10-27",
+  "updatedDate": "2027-01-01",
   "lastReviewed": "2026-10-27",
   "category": "Hometax Guides",
   "tags": [
@@ -122,9 +122,14 @@
       "url": "https://www.seoul.go.kr/news/news_report.do?nttNo=458228",
       "type": "official"
     }
-  ]
+  ],
+  "seoTitle": "How to File Income Tax in Korea on Hometax: 6 Steps"
 }
 ---
+
+### Where to start if the return is already partly filled
+
+If the income list looks incomplete, [check the payer's submission](/guides/why-income-missing-hometax/). If two jobs appear on one wage receipt, [reconcile the workplace totals](/guides/global-income-tax-filing-korea-foreigners/) before adding a former employer. After filing, save the national receipt and [confirm the local filing](/guides/korea-local-income-tax-foreigners/) separately.
 
 ### Choose the return before entering figures
 

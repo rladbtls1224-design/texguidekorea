@@ -1,8 +1,8 @@
 ---
 title: "Korea Social Security Agreements for Foreign Workers"
-seoTitle: "Korea Social Security Agreements for Foreign Workers"
 thumbnailSuggestion: "16:9 editorial worker assigned between Korea and another country with two pension systems, one certificate of coverage, and a barrier preventing duplicate contributions; navy and teal with one amber document accent; no flags, government logos, or tiny text."
-description: "How foreign workers should use Korea's social security agreements, certificates of coverage, and totalization rules without confusing pension contributions with income tax."
+seoTitle: "Korea Social Security Agreements: Pension Coverage Abroad"
+description: "Check pension coverage during a posting in Korea. Compare contribution records, certificate dates and next steps if two countries deduct contributions."
 pubDate: 2026-09-22
 updatedDate: 2027-01-01
 lastReviewed: 2026-09-22
@@ -27,6 +27,10 @@ sources:
   - { title: "National Pension Service - Social Security Agreement Country Guide", url: "https://www.nps.or.kr/eng/soclsecuagre/ctrtcny/getOHAI0025M0.do?div=03&menuId=MN24001394", type: "official" }
   - { title: "National Pension Service - Certificate of Coverage Verification", url: "https://www.nps.or.kr/eng/soclsecuagre/authVrfy/getOHAI0068M0.do", type: "official" }
 ---
+
+### Read the payroll line first
+
+Match the contribution on each payslip with the scheme named on your certificate. Use the [Korean payroll label table](/guides/korean-tax-vs-pension-health-insurance-foreigners/) if you need to separate pension from health insurance and income tax.
 
 ### Identify the agreement and worker category
 

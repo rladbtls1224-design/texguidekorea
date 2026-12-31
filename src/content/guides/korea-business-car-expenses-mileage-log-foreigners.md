@@ -1,11 +1,11 @@
 ---
 {
   "title": "Business Car Expenses in Korea: Mileage Logs for Foreign Business Owners",
-  "seoTitle": "Korea Business Car Expenses and Mileage Log Guide",
+  "seoTitle": "Korea Business Car Expenses: Mileage Log and Cost Checks",
   "thumbnailSuggestion": "1200x630 navy and teal editorial illustration showing a passenger car and a mileage log with separate business and personal distances. Headline BUSINESS CAR LOG.",
-  "description": "Learn how Korean sole proprietors document business-car mileage, check dedicated insurance, and apply passenger-car income-tax and VAT rules.",
+  "description": "Use a worked mileage log to separate business and private driving in Korea. Check insurance, vehicle costs and depreciation records for each car.",
   "pubDate": "2026-12-21",
-  "updatedDate": "2026-12-31",
+  "updatedDate": "2027-01-01",
   "lastReviewed": "2026-12-21",
   "category": "Income Tax",
   "difficulty": "Intermediate",
@@ -100,6 +100,17 @@
 ### Check the owner and vehicle first
 
 This guide covers Korean individual business income. The special rule applies when you are required to keep double-entry books and use an owned or rented passenger car covered by Article 33-2. Identify the vehicle's statutory classification and check any direct-use exception for your industry. A passenger car used for client visits can still fall within the rules. [Income Tax Act Article 33-2](https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1026638897).
+
+### Check a mileage log against the odometer
+Here is a one-day example for one vehicle. Add the vehicle, date and driver to your own record. The example checks the arithmetic before any tax limits or eligibility tests.
+
+| Trip | Odometer in km | Business km |
+| --- | --- | --- |
+| Office to customer | 12,100 to 12,118 | 18 |
+| Customer to office | 12,118 to 12,136 | 18 |
+| Personal trip | 12,136 to 12,145 | 0 |
+
+The odometer moved 45 km. The log explains 36 business km and 9 private km. That day's business share is 80%. For a longer period divide the combined business distance by the total distance. Averaging daily percentages would give a short day the same weight as a long one.
 
 ### Keep one mileage log per car
 

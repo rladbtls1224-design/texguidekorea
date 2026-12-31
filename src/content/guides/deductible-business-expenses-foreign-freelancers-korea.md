@@ -39,6 +39,8 @@ For each cost, write down how it helped produce or maintain business income. Com
 
 ### Handle mixed use consistently
 
+A business trip and a new computer require different records. Compare the [one-day vehicle log](/guides/korea-business-car-expenses-mileage-log-foreigners/) with the [laptop replacement example](/guides/korea-business-equipment-depreciation-foreign-freelancers/) before allocating a shared cost.
+
 Phone, internet, workspace, vehicle, and travel costs can include personal use. Use a reasonable and documented business allocation rather than claiming 100% by default. Apply the same method consistently.
 
 ### Match the filing method

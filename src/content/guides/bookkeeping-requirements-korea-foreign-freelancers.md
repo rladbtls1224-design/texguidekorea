@@ -34,6 +34,8 @@ Each month, record invoices and platform sales, reconcile bank deposits, classif
 
 ### Separate business from personal use
 
+For travel, [compare the mileage log with the odometer](/guides/korea-business-car-expenses-mileage-log-foreigners/). For a laptop or other long-lived purchase, [create an equipment record](/guides/korea-business-equipment-depreciation-foreign-freelancers/) that keeps the purchase and disposal dates together.
+
 Use dedicated accounts and cards where practical. For mixed costs such as phone, home office, vehicle, or travel, document a reasonable business allocation and purpose.
 
 ### Match the tax method

@@ -1,6 +1,7 @@
 ---
 title: "Korean Tax Refund Timeline for Foreigners"
-description: "A cautious overview of Korean tax refund timing for foreigners after year-end settlement, Hometax filing, or 3.3% withholding review."
+seoTitle: "When Will My Korean Tax Refund Arrive? A Tracking Guide"
+description: "Follow the right timeline for a payroll settlement, a personal tax return or a local refund. See which record to check before contacting your bank."
 pubDate: 2026-07-05
 updatedDate: 2027-01-01
 lastReviewed: 2026-07-05
@@ -28,6 +29,10 @@ sources:
   - {"title":"National Tax Service – English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
   - {"title":"Hometax – Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
 ---
+
+### Match your starting date to the right record
+
+For a school or employer refund, start with the payroll adjustment date. For an individual tax return, start with the [accepted filing and refund status](/procedures/how-to-check-tax-refund-status/). If a transfer already left the office, [check the bank account and return status](/guides/korea-tax-refund-bank-account-foreigners/) before asking for another payment.
 
 ### Why refund timing varies
 

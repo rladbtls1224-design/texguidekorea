@@ -1,9 +1,9 @@
 ---
 title: "Global Income Tax Filing: Preparation and Submission Checklist"
-seoTitle: "Global Income Tax Filing in Korea: Preparation Checklist"
-description: "Prepare a Korean comprehensive income tax return by reconciling payer records, income and expenses, tax already paid, national and local submissions, and receipts."
+seoTitle: "Korea Global Income Tax Return: A Filing Checklist"
+description: "Reconcile wages, freelance fees and withholding before filing Korea’s global income tax return. Check both national and local receipts after submission."
 pubDate: 2026-07-05
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-10-26
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -37,6 +37,17 @@ sources:
 This page focuses on **preparing and closing a return**. If you are still deciding whether employer settlement was enough, start with the [filing-obligation guide](/guides/korea-income-tax-filing-foreigners/). If you need help locating filing screens, use the [Hometax procedure](/procedures/how-to-file-income-tax-on-hometax/).
 
 The name "Global Income Tax" is commonly used for 종합소득세, comprehensive income tax. Do not use that English name to decide whether every foreign income item belongs in your return. Resolve the income scope before preparing the calculation.
+
+### Try a three-payer reconciliation before opening Hometax
+A developer has a combined wage receipt listing ₩32 million from two employers, plus a ₩2 million freelance statement. The former employer also supplied a separate ₩12 million receipt. Check the workplace breakdown before entering a figure.
+
+| Record | Amount to reconcile | How to handle the overlap |
+| --- | --- | --- |
+| Former employer | ₩12 million | Match to the former workplace line on the combined receipt |
+| Current employer | ₩20 million | Confirm the two wage lines add up to ₩32 million |
+| Freelance client | ₩2 million | Match the gross fee and withholding to the client statement |
+
+The gross records add up to ₩34 million before expenses or deductions. Adding the earlier receipt again produces ₩46 million. Neither figure tells you the final tax. If a row is missing, [trace the payer record](/guides/why-income-missing-hometax/) before using the [six filing steps](/procedures/how-to-file-income-tax-on-hometax/).
 
 ### 1. Set the income year and filing route
 

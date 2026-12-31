@@ -1,8 +1,8 @@
 ---
 title: "Medical Expense Tax Credit in Korea for Foreign Workers"
-seoTitle: "Korea Medical Expense Tax Credit for Foreigners"
 thumbnailSuggestion: "Hospital receipt, pharmacy bag, calculator, and year-end settlement checklist in a clean navy and teal editorial style."
-description: "A practical guide to Korea's medical expense tax credit for foreign employees, including eligible family costs, missing Hometax data, thresholds, and records."
+seoTitle: "Korea Medical Expense Tax Credit: Check Your Receipts"
+description: "Compare hospital bills, insurance reimbursements and Hometax records for Korean year-end settlement. See how to reconcile a family bill paid by two people."
 pubDate: 2026-08-03
 updatedDate: 2027-01-01
 lastReviewed: 2026-08-03
@@ -30,6 +30,11 @@ sources:
 ### Check the tax method first
 
 Ordinary income deductions and credits are generally relevant when the employee uses progressive taxation. A worker choosing the special foreign-worker flat tax should compare the full result because that method normally replaces ordinary deductions and credits.
+
+### Which medical receipt should you send to payroll?
+A clinic charges ₩240,000 in December, refunds ₩40,000 after correcting the bill and issues a replacement receipt. Your annual summary still shows the first charge. Keep both receipts, match their transaction references and ask the clinic whether the replacement went to the reporting service. Flag the ₩40,000 discrepancy for payroll.
+
+If an insurer later reimburses ₩80,000, the household has spent ₩120,000 in cash. That is a reconciliation figure. Payroll still needs to check the patient, claimant and eligible expenses. Use the [year-end document planner](/tools/year-end-documents/) to keep the corrected receipt with your other outstanding items.
 
 ### Match the patient and payment
 

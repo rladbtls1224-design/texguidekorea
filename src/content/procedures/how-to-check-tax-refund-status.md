@@ -1,9 +1,9 @@
 ---
 {
   "title": "How to Check Your Korean Tax Refund Status",
-  "description": "Trace a Korean tax refund from return result to official payment record, distinguish national and local refunds, and prepare a useful status enquiry.",
+  "description": "Track a Korean income tax refund from your return to your bank. Check Hometax and local tax records and find out who to contact if the deposit is missing.",
   "pubDate": "2026-07-04",
-  "updatedDate": "2026-10-27",
+  "updatedDate": "2027-01-01",
   "lastReviewed": "2026-10-27",
   "category": "Hometax Guides",
   "tags": [
@@ -114,9 +114,16 @@
       "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=238910&mi=40296",
       "type": "official"
     }
-  ]
+  ],
+  "seoTitle": "How to Check Your Korean Tax Refund Status on Hometax"
 }
 ---
+
+### Which refund are you waiting for?
+
+- **Personal income tax:** use the return reference and the steps above. If the office sent the money to a closed account, [trace the refund account change](/guides/korea-tax-refund-bank-account-foreigners/).
+- **Employer settlement:** [check the payroll timeline](/guides/korean-tax-refund-timeline-foreigners/) and ask which payslip includes the adjustment.
+- **Tourist purchase:** use the [VAT refund slip and airport instructions](/guides/korea-tax-free-shopping-airport-vat-refund/). The operator printed on the receipt can trace the purchase.
 
 ### Build a three-record trail
 

@@ -32,7 +32,30 @@ const jsonLd = {
     <h1>Korea Tax Guides for Foreigners</h1>
     <p class="meta">Browse practical guides for income tax filing, year-end settlement, 3.3% freelancer withholding, tax residency, flat tax, and visa documents.</p>
     <details>
-      <summary>New to Korean taxes? See the suggested reading order and topics</summary>
+      <summary>Browse by task or see the suggested reading order</summary>
+    <nav class="shortcuts" aria-label="Guides by task">
+      <h2>Start with your records</h2>
+      <div class="grid cards">
+        <div class="card">
+          <h3>Filing and payment</h3>
+          <a href="/guides/global-income-tax-filing-korea-foreigners/">Match income from several payers</a>
+          <a href="/guides/korea-local-income-tax-foreigners/">Check a local payment</a>
+          <a href="/guides/korean-tax-notices-letters-foreigners/">Read a tax notice</a>
+        </div>
+        <div class="card">
+          <h3>Work and residence</h3>
+          <a href="/guides/korean-visa-types-tax-documents/">Choose visa documents</a>
+          <a href="/guides/medical-expense-tax-credit-korea-foreigners/">Reconcile medical bills</a>
+          <a href="/guides/leaving-korea-tax-checklist-foreigners/">Prepare to leave Korea</a>
+        </div>
+        <div class="card">
+          <h3>Business and investments</h3>
+          <a href="/guides/korea-business-car-expenses-mileage-log-foreigners/">Log business mileage</a>
+          <a href="/guides/korea-business-equipment-depreciation-foreign-freelancers/">Track equipment purchases</a>
+          <a href="/guides/interest-dividend-tax-korea-foreigners/">Check a dividend voucher</a>
+        </div>
+      </div>
+    </nav>
     <section class="summary-box">
       <h2>Who this section is for</h2>
       <p>Use this guide hub if you are a foreign employee, E-2 teacher, D-2 or D-4 student, freelancer, F-6 resident, or foreign worker trying to understand Korean tax filing, Hometax, refunds, certificates, or visa-related income proof.</p>
@@ -88,3 +111,8 @@ const jsonLd = {
     setupSearch('[data-list-search]', '[data-list-card]');
   </script>
 </BaseLayout>
+<style>
+  .shortcuts { margin: 1.5rem 0 }
+  .shortcuts h3 { margin: 0 0 .5rem }
+  .shortcuts a { display: block; padding: .45rem 0 }
+</style>

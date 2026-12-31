@@ -39,6 +39,7 @@ const guideSchema = z.object({
 });
 
 const procedureSchema = z.object({
+  seoTitle: z.string().max(65).optional(),
   title: z.string(),
   description: z.string(),
   pubDate: z.coerce.date(),

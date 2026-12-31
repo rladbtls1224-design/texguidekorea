@@ -1,8 +1,9 @@
 ---
 title: "Leaving Korea Tax Checklist for Foreigners"
-description: "Before leaving Korea, check tax filing, refunds, Hometax access, payment records, pension, health insurance, and documents you may need later."
+seoTitle: "Leaving Korea: Tax, Payroll and Refund Checklist"
+description: "Before cancelling your phone or closing a bank account, collect final wage records, check Hometax access and arrange how to trace a refund from abroad."
 pubDate: 2026-07-08
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-08
 category: "Tax Documents"
 difficulty: "Beginner"
@@ -37,6 +38,14 @@ sources:
 Leaving Korea can make simple tax tasks harder. You may lose access to Korean phone verification, close a bank account, change address, or lose contact with an employer or payer. Hometax may still be available, but practical access can become more difficult from abroad.
 
 Before you leave, spend time checking tax records, refund status, payment history, and documents you may need later. This is especially important if you had freelance income, multiple employers, 3.3% withholding, unpaid tax notices, or a visa process that may require Korean income proof in the future.
+
+### What to do before giving up your Korean phone number
+Test the tasks you may need abroad while your existing authentication method still works.
+
+1. Sign in from the device you will take with you. Open a prior filing receipt and save a private copy.
+2. Ask payroll where it will deliver corrected wage records. Agree on a secure method if your company email will close.
+3. Compare any pending refund with the [registered bank account](/guides/korea-tax-refund-bank-account-foreigners/). Ask the bank about overseas access before deciding when to close the account.
+4. Confirm how the office will send a [notice requiring a response](/guides/korean-tax-notices-letters-foreigners/). Keep the contact method with your departure records.
 
 ### Departure tax checklist
 

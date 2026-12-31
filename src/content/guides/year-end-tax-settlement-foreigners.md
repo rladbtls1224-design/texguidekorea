@@ -2,7 +2,7 @@
 title: "Year-End Tax Settlement in Korea for Foreign Workers"
 description: "A practical overview of Korea year-end tax settlement for foreign employees, including employer roles, documents, and separate filing checks."
 pubDate: 2026-07-04
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-10-26
 category: "Year-End Settlement"
 difficulty: "Beginner"
@@ -35,6 +35,8 @@ Year-end tax settlement is the annual process where an employer reviews salary i
 The process can feel automatic, but it still depends on correct records. Your employer may ask for forms, certificates, or confirmation of personal information. If you had only one salary job and no unusual income, the employer process may be enough. If you had multiple employers, freelance income, business income, or overseas income, you should review whether separate filing is needed.
 
 ### What documents are usually involved?
+
+If the annual summary differs from a hospital receipt, [reconcile medical expenses and reimbursements](/guides/medical-expense-tax-credit-korea-foreigners/) before sending both versions to payroll. Use the [payslip label table](/guides/korean-tax-vs-pension-health-insurance-foreigners/) to separate insurance adjustments from tax.
 
 Your employer may provide instructions and deadlines. You may need identity details, proof of income from a previous employer, or deduction-related documents if you are claiming items allowed under current rules. Foreigners should avoid guessing about deductions. Rules may change, and some items may require specific Korean documents or eligibility.
 

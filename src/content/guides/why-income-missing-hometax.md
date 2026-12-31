@@ -1,8 +1,9 @@
 ---
 title: "Why Is My Income Missing on Hometax?"
-description: "Common reasons your Korean income does not appear on Hometax, what foreigners should check, and when to ask an employer, payer, or tax office for help."
+seoTitle: "Income Missing on Hometax? Check These Payer Records"
+description: "Trace a missing salary or freelance payment in Hometax using the income year, payer name and statement type. Includes a Korean message for your payer."
 pubDate: 2026-07-07
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-07
 category: "Hometax Guides"
 difficulty: "Beginner"
@@ -35,6 +36,13 @@ sources:
 If your income is missing on Hometax, the most important point is simple: Hometax is not a complete copy of your bank account. It mainly reflects records reported to the National Tax Service. If a payer has not reported the income, reported it late, reported it with different identity details, or reported it under a category you are not checking, the income may look missing even though you were paid.
 
 This matters before a May global income tax return, a refund claim, or a visa document request. If Hometax shows lower income than you actually earned, your filing, refund estimate, or certificate of income may also look wrong.
+
+### Request a correction without sending your ID by email
+Try this short message to the payer. Replace the words in brackets with the income year and payment month.
+
+> [귀속연도]년 [지급월]월 지급분의 소득 구분, 지급명세서 제출일과 지급자 명칭을 확인해 주실 수 있나요? 수정 제출하셨다면 수정일도 알려 주세요.
+
+It asks for the income category, submission date, payer name and any correction date. For a payment made in January for December work, ask which year the statement covers. Compare that reply with your [filing worksheet](/guides/global-income-tax-filing-korea-foreigners/). If the payer confirms a correction, identify the replacement record before adding another income line.
 
 ### Common reasons your income is not showing
 

@@ -1,8 +1,9 @@
 ---
 title: "Korean Visa Types: Tax Filing, Income Proof, and Hometax Documents"
-description: "Learn how Korean visa types such as E-2, D-2, D-4, F-6, F-2, F-5 and E-7 may relate to tax filing, income proof, Hometax certificates, and visa extension documents."
+seoTitle: "Korea Visa Income Documents: A Guide by Visa Type"
+description: "Compare tax records for employees, students and families in Korea. Match the wording on your visa checklist to the right Korean certificate."
 pubDate: 2026-07-06
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-06
 category: "Visa & Tax"
 difficulty: "Beginner"
@@ -38,6 +39,18 @@ sources:
 Foreigners in Korea often hear that tax documents are needed because of a visa. That can be true, but it is not the whole picture. A visa type may explain why an office asks for income proof, while the actual tax document depends on what income was reported, which year is being checked, and what the official checklist says.
 
 For example, an employee, student with part-time income, spouse visa holder, long-term resident, permanent resident applicant, or specialized worker may all face different document requests. The safest starting point is to separate two questions: "Do I have a tax filing or reporting issue?" and "What document is the office asking for?"
+
+### Turn a visa document request into an order list
+When the English translation says “tax proof,” copy the Korean wording from the checklist. One applicant may need more than one document.
+
+| Wording on the request | Question to resolve |
+| --- | --- |
+| 소득금액증명 | Which [income year](/guides/certificate-of-income-korea/) and whose certificate? |
+| 근로소득 원천징수영수증 | Which employer, and should it include a previous job? |
+| 납세증명서 | Is a separate local certificate also requested? |
+| 재직증명서 | Does the office want a current employer letter showing a start date? |
+
+For a change of sponsor or a midyear hire, compare the [E-7 partial-year example](/guides/e7-visa-tax-documents-income-proof-korea/) before explaining a difference between annual salary and reported income.
 
 ### Common visa situations and tax document questions
 

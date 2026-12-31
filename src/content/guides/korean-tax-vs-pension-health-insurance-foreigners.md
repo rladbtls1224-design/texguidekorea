@@ -1,8 +1,9 @@
 ---
 title: "Korean Tax vs National Pension and Health Insurance for Foreigners"
-description: "Understand the difference between income tax, local income tax, national pension, and health insurance deductions on Korean payslips."
+seoTitle: "Korean Payslip Guide: Tax, Pension and Health Insurance"
+description: "Read Korean payroll deductions line by line. Work out whether a change in take-home pay came from tax, health insurance or pension contributions."
 pubDate: 2026-07-08
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-08
 category: "Income Tax"
 difficulty: "Beginner"
@@ -37,6 +38,16 @@ sources:
 Foreign workers in Korea often look at a payslip and see several deductions: income tax, local income tax, national pension, health insurance, employment insurance, or other items. It is easy to call all of them "tax," but they are not the same.
 
 This distinction matters when you ask about refunds, certificates, year-end settlement, or take-home pay. Hometax is mainly a tax system. Pension and health insurance have their own systems and offices.
+
+### Translate the deduction column on your payslip
+| Korean label | What to compare | Who can explain a mismatch |
+| --- | --- | --- |
+| 소득세 | Income tax on the wage statement | Payroll |
+| 지방소득세 | Local income tax for the same pay period | Payroll, then the [local tax office](/guides/korea-local-income-tax-foreigners/) if needed |
+| 국민연금 | Pension contributions and covered months | Employer or pension service |
+| 건강보험 | Health insurance premiums and adjustments | Employer or insurer |
+
+A company posting you across borders may show contributions in two countries. Check your [certificate of coverage dates](/guides/korea-social-security-agreements-foreign-workers/) before treating either deduction as refundable income tax.
 
 ### Common deductions on Korean payslips
 
