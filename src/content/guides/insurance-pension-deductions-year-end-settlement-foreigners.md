@@ -2,7 +2,7 @@
 title: "Insurance and Pension Deductions in Korea for Foreign Workers"
 description: "How foreign workers should understand insurance, pension, and deduction records during Korean year-end settlement."
 pubDate: 2026-07-16
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-16
 category: "Year-End Settlement"
 difficulty: "Beginner"
@@ -50,6 +50,14 @@ Keep tax, pension, and insurance records in separate folders. Each system has di
 | 국민연금 | Compare the employee’s pension deductions with the contribution statement and investigate missing employment months. |
 | 건강보험 | Find annual reconciliation amounts and check which payroll period absorbed the adjustment. |
 | Private policy | Identify the policyholder, insured person and premium payer before checking a separate insurance credit. Avoid grouping it with payroll contributions. |
+
+### Reconstruct a deduction after unpaid leave
+
+An employee takes two months of unpaid leave and returns to a payslip with a large health insurance deduction. Ask payroll for the months covered by the charge and the split between ordinary premiums and any catch-up amount. On a worksheet, use one column for the month covered and another for the month when money actually came out of salary.
+
+Next compare the annual contribution record with the total employee amounts on the payslips. If an amount appears in both places, mark the two entries as matched. If a later refund appears, link it to the original charge and ask which annual record reflects the adjustment. This makes it easier to explain the difference without counting one contribution twice.
+
+Compare the [worked payslip example](/guides/korean-tax-vs-pension-health-insurance-foreigners/) if your net pay falls in a month when your income tax deduction also falls.
 
 ### Reconcile an insurance adjustment
 

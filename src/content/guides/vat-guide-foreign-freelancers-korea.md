@@ -2,7 +2,7 @@
 title: "VAT Guide for Foreign Freelancers in Korea"
 description: "A cautious introduction to Korean VAT questions for foreign freelancers, contractors, creators, and small business owners."
 pubDate: 2026-07-17
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-17
 category: "3.3% Freelancer Tax"
 difficulty: "Intermediate"
@@ -48,6 +48,12 @@ Separate invoices, receipts, expenses, and payment confirmations. Clean records 
 | What did you supply? | Describe the service or product and keep a sample deliverable. Ask which VAT category covers that specific supply. |
 | Who received it? | Record the contracting party, where the service was used and how payment arrived. An overseas billing address alone leaves these questions open. |
 | What document is required? | Confirm the registration type and requested receipt or invoice before promising a tax invoice. Keep evidence of payment separately. |
+
+### Calculate the cash effect of two price agreements
+
+Assume the supplier and customer have confirmed that an ordinary 10% VAT rate applies to this particular service. A quote of ₩1,000,000 plus VAT produces a bill of ₩1,100,000. If the client’s maximum total is ₩1,000,000 including VAT, dividing the total by 1.10 gives a service price of about ₩909,091 before rounding adjustments. The remaining amount is about ₩90,909.
+
+Check the actual invoice rounding with the issuer. If a client also proposes to withhold income tax, ask for a separate breakdown of that calculation and the resulting bank transfer. Keep the agreed price, invoice total and amount received in distinct columns.
 
 ### Read the contract before invoicing
 

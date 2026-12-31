@@ -4,7 +4,7 @@ seoTitle: "Korea Donation Tax Credit for Foreigners"
 thumbnailSuggestion: "Donation receipt, heart and verified organization badge beside a tax credit checklist; no charity logos."
 description: "How Korea's donation tax credit works for foreign employees, including eligible organizations, receipt checks, categories, limits, and carryforwards."
 pubDate: 2026-08-05
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-08-05
 category: "Year-End Settlement"
 difficulty: "Intermediate"
@@ -50,6 +50,10 @@ Submit evidence by the employer's deadline and retain copies. If the donation wa
 | Recipient | Compare the legal name and registration number of the receiving organization with the name printed on the receipt. |
 | Contribution | Identify the donation category, date, amount and donor. Separate any item received in exchange from an unconditional gift. |
 | Electronic record | Match paper and electronic entries using the receipt number. Ask the charity to correct an incorrect donor name before resubmitting. |
+
+### Correct a receipt issued to the wrong person
+
+A couple uses one email address for donations. The charity’s annual receipt shows one spouse’s name even though the other made the payment. Ask the charity to check the original donor registration and payment record. If it issues a correction, request confirmation that it withdrew the earlier record. Compare the revised amount with the electronic summary and tell payroll which version supersedes the first. Retain the confirmation in case both versions remain visible.
 
 ### Match a fundraising receipt
 

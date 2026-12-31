@@ -2,7 +2,7 @@
 title: "What Is 3.3% Tax in Korea?"
 description: "A simple explanation of Korea's common 3.3% withholding for freelancers, teachers, contractors, and foreign workers."
 pubDate: 2026-07-05
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-05
 category: "3.3% Freelancer Tax"
 difficulty: "Beginner"
@@ -65,6 +65,12 @@ The withheld amount may reduce tax due or contribute to a refund calculation, bu
 ### What should you read next?
 
 Start with the [3.3% freelancer tax guide](/guides/freelancer-3-3-tax-refund-korea/), then use the [Hometax filing procedure](/procedures/how-to-file-income-tax-on-hometax/) if filing review is needed.
+
+### What changes when a platform also takes a fee?
+
+Imagine a client agrees to pay ₩600,000. The statement shows ₩19,800 of withholding and a separate ₩12,000 platform charge. The amount reaching the bank is ₩568,200. Comparing only the fee and the deposit gives a difference of ₩31,800, which would overstate the tax by ₩12,000.
+
+Check the withholding statement against the client’s name and payment month. Keep the platform invoice separately. If the payer reports a different gross amount, resolve that difference before using the figures to estimate a refund.
 
 ### Read a payment backwards
 

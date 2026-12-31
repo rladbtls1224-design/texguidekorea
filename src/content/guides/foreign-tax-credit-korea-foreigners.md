@@ -4,7 +4,7 @@ seoTitle: "Foreign Tax Credit in Korea for Foreigners"
 thumbnailSuggestion: "Two tax receipts from different countries connected by a shield and checkmark to show double-tax relief."
 description: "How Korea's foreign tax credit can reduce double taxation for foreign residents, including qualifying tax, credit limits, exchange rates, and documents."
 pubDate: 2026-07-29
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-29
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -44,6 +44,12 @@ The credit is limited by the portion of Korean calculated tax attributable to fo
 ### Build an evidence package
 
 Keep the foreign return, assessment, payment receipt, income statement, translation if needed, and exchange-rate record. If foreign tax is assessed or refunded later, ask whether the Korean return requires an amendment.
+
+### Match the foreign assessment to one Korean income line
+
+A single foreign assessment combines wages and rental income. Your Korean worksheet has separate rows for those sources, and only part of the wage period overlaps with the period under review. Request the assessment calculation showing how the foreign authority arrived at its total. Highlight the income and dates that appear in both records.
+
+If the authority cannot provide a split, ask your preparer to document the allocation method and any unresolved amount. Keep that calculation with the assessment so a later refund can be traced to the right income.
 
 ### Separate tax charged from tax retained
 

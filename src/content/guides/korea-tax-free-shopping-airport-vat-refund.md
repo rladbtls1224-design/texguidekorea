@@ -4,7 +4,7 @@ seoTitle: "Korea Tax-Free Shopping and Airport VAT Refund Guide"
 thumbnailSuggestion: "16:9 editorial travel sequence showing a Korean store receipt moving through passport eligibility, customs validation, airport kiosk, and card or cash refund; navy, teal, and bright red wayfinding accents; no retailer or refund-company logos, dense text, or cash piles."
 description: "A practical guide to Korea's immediate and general tourist tax refunds, including eligible purchases, receipts, customs validation, airport kiosks, and common failures."
 pubDate: 2026-09-25
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-09-25
 category: "Hometax Guides"
 difficulty: "Beginner"
@@ -44,6 +44,12 @@ Allow extra time. At the airport or port, obtain the boarding pass as instructed
 ### Troubleshoot a missing refund
 
 Identify the refund operator on the voucher and keep the transaction number. Confirm that departure validation completed, the card details were accepted, and processing time has passed. Tourist VAT refunds are separate from Korean income-tax refunds and are not tracked through an ordinary Hometax income-tax return.
+
+### Identify who should trace a missing refund
+
+Start with the company name on the refund slip. A shop receipt may identify the retailer, while a different company handles the airport payment. Check the slip for a transaction reference, payout method and any remaining validation step.
+
+If you chose a card refund, look for a separate credit as well as a reversal of the original charge. Send the operator the reference and departure date through its official support channel. Mask the card number on any supporting statement.
 
 ### Check the receipt before leaving the store
 

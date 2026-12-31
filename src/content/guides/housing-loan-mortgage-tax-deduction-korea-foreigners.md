@@ -4,7 +4,7 @@ seoTitle: "Korea Housing Loan Tax Deductions for Foreigners"
 thumbnailSuggestion: "Korean apartment, loan agreement, interest statement, and eligibility checklist with a lock and key motif."
 description: "A cautious guide to Korean housing loan and mortgage deductions for foreign employees, including residence, ownership, loan, and document tests."
 pubDate: 2026-08-07
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-08-07
 category: "Year-End Settlement"
 difficulty: "Intermediate"
@@ -50,6 +50,12 @@ Thresholds and permitted structures can change. Re-check the current NTS materia
 | Rent deposit loan | Match the lender’s annual document to the lease, borrowing date and amounts repaid. Ask about the rental deposit loan category. |
 | Home purchase loan | Collect the acquisition and registration dates, loan maturity and interest certificate. Check which long-term mortgage conditions apply. |
 | Refinancing | Keep the old repayment confirmation and new agreement together. Ask whether continuity and repayment terms change eligibility. |
+
+### Explain a year with two lenders
+
+A borrower refinances in October. The original bank supplies a closing statement and the new lender supplies a certificate beginning in October. Check the last interest date covered by the first statement against the first date on the second. Use the detailed loan history to investigate a gap or overlap.
+
+If the new loan also provides cash for renovations, ask the bank to show how much went directly to settle the old mortgage. Give payroll the split and the dated agreements when asking about eligible interest.
 
 ### Separate the loan components
 

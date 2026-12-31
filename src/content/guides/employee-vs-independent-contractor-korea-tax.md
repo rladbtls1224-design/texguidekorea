@@ -4,7 +4,7 @@ seoTitle: "Employee vs Contractor Tax in Korea: 3.3% Guide"
 thumbnailSuggestion: "16:9 editorial split-screen of a foreign worker comparing an employment contract and a 3.3% contractor payment statement, with payroll, benefits, and May filing paths; navy and teal, one amber warning, no flags or tiny text."
 description: "How foreigners in Korea can compare employee and independent-contractor tax treatment, including 3.3% withholding, year-end settlement, May filing, records, and misclassification warning signs."
 pubDate: 2026-08-29
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-08-29
 category: "3.3% Freelancer Tax"
 difficulty: "Intermediate"
@@ -43,6 +43,10 @@ Match every payer, gross payment, and withholding amount to bank records and Hom
 ### Escalate classification disputes early
 
 If the contract says contractor but the business controls the work like employment, obtain advice that covers tax, labor rights, social insurance, and immigration permission. Correcting only the tax return may not resolve the other consequences. Preserve messages, schedules, contracts, and payment evidence before access to workplace systems ends.
+
+### Ask for two written answers
+
+Ask the payer, “Which category and gross amount did you report for this period?” Then ask the person supervising the work, “Who could change my schedule or send someone else to cover a shift?” The answers describe different aspects of the arrangement. Preserve both if a payroll correction or employment dispute is pending.
 
 ### Document how the work actually runs
 

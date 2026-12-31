@@ -2,7 +2,7 @@
 title: "Korean Withholding Tax for Foreign Freelancers"
 description: "A practical guide to Korean withholding tax for foreign freelancers, including 3.3% payments, records, filing checks, and refund cautions."
 pubDate: 2026-07-05
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-05
 category: "3.3% Freelancer Tax"
 difficulty: "Beginner"
@@ -69,6 +69,14 @@ Keep a simple spreadsheet or folder with payer name, payment date, gross amount,
 ### What is the next step?
 
 Read [What Is 3.3% Tax in Korea?](/guides/what-is-33-tax-korea/) and then use the [Hometax filing procedure](/procedures/how-to-file-income-tax-on-hometax/) if filing review is relevant.
+
+### Allocate a combined deposit across clients
+
+A freelancer works through an agency that sends one bank transfer covering two projects. The agency statement lists ₩700,000 for one project and ₩300,000 for another. A bank credit of ₩947,000 leaves ₩53,000 to explain. Applying 3.3% to the combined fees explains ₩33,000 of that difference. It leaves ₩20,000 unaccounted for.
+
+Ask the agency whether the balance represents a service charge, a prior advance or a correction. Request an itemized settlement and identify which legal entity reported the income. Enter only the withholding supported by the payer’s statement in your tax reconciliation. Keep any fee invoice with the project expenses for a separate review.
+
+Try the [gross fee calculator](/guides/freelancer-3-3-tax-refund-korea/#payment-check) with the combined service amount before subtracting any agency fees from the payment.
 
 ### Check the payer’s reported gross fee
 

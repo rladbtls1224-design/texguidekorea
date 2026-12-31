@@ -4,7 +4,7 @@ seoTitle: "F-4 Visa Tax Guide for Overseas Koreans in Korea"
 thumbnailSuggestion: "16:9 professional editorial scene with an F-4 residence card silhouette beside Korean salary, freelance, and overseas income streams, a residency decision tree, and a May filing calendar; navy, teal, and warm red accents; no official logos or dense text."
 description: "A practical Korean tax guide for F-4 visa holders covering residence, employment and freelance income, overseas income, year-end settlement, and records."
 pubDate: 2026-09-22
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-09-22
 category: "Visa & Tax"
 difficulty: "Beginner"
@@ -44,6 +44,14 @@ For each overseas item, record the country, payer, income type, service location
 ### Reconcile year-end settlement and May filing
 
 Obtain every withholding receipt after a job change, compare it with Hometax, and identify income not included in employer settlement. Preserve residence, exchange-rate, foreign-tax, and expense records before the May filing window.
+
+### Prepare a two-country employment history
+
+A returning F-4 holder continues working for the same group but moves from its overseas payroll to a Korean affiliate. Mark the last day physically worked abroad, the first day worked in Korea and the date the payroll change took effect. Those three dates may differ.
+
+For a bonus paid after the transfer, attach the employer’s explanation of the performance period and the entity bearing the cost. Ask the preparer which period and work locations it considered when allocating the bonus between countries.
+
+For payments that remain on the overseas payroll after you move, compare the [split payroll example](/guides/salary-paid-abroad-work-in-korea-foreign-employees/) with your two statements.
 
 ### Separate an old address from current ties
 

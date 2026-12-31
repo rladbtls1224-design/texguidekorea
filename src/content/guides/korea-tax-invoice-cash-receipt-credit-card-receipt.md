@@ -4,7 +4,7 @@ seoTitle: "Korea Tax Invoice vs Cash Receipt vs Card Receipt"
 thumbnailSuggestion: "16:9 editorial comparison of three Korean transaction documents with simple buyer, VAT, expense-proof, and Hometax labels; navy and teal grid, amber check marks, no logos or unreadable form text."
 description: "A plain-English comparison of Korean tax invoices, cash receipts, and credit-card receipts for foreign freelancers and business owners."
 pubDate: 2026-09-02
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-09-02
 category: "3.3% Freelancer Tax"
 difficulty: "Beginner"
@@ -44,6 +44,10 @@ One purchase should appear once in the expense and VAT ledgers. When a payment m
 ### Check Hometax and retain context
 
 Download or review the available purchase data, then match it to contracts, delivery, payment, and business purpose. Hometax data helps reconciliation but does not prove that every item is deductible or business-related.
+
+### When an employee paid on a personal card
+
+A colleague buys office supplies while travelling and submits a card slip for reimbursement. Attach the itemized receipt and the reimbursement approval to the same purchase entry. Ask the bookkeeper what buyer details appear on the supporting document and whether it is adequate for the intended claim. If the supplier later issues another document, send the original reference with it so the purchase stays linked.
 
 ### Avoid three entries for one purchase
 

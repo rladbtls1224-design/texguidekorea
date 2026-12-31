@@ -2,7 +2,7 @@
 title: "Korean Tax Glossary for Foreigners"
 description: "A plain-English glossary of Korean tax terms foreigners often see on Hometax, payslips, certificates, and visa document requests."
 pubDate: 2026-07-05
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-05
 category: "Tax Documents"
 difficulty: "Beginner"
@@ -72,6 +72,16 @@ If a government office asks for a document, confirm the Korean name and year. Th
 ### Where to continue
 
 For a full list of definitions, use the [glossary hub](/glossary/). For practical filing and document steps, use the [Hometax guide for foreigners](/guides/hometax-guide-foreigners/).
+
+### Translate a filing status before calling the office
+
+Start with the noun beside the reference number. 신고 refers to filing a return. 납부 concerns payment, and 환급 concerns a refund. A person who asks whether a return was received may get a correct answer that says nothing about the money.
+
+Suppose you have a 접수번호, a receipt number, but cannot find a payment record. Try asking “신고는 접수됐는데 납부 내역은 어디에서 확인할 수 있나요?” This means “My return was received. Where can I check my payment history?” For a refund, ask “환급금 지급일을 확인할 수 있나요?” to ask whether a payment date is available.
+
+Write the answer beside the original Korean label. Include 귀속연도, the year the income relates to, because a receipt issued this year can concern an earlier income year.
+
+Use the [refund tracking guide](/guides/korean-tax-refund-timeline-foreigners/) to distinguish an employer adjustment from a payment sent directly by the tax office.
 
 ### Read three similar tax terms
 

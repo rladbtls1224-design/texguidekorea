@@ -2,7 +2,7 @@
 title: "Hometax Guide for Foreigners: What You Can Do Online"
 description: "A practical overview of what foreigners can use Hometax for, including filing, certificates, tax payment, refund checks, and records."
 pubDate: 2026-07-05
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-05
 category: "Hometax Guides"
 difficulty: "Beginner"
@@ -67,6 +67,14 @@ The hardest part is often access. If your name, phone, registration details, or 
 ### How should foreigners use this guide?
 
 Use this page as a map. Choose the task you need, then follow the more specific procedure. For login issues, read [Hometax Login Problems for Foreigners](/guides/hometax-login-problems-foreigners/).
+
+### Use the Korean search term that matches your goal
+
+A search for “income” can return a form for declaring earnings when you only want a copy of a record. Try 소득금액증명 for an income certificate, 지급명세서 for payer statements and 신고내역 for filing history. Check the tax year and whether the screen refers to an individual or business before opening a record.
+
+If a screen asks you to calculate tax or sign a declaration when you only need evidence, pause. Go back to the service search and compare the title with the Korean wording supplied by the recipient. For an accepted filing, look for the receipt number and submission time before saving a copy.
+
+If authentication succeeds but the service still closes, follow the [Hometax login troubleshooting steps](/guides/hometax-login-problems-foreigners/) before trying a second account.
 
 ### Choose the right Hometax task
 

@@ -2,7 +2,7 @@
 title: "How to Visit a Korean Tax Office as a Foreigner"
 description: "What foreigners should prepare before visiting a Korean tax office for filing, certificates, refund questions, missing income, or Hometax problems."
 pubDate: 2026-07-13
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-13
 category: "Hometax Guides"
 difficulty: "Beginner"
@@ -48,6 +48,12 @@ Save any receipt, filing confirmation, or explanation. If the office tells you t
 | Which desk handles this request? | 어느 창구로 가면 될까요? Show the exact certificate name or a redacted checklist so staff can direct you. |
 | Can I get an English copy? | 영문으로 발급받을 수 있나요? Check whether the name matches the spelling required by the recipient. |
 | What else do I need? | 추가로 필요한 서류가 무엇인가요? Ask staff to write down the missing document and whether a return visit is required. |
+
+### If you cannot collect the document today
+
+Before leaving the counter, ask “언제 어디에서 수령할 수 있나요?” This asks when and where you can collect the document. Write down the pickup location, opening hours and reference number. Check whether you need to return in person or whether the office offers another delivery method for that document.
+
+If someone else will collect it, ask which authorization and identity documents the office requires. Keep the application receipt and confirm whether the person collecting it must bring the original receipt.
 
 ### Prepare a one-page counter request
 

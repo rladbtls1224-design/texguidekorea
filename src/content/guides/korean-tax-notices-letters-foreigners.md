@@ -2,7 +2,7 @@
 title: "Korean Tax Notices and Letters for Foreigners"
 description: "How foreigners should read and respond to Korean tax notices, payment letters, refund notices, or correction requests."
 pubDate: 2026-07-18
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-18
 category: "Hometax Guides"
 difficulty: "Beginner"
@@ -49,6 +49,14 @@ Save the notice and any payment confirmation. If you call a tax office, write do
 | 소명자료 제출 | Identify the transactions the office wants explained, assemble the supporting records and verify the response deadline. |
 | 납부고지서 | Match the issuer, taxpayer, assessment period, amount and payment reference with the official account record. |
 | 과세예고통지 | Preserve the delivery date and promptly ask which pre-assessment response options and deadlines apply before waiting for a bill. |
+
+### Check whether a second letter replaces the first
+
+Two envelopes may arrive for the same income year. Compare the reference numbers, issue dates, tax names and amounts. If one asks for evidence and the other requests payment, put each deadline on your calendar. If both concern the same charge, ask the issuer whether one cancels or revises the other.
+
+A useful question is “이 문서가 이전 고지서를 대체하나요?” It asks whether this document replaces the earlier notice. Follow up by asking which reference to use and when a response is due. Record the office, time and answer. If the instructions differ from what you received in writing, request written clarification while the deadline is still open.
+
+For an assessment you intend to challenge, start with the [notice delivery checklist](/guides/dispute-korean-tax-assessment-foreigners/) and record when each document reached you.
 
 ### Read a notice in four passes
 

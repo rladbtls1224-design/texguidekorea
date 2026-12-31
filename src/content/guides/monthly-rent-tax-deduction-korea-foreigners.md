@@ -2,7 +2,7 @@
 title: "Monthly Rent Tax Credit in Korea for Foreigners"
 description: "Match a Korean lease with rent transfers, address evidence and the NTS monthly rent tax credit guidance before payroll submission."
 pubDate: 2026-07-15
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-15
 category: "Year-End Settlement"
 difficulty: "Intermediate"
@@ -48,6 +48,12 @@ Ask for help if your contract is not in your name, payment proof is missing, or 
 | Old home | Record the final month, last transfer and any rent settled against the deposit. Ask the landlord for a written breakdown. |
 | New home | Match the address, contract dates and tenant’s name with the required residence records and transfers. |
 | Annual submission | Mark any overlapping dates, household claims and rent receipts. Ask payroll to check the applicable income and housing tests and possible overlap with spending deductions. |
+
+### When the landlord changes during the lease
+
+A tenant receives instructions to send rent to a new account halfway through the year. Verify the change independently before transferring money. Keep the dated notice, the lease amendment if one exists and the last receipt issued by the former landlord.
+
+On the payment history, draw a line between the final transfer to the old account and the first to the new one. If both payments occur in the same month, identify the rental period covered by each. Ask payroll what evidence it accepts when the recipient’s name differs from the original lease.
 
 ### Rebuild a rent payment history
 

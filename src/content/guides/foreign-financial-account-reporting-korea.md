@@ -4,7 +4,7 @@ seoTitle: "Korea Foreign Financial Account Reporting Guide"
 thumbnailSuggestion: "World map with overseas bank, brokerage, and crypto account icons flowing into a June filing checklist."
 description: "A 2026 guide to Korea's foreign financial account report, including the KRW 500 million threshold, foreign-resident exemptions, crypto, and June filing."
 pubDate: 2026-07-29
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-29
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -43,6 +43,14 @@ The account report discloses specified foreign account information. It does not 
 ### Correct errors early
 
 The NTS describes significant penalties for non-reporting and under-reporting, with additional consequences for large amounts. Voluntary amended or late reporting may reduce penalties depending on timing, so obtain advice promptly if a past report was missed.
+
+### Close an account without losing the history
+
+A broker closes an account after moving clients to a new platform. Download the closing statement, the first statement from the replacement platform and the transfer confirmation. Keep the original account identifier masked in your working summary but retain the full documents securely.
+
+Compare the securities by quantity as well as value. A change in market prices can hide a duplicated position. Where the account labels differ, ask the broker to confirm whether it transferred the same assets or sold them and purchased replacements.
+
+If the brokers report in different currencies, use the [conversion worksheet example](/guides/convert-foreign-income-krw-korean-tax/) to keep each original amount and its exchange rate together.
 
 ### Reconstruct an account transfer
 

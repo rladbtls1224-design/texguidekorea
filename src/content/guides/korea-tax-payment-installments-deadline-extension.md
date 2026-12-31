@@ -4,7 +4,7 @@ seoTitle: "Korea Tax Installments and Payment Deadline Extensions"
 thumbnailSuggestion: "16:9 editorial Korean tax notice beside a calendar divided into statutory installment, approved extension, and overdue-response paths; navy, teal, restrained amber deadline marker, no exact amounts."
 description: "What foreigners should check when they cannot pay Korean tax by the due date, including statutory installments, payment extensions, evidence, and overdue risks."
 pubDate: 2026-09-03
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-09-03
 category: "Hometax Guides"
 difficulty: "Intermediate"
@@ -43,6 +43,10 @@ Check for a statutory installment rule first. If it does not apply or is insuffi
 ### Obtain a verifiable decision
 
 Save the submitted application, receipt number, approval or rejection, revised due dates, virtual accounts, and each payment receipt. Continue monitoring notices and Hometax. If the deadline has already passed, request a current payoff calculation and address the balance promptly rather than assuming a pending inquiry stops additions.
+
+### If an approved payment date is close
+
+Check the written schedule against your bank’s daily transfer limit and processing hours. If the next installment exceeds the limit, contact the collecting office before the due date to confirm the accepted payment options. After paying, compare the posted balance with the approved schedule and ask how the office applied any partial payment.
 
 ### Record what was actually approved
 

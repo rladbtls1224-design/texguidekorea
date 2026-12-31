@@ -4,7 +4,7 @@ seoTitle: "Korea Electronic Tax Invoice Guide for Foreigners"
 thumbnailSuggestion: "E-tax invoice moving from seller to buyer through Hometax, with issue-date and transmission checkmarks."
 description: "How foreign-owned businesses should handle Korean electronic tax invoices, including who issues them, required fields, timing, Hometax, corrections, and penalties."
 pubDate: 2026-08-09
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-08-09
 category: "Hometax Guides"
 difficulty: "Intermediate"
@@ -50,6 +50,12 @@ If price, buyer, supply, cancellation, or return information changes, use the co
 | Buyer details | Compare the legal entity and registration number with the customer’s registration document before issue. |
 | Transmission | Record the approval number and transmission result. Keep a separate payment reference for the bank transfer. |
 | Return or price change | Attach the reason, date and agreed change. Ask which correction code and reporting period apply, then reconcile both parties’ copies. |
+
+### Distinguish transmission trouble from a buyer access problem
+
+A buyer says the invoice never arrived. First look up the issue record by supplier, buyer and supply date. If an approval number exists, check the transmission result and the email address separately. A message trapped in a spam folder calls for a different response from a rejected transmission.
+
+Ask the buyer to search its purchase records under the same registration number. Keep the error code if transmission failed, and ask the issuing service how to proceed before creating another invoice.
 
 ### Trace a corrected invoice
 

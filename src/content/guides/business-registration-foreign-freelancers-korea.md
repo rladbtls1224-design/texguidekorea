@@ -2,7 +2,7 @@
 title: "Business Registration for Foreign Freelancers in Korea"
 description: "A cautious guide for foreign freelancers in Korea who are asked about business registration, Hometax records, invoices, and tax filing."
 pubDate: 2026-07-17
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-17
 category: "3.3% Freelancer Tax"
 difficulty: "Intermediate"
@@ -49,6 +49,12 @@ Registration can affect filing, VAT, expenses, and documents. Ask a tax office o
 | First service contract | Describe the work in plain language. Ask which industry code and registration date fit the activity. |
 | Working from a rented home | Bring the lease and explain who owns the premises. Ask which address evidence is accepted for this activity. |
 | Mixed activities | List each service and product separately. Ask whether any require different VAT treatment or additional permits. |
+
+### Describe two activities at one address
+
+Imagine you translate contracts at home and also sell downloadable language lessons. A description such as “online services” leaves the registration officer guessing about the second activity. Prepare a sample invoice for a translation and a screenshot of the product checkout with customer details removed. Explain who sets the price, who collects the money and who handles refunds for each activity.
+
+Ask which activity the registration should show as primary and how the second should appear. Before leaving, compare the business address, spelling of your name and activity description on the issued record with the details you plan to give clients.
 
 ### Prepare for the registration desk
 

@@ -2,7 +2,7 @@
 title: "Dependent Deductions for Foreign Workers in Korea"
 description: "What foreign workers should check before claiming dependent-related deductions during Korean year-end settlement or tax filing."
 pubDate: 2026-07-16
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-16
 category: "Year-End Settlement"
 difficulty: "Intermediate"
@@ -48,6 +48,14 @@ Save copies of submitted family documents, translations, and employer responses.
 | Relationship | List the names as written on both the foreign registry and payroll form. Ask how to document spelling differences. |
 | Income | Collect the relevant annual statements and identify currency, period and income type. Check which income measure the annual manual uses. |
 | Support abroad | Match remittance records to the person receiving support. Ask whether payroll needs originals, a translation or additional evidence. |
+
+### Handle a name mismatch before translating documents
+
+An overseas birth record uses a parent’s original surname. A current passport and the bank transfer records use a later surname. Put the two names in separate columns and identify which official record connects them. Ask payroll whether it needs the document showing the change as well as the underlying family record.
+
+Before paying for certified translations, request the accepted language, certification method and issue window in writing. If a document will arrive after payroll closes, ask what later submission route is available and which originals you should retain.
+
+Include the requested translation in your [year-end evidence file](/guides/korea-year-end-settlement-documents-foreign-workers/) and note which family member submitted each original to payroll.
 
 ### Coordinate a claim across siblings
 

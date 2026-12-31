@@ -4,7 +4,7 @@ seoTitle: "Korean Property Capital Gains Tax for Foreigners"
 thumbnailSuggestion: "Korean apartment sale contract, before-and-after price chart, calculator, and two-month deadline calendar."
 description: "A practical guide to Korean capital gains tax when a foreigner sells Korean property, including residence, basis, deductions, withholding, and deadlines."
 pubDate: 2026-08-02
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-08-02
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -44,6 +44,12 @@ Principal-home exemptions, multiple-home rules, holding-period deductions, unreg
 ### Prepare before closing
 
 The buyer, escrow professional, or bank may request tax documents, especially when the seller is overseas. Confirm withholding, remittance, certificate, and filing requirements before the final settlement, then protect the two-month preliminary return deadline.
+
+### Reconcile a sale with a mortgage payoff
+
+An owner sells a flat for ₩500 million. The closing agent uses ₩160 million to repay the lender and sends the remaining ₩340 million to the owner. A calculation that starts with the bank deposit loses sight of the amount the buyer actually paid. Put the contract price at the top of your closing worksheet and show the loan settlement on a separate line.
+
+Now work backwards through the original purchase. If a lender funded part of it directly, your personal bank statement may also understate what you paid. Obtain the purchase settlement statement and the old loan disbursement record. Give both reconciliations to the preparer before asking which acquisition and disposal costs qualify.
 
 ### Reconstruct a purchase file
 

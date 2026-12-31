@@ -2,7 +2,7 @@
 title: "Korea Tax Filing With Multiple Employers for Foreigners"
 description: "A guide for foreigners in Korea who had two employers, changed jobs, or received salary from more than one workplace during the tax year."
 pubDate: 2026-07-13
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-13
 category: "Year-End Settlement"
 difficulty: "Intermediate"
@@ -48,6 +48,12 @@ Ask for help before filing season if an employer is missing, if records disagree
 | Consecutive jobs | Compare the former workplace amount in the later receipt with the earlier receipt. Resolve mismatches with the later payroll office. |
 | Concurrent roles | Ask which employer received the other workplace’s records. Check how both appear in the final annual calculation. |
 | One wage job and one service contract | Verify the category on the service statement. Review it separately before treating a second payer as another workplace. |
+
+### Resolve a corrected statement from one employer
+
+A former employer corrects a bonus after your current employer has already combined the records. Compare the original and revised statements for that workplace. Highlight both the change in gross wages and the change in tax withheld.
+
+Send the revised record through the agreed payroll channel and ask whether the combined statement will also change. If a separate return already includes the original figures, identify that version when asking how to correct it.
 
 ### Find double-counted wages
 

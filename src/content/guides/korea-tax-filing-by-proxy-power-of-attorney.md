@@ -4,7 +4,7 @@ seoTitle: "Korea Tax Filing by Proxy for Foreigners"
 thumbnailSuggestion: "Overseas taxpayer authorizing a Korean representative, with signed power of attorney, ID copies, tax-office counter, and secure document handoff."
 description: "How foreigners can prepare a Korean power of attorney for tax-office filings and certificates, choose a representative, protect personal data, and verify completion from abroad."
 pubDate: 2026-08-18
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-08-18
 category: "Tax Documents"
 difficulty: "Beginner"
@@ -49,6 +49,10 @@ Ask for the completed return, schedules, certificate request, and payment instru
 ### Collect proof of completion
 
 Obtain the filing acceptance, payment receipt, issued certificate, correspondence, and any remaining action list. Revoke or let the authority expire after completion and retain the representation file with the underlying tax records.
+
+### Verify what the representative submitted
+
+Request the accepted return and its receipt through the agreed secure channel. Match the taxpayer, tax year, submission time and receipt number. Compare the refund account and amount payable with the copy you approved. If the representative sends an amended version, ask which receipt belongs to the latest submission and retain the earlier version for comparison.
 
 ### Separate filing and collection authority
 

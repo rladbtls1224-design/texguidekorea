@@ -2,7 +2,7 @@
 title: "F-6 Visa Income Proof and Tax Documents"
 description: "A guide to income proof and Korean tax documents that F-6 visa holders or families may need for administrative purposes."
 pubDate: 2026-07-05
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-05
 category: "Visa & Tax"
 difficulty: "Beginner"
@@ -71,6 +71,10 @@ You may see requests for a certificate of income, tax payment certificate, withh
 ### What should you do first?
 
 Start by asking the requesting office for a written list. Then check Hometax access and whether the income shown matches your records. If you need a practical procedure, use the [income certificate guide](/procedures/how-to-get-income-certificate/). If the request is visa-related, also verify with Hi Korea or the relevant immigration office.
+
+### Compare a household figure with an individual certificate
+
+An applicant sees a household total on a worksheet and a smaller amount on a spouse’s income certificate. Before requesting a correction, list the people and periods included in each figure. Ask the office whether it accepts a combined calculation for this application. If it does, request the preferred format for linking each person’s document to the total.
 
 ### Plan for a spouse with no certificate
 

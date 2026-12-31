@@ -2,7 +2,7 @@
 title: "How to Pay Korean Tax from Abroad"
 description: "A practical guide for foreigners who left Korea or are overseas and need to check Korean tax payment, Hometax access, or records."
 pubDate: 2026-07-05
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-05
 category: "Hometax Guides"
 difficulty: "Intermediate"
@@ -66,6 +66,12 @@ Review the tax year, amount, taxpayer name, and tax type. If the notice came by 
 ### What should you do before leaving Korea?
 
 If possible, set up Hometax, download important certificates, confirm year-end settlement or filing status, and keep payer contact details before departure. This can save a lot of friction later.
+
+### Check payment instructions before sending a wire
+
+Get the current payment notice directly from the issuing office. Ask whether the listed account accepts a transfer from your particular overseas bank and whether the reference must appear in a specific field. Some sending banks shorten the message a recipient sees. Confirm the transmitted format before authorizing the transfer.
+
+Ask how to handle intermediary fees and the difference between the date your account is debited and the date the recipient receives funds. Keep the bank’s confirmation until the office shows the correct balance.
 
 ### Trace an overseas payment
 

@@ -4,7 +4,7 @@ seoTitle: "Korea Stock Option and RSU Tax for Foreign Employees"
 thumbnailSuggestion: "Equity-compensation timeline from grant to vest, exercise, and sale, with a foreign employee, share certificate, payroll statement, and calculator; avoid company logos."
 description: "A practical guide to Korean tax questions for foreign employees with stock options or RSUs, including taxable events, work-country allocation, payroll, foreign tax credits, and sale records."
 pubDate: 2026-08-12
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-08-12
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -48,6 +48,10 @@ Keep the quoted share price, currency, exchange rate, and time zone used for the
 ### Review treaty and credit relief
 
 If another country taxed the same award, do not simply deduct the foreign tax from Korean tax. Confirm source allocation, treaty position, credit limits, currency conversion, and proof of final foreign tax paid.
+
+### Trace an award after a transfer to Korea
+
+Place the grant agreement, vesting calendar and work location history on one timeline. Highlight any period spent working for another group company. Ask payroll whether it included the award in its Korean wage report and request the conversion rate and valuation date it used.
 
 ### Trace a share award through payroll
 

@@ -4,7 +4,7 @@ seoTitle: "Korea Simplified vs General VAT Taxpayer"
 thumbnailSuggestion: "Two VAT registration paths branching from a Korean business certificate with invoice and calculator icons."
 description: "How foreign business owners in Korea should compare simplified and general VAT taxpayer status, invoices, input tax, filing, and business customers."
 pubDate: 2026-07-31
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-31
 category: "3.3% Freelancer Tax"
 difficulty: "Intermediate"
@@ -43,6 +43,12 @@ Industry exclusions, business location, related businesses, prior activity, and 
 ### Plan for transition
 
 If growth is likely, keep purchase and sales evidence at the standard needed for general VAT. Review open contracts, invoice wording, cash flow, and prices before a conversion date.
+
+### Compare two quotes before changing how you bill
+
+A small studio sells directly to households and also bids for company contracts. Take one typical order from each group. For a household order, record the total price the customer agreed to pay. For a company order, identify the document its purchasing department requires and whether its budget includes VAT.
+
+Next list the purchases behind each order and the evidence suppliers actually issued. Ask the tax office how your registered status affects the documents you can issue and how those purchases enter the calculation. If your status changes, update quotation templates and standing orders as well as the bookkeeping system. Review any advance received before the effective date with the related delivery record.
 
 ### Check a change of VAT status
 

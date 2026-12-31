@@ -2,7 +2,7 @@
 title: "Korean Year-End Settlement vs Tax Filing for Foreigners"
 description: "Learn the difference between employer year-end settlement and separate income tax filing in Korea for foreign employees and freelancers."
 pubDate: 2026-07-05
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-05
 category: "Year-End Settlement"
 difficulty: "Beginner"
@@ -69,6 +69,12 @@ Start by identifying your income types. If you had one salary employer and no ot
 ### What should you do next?
 
 Ask your employer whether settlement was completed and collect final records. Then compare your situation with the [income tax filing guide](/guides/korea-income-tax-filing-foreigners/). If filing appears needed, use the [Hometax filing procedure](/procedures/how-to-file-income-tax-on-hometax/) as a navigation guide.
+
+### Find out what happened to a late document
+
+An employee gives payroll a donation receipt after the company’s internal cutoff. Ask whether payroll included it in the final calculation. Compare the donation entry on the issued settlement record with the amount on the receipt.
+
+If payroll confirms it omitted the item, ask about the available filing or correction route for that year. If payroll included it but the tax amount stayed the same, ask how the credit calculation worked before submitting the receipt again.
 
 ### Compare two seemingly finished cases
 

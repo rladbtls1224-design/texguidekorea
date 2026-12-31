@@ -4,7 +4,7 @@ seoTitle: "Korea VAT Zero Rating for Exported Services"
 thumbnailSuggestion: "Freelancer in Korea delivering digital services overseas, with invoice, foreign-currency receipt, zero-rate VAT return, and evidence checklist; avoid a large '0% guaranteed' claim."
 description: "When a Korea-based freelancer's overseas services may qualify for zero-rated VAT, what evidence matters, and why a foreign client or foreign-currency payment alone is not enough."
 pubDate: 2026-08-16
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-08-16
 category: "3.3% Freelancer Tax"
 difficulty: "Intermediate"
@@ -48,6 +48,10 @@ Keep the contract, customer registration evidence, invoice, emails or system log
 ### File zero-rated sales and input VAT together
 
 Enter the zero-rated sales in the correct VAT return lines and attach the required evidence. Reconcile any input-VAT refund to valid Korean tax invoices or other accepted documents. If the evidence is incomplete, resolve it before treating the sale as zero-rated.
+
+### Check whether payment evidence identifies the customer
+
+A payment processor may transfer several clients’ fees under its own name. Download the settlement detail showing the underlying customer and invoice reference. Match each invoice to a contract and delivery record. Where a Korean affiliate received the work, explain its role explicitly when asking about the treatment of the supply.
 
 ### Document where a service was used
 

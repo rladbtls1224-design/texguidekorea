@@ -4,7 +4,7 @@ seoTitle: "Korea Customs Duty on Personal Packages and Online Orders"
 thumbnailSuggestion: "16:9 editorial overseas parcel entering Korea through a personal customs code, declared-value check, duty and VAT calculator, and release-or-hold decision points; navy, teal, and amber customs accents; no marketplace or courier logos and no exact threshold printed."
 description: "How foreigners in Korea should prepare personal customs clearance codes, values, shipping evidence, duty and VAT estimates, and restricted-item checks for overseas orders."
 pubDate: 2026-09-28
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-09-28
 category: "Tax Documents"
 difficulty: "Beginner"
@@ -44,6 +44,10 @@ Food, supplements, medicine, cosmetics, plants, animal products, alcohol, tobacc
 ### Respond to a clearance request
 
 Read the courier or customs notice, confirm the declaration number, and submit only the requested evidence through the official or courier channel. Correct an inaccurate description or value promptly. Preserve the final import declaration and tax receipt for returns, warranty replacements, or any later customs-duty refund claim.
+
+### When the declared price differs from checkout
+
+An order confirmation shows a list price of USD 140, a store coupon of USD 20 and a separate delivery charge. The seller’s packing slip lists only the full price. Send the carrier the itemized order confirmation and proof of what you actually paid through its verified support channel. Ask which value and delivery costs it used for the declaration and whether it needs evidence of the discount. Keep any amended declaration with the final invoice.
 
 ### Reconcile a split shipment
 

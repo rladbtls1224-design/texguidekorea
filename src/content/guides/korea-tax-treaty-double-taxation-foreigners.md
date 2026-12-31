@@ -4,7 +4,7 @@ seoTitle: "Korea Tax Treaty and Double Taxation Guide"
 thumbnailSuggestion: "Korea and another country linked by treaty pages with income arrows and one crossed-out duplicate tax symbol."
 description: "A practical guide to Korea tax treaties, treaty residence, income articles, exemption and reduced-rate claims, and relief from double taxation."
 pubDate: 2026-07-30
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-30
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -43,6 +43,12 @@ Many treaty benefits require more than substantive eligibility. Korean payers ma
 ### Choose the relief route
 
 When both countries properly tax the income, the residence country commonly provides a credit or exemption under the treaty and domestic law. If taxation appears inconsistent with the treaty, review amendment, appeal, and mutual agreement procedure deadlines.
+
+### Read the definitions before comparing rates
+
+A contract uses the word “royalty” for every payment to a software developer. The agreement actually covers installation work, support and a right to reproduce part of the code. Read the treaty definition alongside the clauses describing what the customer can do. Highlight any rights to copy, modify or distribute the software.
+
+If the invoice combines all services and rights into one charge, ask the contracting parties for an explanation of the price. Take that explanation to the payer before requesting a particular treaty rate. It gives the reviewer a way to test the proposed classification.
 
 ### Match the treaty to the payment
 

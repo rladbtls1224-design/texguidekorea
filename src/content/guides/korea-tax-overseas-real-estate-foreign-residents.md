@@ -4,7 +4,7 @@ seoTitle: "Korea Tax on Overseas Real Estate Income and Gains"
 thumbnailSuggestion: "16:9 editorial overseas home with rent, sale proceeds, repair receipts, a foreign tax receipt, KRW conversion ledger, and Korean return flowing through one clean timeline; navy, teal, and restrained green; no country flags or exact rates."
 description: "How foreign residents in Korea should review overseas rental income and property sales, including residence, expenses, KRW conversion, foreign tax credits, and records."
 pubDate: 2026-09-24
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-09-24
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -44,6 +44,12 @@ Preserve original cost, acquisition expenses, capital improvements, depreciation
 ### Claim relief with the right evidence
 
 Match foreign tax to the same income and year reported in Korea. Keep the final foreign assessment and proof of payment, not only withholding or an estimate. If the foreign return changes later, review whether the Korean credit or return also needs correction.
+
+### Reconstruct a year of overseas rent
+
+A property agent sends one annual transfer after collecting rent, paying for repairs and holding money for future maintenance. Start with the opening balance held by the agent. Add the rent collected, subtract the expenses paid and subtract the closing balance still held. Compare the result with the transfer before currency conversion.
+
+If a tenant’s security deposit is also in the agent’s account, request a separate statement of its movements. Keep the foreign tax assessment beside the annual rent schedule. Highlight whether that assessment covers the same months as the Korean return and ask how to handle differences in the reporting periods.
 
 ### Trace an overseas property purchase
 

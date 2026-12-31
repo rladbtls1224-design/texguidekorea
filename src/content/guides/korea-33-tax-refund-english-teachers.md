@@ -2,7 +2,7 @@
 title: "Korea 3.3% Tax Refund for English Teachers"
 description: "A guide for English teachers in Korea who had 3.3% tax withheld and want to understand refund checks, filing, and records."
 pubDate: 2026-07-05
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-05
 category: "3.3% Freelancer Tax"
 difficulty: "Beginner"
@@ -72,6 +72,10 @@ Make a list of all teaching income for the year. Include the payer name, amount 
 Start with the [3.3% freelancer tax guide](/guides/freelancer-3-3-tax-refund-korea/). If filing appears relevant, use the [Hometax income tax procedure](/procedures/how-to-file-income-tax-on-hometax/) as a navigation map. If you are unsure whether your work type was permitted under your visa, check official immigration guidance before making assumptions.
 
 For the calculation behind this example, try the [payment calculator](/guides/freelancer-3-3-tax-refund-korea/#payment-check). For a school wage adjustment, follow the [E-2 payroll refund guide](/guides/korea-tax-refund-e2-teachers/).
+
+### What to ask the academy in Korean
+
+“강의료를 어떤 소득으로 신고하셨나요? 지급명세서를 받을 수 있을까요?” asks how the academy reported the teaching fee and whether it can supply the payment statement. Include the class month and agreed fee so the administrator can distinguish a workshop from regular salary.
 
 ### A teaching fee lands short
 

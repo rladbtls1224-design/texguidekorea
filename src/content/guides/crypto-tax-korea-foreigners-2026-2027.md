@@ -4,12 +4,12 @@ seoTitle: "Korea Crypto Tax for Foreigners (2026-2027)"
 thumbnailSuggestion: "Bitcoin-style coin and exchange ledger crossing a 2026-to-2027 calendar with a Korean tax document motif; avoid exchange logos."
 description: "What foreign residents should know about Korea crypto tax in 2026, the planned 2027 start, cost records, overseas accounts, and reporting."
 pubDate: 2026-07-27
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-27
 category: "Income Tax"
 difficulty: "Intermediate"
 tags: ["Korea crypto tax", "virtual assets", "cryptocurrency", "2027 tax", "foreign residents", "overseas accounts"]
-quickAnswer: "Korea's dedicated individual income tax on gains from transferring or lending virtual assets is scheduled to apply to transactions from January 1, 2027 after a two-year delay. Foreign residents should still preserve acquisition-cost and fee records in 2026, and separately check whether overseas virtual-asset accounts fall within Korea's foreign financial account reporting rules."
+quickAnswer: "Korea's dedicated individual income tax on gains from transferring or lending virtual assets is scheduled to apply to transactions from January 1, 2027 after a two-year delay. Foreign residents should still retain acquisition-cost and fee records from 2026, and separately check whether overseas virtual-asset accounts fall within Korea's foreign financial account reporting rules."
 audience: ["Foreign residents trading crypto in Korea", "Expats using Korean or overseas exchanges", "Long-term holders preparing for the 2027 rules", "People with crypto in overseas financial accounts"]
 keyPoints: ["The dedicated virtual-asset income tax is scheduled to begin for transfers or lending from January 1, 2027.", "The current framework uses annual gains, necessary expenses, an annual basic deduction, and a separate tax rate.", "Pre-2027 holdings have a special deemed acquisition-cost rule in the current law.", "Overseas crypto accounts can raise a separate foreign financial account reporting issue.", "Future amendments are possible, so re-check the law before filing."]
 documents: ["Exchange transaction exports", "Wallet address history", "Purchase and sale confirmations", "Trading and transfer fee records", "Proof of pre-2027 acquisition cost", "Year-end valuations", "Overseas account ownership and monthly balance records"]
@@ -32,7 +32,7 @@ sources:
 
 The NTS states that the dedicated taxation of virtual-asset income was delayed for two years and is scheduled to apply to transfers or lending from January 1, 2027. Under the current framework, annual consideration is reduced by recognized acquisition cost and related expenses, then by an annual basic deduction, before the separate rate is applied.
 
-### What to do during 2026
+### Reconstruct your 2026 closing records
 
 Export transaction histories from every exchange. Preserve fiat deposits, purchases, fees, wallet transfers, staking or lending records, and evidence that a transfer between wallets was not a sale. Record which wallet belongs to you and when an asset was acquired.
 
@@ -45,6 +45,10 @@ Tax on crypto gains and foreign financial account reporting are separate. A pers
 ### Confirm the rules before a transaction or filing
 
 Crypto legislation can change quickly. Confirm the start date, deduction, rate, valuation method, residency treatment, and reporting forms against the NTS immediately before relying on them.
+
+### Keep a snapshot across midnight
+
+An exchange export in UTC and a wallet app in Korean time can put the same trade on different calendar dates. Keep the original time zone beside each timestamp and add a separate Korean time column. For a holding that crosses the transition date, preserve the unit balance, original trade confirmations and the valuation source separately. A balance screenshot alone cannot reconstruct what you paid for each purchase.
 
 ### Avoid counting a wallet transfer twice
 

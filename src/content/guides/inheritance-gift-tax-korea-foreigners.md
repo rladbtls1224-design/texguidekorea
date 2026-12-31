@@ -4,7 +4,7 @@ seoTitle: "Korea Inheritance and Gift Tax for Foreigners"
 thumbnailSuggestion: "Family transfer scene with home, cash, and share certificate moving through a Korean filing calendar."
 description: "A cautious guide to Korean inheritance and gift tax for foreigners, including residence, asset location, valuation, filing deadlines, and cross-border records."
 pubDate: 2026-08-02
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-08-02
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -44,6 +44,12 @@ Bank balances are usually straightforward, while real estate, private-company sh
 ### Protect the deadline
 
 The Korean filing clock can run while foreign probate, appraisal, or tax proceedings remain open. Obtain Korean advice early, estimate missing values where legally permitted, and preserve the ability to amend if later information changes.
+
+### Trace a payment made on someone else’s behalf
+
+A parent pays a landlord directly for a child’s lease deposit. No transfer appears on the child’s bank statement. To explain what happened, start with the lease. Who signed it, who supplied the money and who has the right to receive the deposit back? Obtain the landlord’s receipt and record any repayment arrangement between parent and child.
+
+Now consider the end of the lease. If the landlord pays the child rather than the parent, keep the closing transfer and any subsequent repayment together. Ask an adviser which event and whose circumstances matter for a possible gift. For an inheritance, separate transfers made while the person was alive from assets later distributed by the estate.
 
 ### Make a transfer timeline
 

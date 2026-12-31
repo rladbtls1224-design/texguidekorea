@@ -2,7 +2,7 @@
 title: "Job Change and Year-End Settlement in Korea for Foreigners"
 description: "What foreign workers should check when changing jobs in Korea before year-end settlement, tax filing, refunds, or income proof."
 pubDate: 2026-07-14
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-14
 category: "Year-End Settlement"
 difficulty: "Beginner"
@@ -48,6 +48,12 @@ Compare the result with Hometax and your own payslips. If something is missing, 
 | Before the last payday | Give the former employer a secure contact method and request the final payslip and 근로소득 원천징수영수증. |
 | When joining the new company | Ask for the submission deadline and how to transmit the earlier wage record securely. Save confirmation. |
 | After settlement | Match each workplace and withholding amount. If the prior job is missing, ask payroll about correction options and review the filing route. |
+
+### When the earlier employer has closed
+
+Search your existing files for the final payslip and the employer’s legal name. Check whether a wage statement for the relevant year is already visible in Hometax. If you find one, ask the new payroll team whether it can use that version.
+
+If no statement appears, contact the tax office with the employment period and payer details. Explain what you have already tried. Ask how to document the missing wages and what to do if a corrected statement arrives after settlement.
 
 ### Check the handover between jobs
 

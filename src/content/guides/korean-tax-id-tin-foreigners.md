@@ -4,7 +4,7 @@ seoTitle: "Korean Tax ID (TIN) for Foreigners"
 thumbnailSuggestion: "Passport, foreigner registration card silhouette, business registration certificate, and highlighted ID-number field."
 description: "Which number can serve as a Korean taxpayer identification number for a foreigner, including foreigner registration, business registration, and passport cases."
 pubDate: 2026-08-01
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-08-01
 category: "Tax Documents"
 difficulty: "Beginner"
@@ -43,6 +43,12 @@ Use the English name, order, spacing, and date of birth shown on the relevant of
 ### Protect the number
 
 Treat registration and taxpayer numbers as sensitive personal data. Use official encrypted portals or secure upload tools, and mask all but the necessary digits in routine correspondence.
+
+### When the form rejects a valid identifier
+
+Start by checking which country you selected as the issuing jurisdiction. A form may apply the format for that country even if the page is displayed in Korean. Read the field instructions for separators and whether the question refers to the account holder or a related business. Avoid changing digits until the form accepts them.
+
+If you recently replaced a registration card or changed your name, ask the institution which identity record it is matching. Give support the field label, issuing country and error message without including the actual number in an ordinary email. Use the institution’s verified secure channel if it needs identification documents.
 
 ### Distinguish the numbers on a form
 

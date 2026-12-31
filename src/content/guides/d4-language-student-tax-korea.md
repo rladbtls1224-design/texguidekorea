@@ -2,7 +2,7 @@
 title: "Do D-4 Language Students Pay Tax in Korea?"
 description: "A cautious guide for D-4 language students in Korea who have part-time income, tutoring income, or tax document questions."
 pubDate: 2026-07-05
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-05
 category: "Visa & Tax"
 difficulty: "Beginner"
@@ -65,6 +65,12 @@ First, check whether the work is permitted under your visa situation. Then check
 ### When should you ask for help?
 
 Ask for help if you are unsure whether the work was permitted, if you need visa documents, or if you received income from multiple sources. Official sources should guide decisions.
+
+### Cover the gap between semesters
+
+A student stops working in June and returns to the same shop in September. The first September transfer includes a late June shift. Ask the manager to mark which hours belong to each work period. Compare that breakdown with the dates on the two permissions and keep the summer gap visible.
+
+If the shop has changed owners, compare the business numbers on both sets of payslips. The sign over the door can stay the same while the person responsible for issuing your records changes.
 
 ### Resolve a mismatch in paid hours
 

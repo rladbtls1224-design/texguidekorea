@@ -4,7 +4,7 @@ seoTitle: "Korea Non-Resident Income Tax Guide"
 thumbnailSuggestion: "Split residence-status decision graphic with a Korea map, overseas globe, income arrows, and a clear Resident versus Non-Resident fork; no flags or tiny text."
 description: "How Korean income tax works for non-resident foreigners, including Korean-source income, withholding, filing, tax treaties, and residence-status checks."
 pubDate: 2026-08-03
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-08-03
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -42,6 +42,14 @@ Apply Korean domestic rules first, then test whether a tax treaty changes the re
 ### Confirm whether filing remains
 
 Ask whether withholding was final, whether income must be aggregated, and whether you had a Korean business place or permanent establishment. Keep proof of the conclusion because banks, payers, and tax offices may request it later.
+
+### Explain a project spanning two locations
+
+A speaker agrees to prepare training materials abroad, teach two classes in Korea and provide remote follow-up sessions. The customer pays one fee. Mark each deliverable on the contract and record where the work took place. Save travel records for the classroom days and delivery confirmations for the remote work.
+
+Ask the customer for its breakdown of the fee and an explanation of the withholding category used. If it cannot split the price, tell the adviser that the contract contains a single amount and provide the agreed scope. A simple division by days could miss rights to reuse the materials or other obligations bundled into the fee.
+
+For a separate right to distribute the course materials, review the [licensing contract example](/guides/royalty-licensing-income-tax-korea-foreigners/) before discussing the split with the customer.
 
 ### Map a short assignment
 

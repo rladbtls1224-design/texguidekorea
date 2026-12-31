@@ -2,7 +2,7 @@
 title: "Cash Receipt and Credit Card Deductions in Korea for Foreigners"
 description: "A guide to cash receipts, credit card spending, and year-end settlement deduction checks for foreign workers in Korea."
 pubDate: 2026-07-15
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-15
 category: "Year-End Settlement"
 difficulty: "Beginner"
@@ -48,6 +48,14 @@ Employers often give a submission guide. Follow that guide and keep copies of an
 | Cash receipt missing from the annual summary | Check the identifier used at purchase and the merchant’s receipt approval number. Ask the merchant to confirm issuance. |
 | Family member’s card | Identify the cardholder and check eligibility with payroll before assigning the purchase to a family member. |
 | Reimbursed work purchase | Attach the employer reimbursement record and flag it for separate treatment before including any personal spending totals. |
+
+### Ask about a cash receipt issued under an old number
+
+A worker changes phone numbers in August. Card purchases still appear in the annual summary, but several cash purchases from July are missing. Find one July receipt and one September receipt. Compare the merchant, approval number and masked identifier for each with the records visible in Hometax.
+
+Ask the service desk, “이전 휴대전화 번호로 발급된 현금영수증을 어떻게 확인하나요?” This asks how to check cash receipts issued under a previous mobile number. Keep the answer and confirm which purchases now appear before sending any outstanding receipts to payroll.
+
+For other items absent from the annual summary, use the [payroll document checklist](/guides/korea-year-end-settlement-documents-foreign-workers/) to track which provider still owes you a receipt.
 
 ### Spot a duplicated purchase
 

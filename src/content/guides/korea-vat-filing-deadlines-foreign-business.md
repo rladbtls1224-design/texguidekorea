@@ -4,7 +4,7 @@ seoTitle: "Korea VAT Filing Deadlines for Foreign Businesses"
 thumbnailSuggestion: "Four-quarter VAT calendar with January, April, July, and October markers, invoice stack, and calculator."
 description: "A filing calendar for foreign business owners in Korea, explaining VAT taxable periods, general and simplified taxpayers, payment, refunds, and preparation."
 pubDate: 2026-08-09
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-08-09
 category: "Hometax Guides"
 difficulty: "Intermediate"
@@ -51,6 +51,10 @@ Exports, cross-border services, exempt supplies, bad debts, fixed assets, and ea
 | Registration | Copy the taxpayer type and effective date. Check for a change of status, new registration or closure in the period. |
 | Official notice | Write the covered period, filing date and payment date on separate lines. Check whether the notice is a preliminary bill or a return request. |
 | After submission | Save the acceptance number and bank confirmation. For a nil period, confirm whether a filing remains due before crossing it off. |
+
+### When a deadline notice appears to be missing
+
+Check the registered business number shown in the account and the period on the last accepted VAT receipt. A business with two locations may open the wrong profile. Ask the office to identify the next period for each registration and whether any notice was delivered electronically. Save its answer beside the filing calendar.
 
 ### Build a VAT cutoff list
 

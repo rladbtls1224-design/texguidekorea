@@ -4,7 +4,7 @@ seoTitle: "Korea Stock Capital Gains Tax for Foreigners"
 thumbnailSuggestion: "Korean brokerage statement, stock chart, sale ledger, residence-status card, and tax calculator."
 description: "A practical overview of Korean stock capital gains tax for foreign residents and non-residents, including share type, ownership, treaties, filing, and records."
 pubDate: 2026-08-08
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-08-08
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -51,6 +51,12 @@ Large, private, cross-border, or pre-IPO transactions should be reviewed before 
 | Korean listed shares | Identify the market, sale route, holding size and dates. Ask which shareholder tests apply for the year. |
 | Unlisted or private transfer | Collect the purchase agreement, sale contract and evidence of consideration. Ask about the relevant valuation and reporting route. |
 | Overseas exchange | Identify the issuer, market and residence period before using guidance intended for domestic shares. |
+
+### Read a broker’s realized gain report critically
+
+A report may calculate performance in the account’s display currency even when trades settled in another currency. Select one sale and trace the number of shares, original purchase lots, commissions and cash settlement from the contract notes. Check how the broker handled any transfer from a former account.
+
+If the report assigns a zero cost to transferred shares, request the acquisition history before relying on its total. Ask the preparer which cost and conversion rules apply to the specific holding.
 
 ### Reconcile share quantities
 

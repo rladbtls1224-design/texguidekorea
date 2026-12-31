@@ -4,7 +4,7 @@ seoTitle: "Korea Medical Expense Tax Credit for Foreigners"
 thumbnailSuggestion: "Hospital receipt, pharmacy bag, calculator, and year-end settlement checklist in a clean navy and teal editorial style."
 description: "A practical guide to Korea's medical expense tax credit for foreign employees, including eligible family costs, missing Hometax data, thresholds, and records."
 pubDate: 2026-08-03
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-08-03
 category: "Year-End Settlement"
 difficulty: "Intermediate"
@@ -42,6 +42,14 @@ Simplified-service data is a starting point, not proof that every displayed item
 ### Preserve the calculation
 
 Keep the employer submission, receipts, reimbursement evidence, and a short worksheet explaining the amount claimed. This helps if the employer requests clarification or the deduction is reviewed later.
+
+### Handle a family bill paid by two people
+
+One spouse pays the hospital deposit and the other pays the balance when the patient leaves. Ask the hospital for the final itemized receipt and locate the deposit credit on it. Adding the original deposit receipt to the full treatment cost would count part of the bill twice.
+
+Make a row for the patient, the person who paid each amount, the service date and any later insurance payment. Compare this record with both spouses’ electronic summaries. Before either person submits a claim, ask payroll who can include the expense under the rules for that year. If the insurer pays after settlement, preserve the payment notice and ask how to correct the record already submitted.
+
+Where the patient lives abroad, check the [dependent evidence guide](/guides/dependent-deductions-foreign-workers-korea/) for questions about relationship documents and support records.
 
 ### Reconcile a reimbursement
 

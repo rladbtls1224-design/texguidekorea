@@ -2,7 +2,7 @@
 title: "Korean Tax Refund Timeline for Foreigners"
 description: "A cautious overview of Korean tax refund timing for foreigners after year-end settlement, Hometax filing, or 3.3% withholding review."
 pubDate: 2026-07-05
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-05
 category: "Income Tax"
 difficulty: "Beginner"
@@ -65,6 +65,12 @@ Check whether the filing was submitted, whether the refund bank account is corre
 ### What is the next step?
 
 Use the [refund status procedure](/procedures/how-to-check-tax-refund-status/) and keep records of filing confirmation and payment status.
+
+### Decide whom to contact about a missing deposit
+
+Start from the record that first showed money due back. If it was a payroll settlement, ask the employer which pay run included the adjustment and request the corresponding payslip. If it was a personal return, look for a refund decision or payment record under the same income year.
+
+Once you have a payment date, compare the destination bank and masked account details with the account you still use. Ask the issuing office whether the money was returned or applied to another balance. If the office confirms a completed transfer, request the trace information your bank will need. Keep any separate local refund enquiry under its own reference.
 
 ### Locate the last confirmed refund stage
 

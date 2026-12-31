@@ -4,7 +4,7 @@ seoTitle: "Korea Royalty and Licensing Income Tax for Foreigners"
 thumbnailSuggestion: "16:9 license agreement connecting a Korean payer to copyright, software, trademark, and know-how icons, with residence certificate, withholding, and treaty-rate checkpoints; navy, violet, and teal editorial infographic; no brand marks or rate figures."
 description: "How foreign individuals receiving Korean copyright, software, trademark, patent, or know-how payments should review source, withholding, treaties, and filings."
 pubDate: 2026-10-08
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-10-08
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -49,6 +49,10 @@ Software, media, franchise, and technical agreements often combine licenses, mai
 ### Keep both sides of the tax record
 
 The recipient should obtain the withholding receipt and reconcile gross income to net cash. Korean residents receiving royalties from abroad should review worldwide-income rules, currency conversion, deductible expenses, and foreign tax credits. Preserve any later refund or amended withholding information.
+
+### Identify the payment base on a royalty statement
+
+Compare the contract’s definition of sales with the distributor’s statement. Mark returns, discounts and platform charges separately. If the royalty percentage applies after certain adjustments, reproduce the calculation before checking the tax deduction. A shortfall in reported sales requires a different enquiry from a withholding discrepancy.
 
 ### Separate the right to use from the work delivered
 

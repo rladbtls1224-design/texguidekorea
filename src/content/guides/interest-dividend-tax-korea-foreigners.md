@@ -4,7 +4,7 @@ seoTitle: "Korea Interest and Dividend Tax for Foreigners"
 thumbnailSuggestion: "Korean bank account and stock dividend statement feeding into a tax summary with restrained finance styling."
 description: "How Korean and overseas interest and dividends may be taxed for foreign residents and non-residents, including withholding, aggregation, and treaties."
 pubDate: 2026-08-01
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-08-01
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -44,6 +44,14 @@ Korean residents with total interest and dividend income above the applicable an
 ### Include cross-border relief
 
 For overseas income, confirm whether it belongs in the Korean tax base and whether qualifying foreign tax is creditable. For Korean-source payments to a non-resident, review the treaty rate and required claim procedure before payment where possible.
+
+### Explain a reinvested dividend
+
+A brokerage account shows additional shares but almost no incoming cash. Open the event history and look for a dividend credit, a tax entry and a purchase. A gross dividend of 200 units, withholding of 30 and a purchase of 168 would leave just 2 units in cash.
+
+Retain the dividend voucher and the purchase confirmation together. The voucher explains the gross payment and withholding. The purchase record identifies the new share quantity and price you may need when tracing a later sale. Check for fractional shares if the arithmetic is slightly off.
+
+When the broker later returns some of the withholding, use the [foreign tax credit reconciliation](/guides/foreign-tax-credit-korea-foreigners/) to track the change.
 
 ### Read a dividend voucher
 

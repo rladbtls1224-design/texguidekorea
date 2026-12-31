@@ -2,7 +2,7 @@
 title: "Korea Local Income Tax for Foreigners"
 description: "A simple guide to local income tax in Korea for foreigners, including how it relates to national income tax, payment, and records."
 pubDate: 2026-07-05
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-05
 category: "Income Tax"
 difficulty: "Beginner"
@@ -64,6 +64,10 @@ Before paying, confirm the tax year, payer name, amount, and whether the payment
 ### When should you ask for help?
 
 Ask for help if the amount does not match your filing result, if you paid one tax but another remains unpaid, or if you need proof for visa or business purposes. Use the [online payment procedure](/procedures/how-to-pay-korean-tax-online/) as a practical checklist.
+
+### Trace an address change between filing and payment
+
+A taxpayer moves from Seoul to another city and receives a local bill showing the old address. Find the municipality on the original local filing receipt. Ask that office which jurisdiction recorded the assessment and whether a payment has already been matched to it. Give the new office the reference if it requests a transfer of records.
 
 ### Check both payment records
 

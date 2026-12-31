@@ -2,7 +2,7 @@
 title: "Korea Tax Residency 183-Day Rule for Foreigners"
 description: "Understand how foreigners should approach Korea tax residency and the commonly discussed 183-day rule without over-simplifying the result."
 pubDate: 2026-07-05
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-05
 category: "Visa & Tax"
 difficulty: "Intermediate"
@@ -72,6 +72,10 @@ Create a basic timeline of your stay in Korea and another list of income by coun
 Read the broader [Korean tax residency guide](/guides/korea-tax-residency-foreigners/) and, if filing may be relevant, the [global income tax guide](/guides/global-income-tax-filing-korea-foreigners/). For complex cases, ask a qualified professional who can review your actual records.
 
 When the day count is clear but home or family ties are uncertain, continue with the [residence evidence guide](/guides/korea-tax-residency-foreigners/#build-a-residence-evidence-file).
+
+### Check a trip that crosses New Year
+
+For a journey beginning in December and ending in January, keep the complete travel record and separate the calendar entries by year. Mark the departure and return days for confirmation. Ask how the authority treats the specific absence before subtracting the entire trip from a residence calculation.
 
 ### Test an incomplete travel calendar
 

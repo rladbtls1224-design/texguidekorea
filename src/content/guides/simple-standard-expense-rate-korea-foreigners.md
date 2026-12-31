@@ -4,7 +4,7 @@ seoTitle: "Korea Simple vs Standard Expense Rate Guide"
 thumbnailSuggestion: "Side-by-side comparison cards labelled Simple and Standard with calculator, receipts, and decision arrows."
 description: "A guide to Korea's simple and standard expense-rate methods for foreign freelancers, including eligibility, differences, records, and filing cautions."
 pubDate: 2026-07-31
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-31
 category: "3.3% Freelancer Tax"
 difficulty: "Intermediate"
@@ -43,6 +43,12 @@ An expense-rate result can be higher or lower than actual net income. If actual 
 ### Verify the current-year data
 
 Rates, thresholds, industry codes, and filing screens can change. Use the official table for the income year being filed and save the basis for the method chosen.
+
+### When the suggested method and your records disagree
+
+A designer sees an unfamiliar activity code on a filing notice. The largest client used its own internal description for the project, while the designer registered a different activity. Compare the code on the notice with the registration record and the payer’s annual statement. Ask which record needs correction before comparing estimates.
+
+For each proposed calculation, write down the applicable year, code, gross receipts and expenses already reflected in the method. Highlight any rent or subcontractor cost that appears a second time as a manual entry. Ask the preparer to explain the treatment of that item before relying on the lower estimate.
 
 ### Verify the industry code first
 

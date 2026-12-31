@@ -2,7 +2,7 @@
 title: "How to Get a Withholding Tax Receipt in Korea"
 description: "Learn what a Korean withholding tax receipt is, why foreigners may need it, and how to request or check payment records."
 pubDate: 2026-07-05
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-05
 category: "Tax Documents"
 difficulty: "Beginner"
@@ -65,6 +65,12 @@ Contact the employer, school, client, or payer and ask for the relevant withhold
 ### What if the payer does not respond?
 
 Check Hometax if you can log in. If records are missing or inconsistent, contact the tax office or a qualified professional for next steps.
+
+### Which version should you give a bank?
+
+Ask the bank whether it wants a full annual receipt, a record for the current employment period or a document issued directly by the tax office. Confirm whether an electronic copy is acceptable and whether the employer needs to certify it.
+
+When the employer sends a replacement, compare the income year, workplace, issue date and total wages with the earlier copy. Ask whether it corrected the underlying report or simply reprinted the document. Label the file accordingly so you do not submit both versions as separate income.
 
 ### Read the workplace section
 

@@ -4,7 +4,7 @@ seoTitle: "Korea Pension Savings and IRP Tax Credit"
 thumbnailSuggestion: "Pension jar and IRP folder feeding into a year-end tax credit calculator, with a long-term timeline."
 description: "A guide for foreign workers considering Korea's pension savings and IRP tax credit, including year-end settlement, contribution records, and withdrawal tradeoffs."
 pubDate: 2026-08-05
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-08-05
 category: "Year-End Settlement"
 difficulty: "Intermediate"
@@ -50,6 +50,12 @@ Match the financial institution's contribution certificate to Hometax and the em
 | Personal contribution | Check the deposit date, account type and account holder against the annual statement. |
 | Employer-funded amount | Ask the provider to identify employer deposits separately from voluntary personal payments. |
 | Reversal or cancellation | Keep both transaction references and request an updated annual total before comparing contributions with the applicable credit ceiling. |
+
+### When a December contribution appears in January
+
+A saver orders a transfer on the last business day of December, but the pension provider displays a January posting date. Download the bank confirmation and the provider’s contribution history. Compare the instruction date, value date and date the provider recognized the contribution.
+
+Ask the provider which annual certificate includes the deposit. If the certificate differs from the payroll summary, request a corrected statement or an explanation before entering the amount manually. Check the following year’s opening balance for the same transaction.
 
 ### Track contributions separately from transfers
 

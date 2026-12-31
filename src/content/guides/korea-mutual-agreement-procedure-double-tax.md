@@ -4,7 +4,7 @@ seoTitle: "Korea Mutual Agreement Procedure (MAP) Guide"
 thumbnailSuggestion: "16:9 editorial two-country tax notices connected by a competent-authority negotiation bridge, with a timeline and organized evidence file; navy and teal, restrained amber dispute marker, no flags."
 description: "When and how taxpayers can consider Korea's mutual agreement procedure for taxation not in accordance with a tax treaty."
 pubDate: 2026-09-14
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-09-14
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -43,6 +43,12 @@ Prepare a chronology, organization and transaction map, copies of returns and as
 ### Coordinate implementation
 
 Track competent-authority questions and continue managing domestic payment and appeal obligations. If the authorities reach agreement, verify the corresponding adjustment, refund, credit, interest, amended returns, and any acceptance or waiver requirements in both countries before closing the file.
+
+### Describe the exact overlap for the competent authority
+
+A Korean affiliate pays a service charge to its overseas parent. One authority reduces the deduction allowed to the affiliate, while the other still includes the full fee in the parent’s income. Put the two calculations side by side in the original currencies. Identify the part of the fee affected by the adjustment, the reason given and the evidence each authority considered.
+
+Keep proposed changes separate from final assessments. If the figures change during a domestic appeal, date the revised comparison so the officials handling the treaty discussion know which amounts remain disputed.
 
 ### Prepare a double-taxation comparison
 

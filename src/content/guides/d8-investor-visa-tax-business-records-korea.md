@@ -4,7 +4,7 @@ seoTitle: "D-8 Visa Tax and Business Records in Korea"
 thumbnailSuggestion: "D-8 visa file with business registration, investment remittance, VAT certificate, financial statements, and tax-payment certificate on a professional desk."
 description: "A practical D-8 investor visa record checklist connecting Korean business registration, investment funds, VAT, financial statements, payroll, and tax-payment certificates."
 pubDate: 2026-08-18
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-08-18
 category: "Visa & Tax"
 difficulty: "Intermediate"
@@ -49,6 +49,10 @@ Document salary, dividends, shareholder loans, reimbursements, rent, and capital
 ### Build the extension file early
 
 Before the extension window, obtain current certificates and compare them with the immigration checklist for the exact office and subtype. Official guidance allows additional documents to be requested, so leave time to correct discrepancies rather than submitting inconsistent figures.
+
+### Explain a payment made before the company bank account opened
+
+A founder pays a supplier personally and later receives money back from the company. Pair the original receipt with the founder’s bank debit and the company’s reimbursement authorization. Label the two transfers with the same reference. Ask the accountant how the company recorded the original purchase and the repayment. This prevents the reimbursement from looking like an unexplained personal withdrawal in an extension file.
 
 ### Separate capital from revenue
 

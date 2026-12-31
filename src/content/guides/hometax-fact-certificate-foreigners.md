@@ -2,7 +2,7 @@
 title: "Hometax Fact Certificate Guide for Foreigners"
 description: "A practical guide to Korean fact certificates on Hometax, including when foreigners may be asked for business, income, or filing-related proof."
 pubDate: 2026-07-12
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-12
 category: "Tax Documents"
 difficulty: "Beginner"
@@ -49,6 +49,12 @@ Check Hometax early. If the menu is unclear, take the request list to a tax offi
 | 소득금액증명 | For an income amount, confirm the income year and whether the figure is available for issue yet. |
 | 사실증명(신고사실없음) | For a question about the absence of a filing, confirm the requested period and what that document can certify. |
 | 납세증명서 | For a question about outstanding national taxes, confirm whether the recipient also wants a separate local certificate. |
+
+### When a request is still being processed
+
+Save the application receipt and look for an application number, requested period and collection method. Before making a second request, ask the issuing office whether the first application is still waiting for a staff review. A second submission can leave you with two references for the same question.
+
+If the receiving institution has a deadline, ask whether it will temporarily accept the receipt as evidence of an application. Explain that the office has yet to issue the underlying certificate.
 
 ### Ask what fact must be certified
 

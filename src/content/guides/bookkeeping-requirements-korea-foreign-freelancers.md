@@ -4,7 +4,7 @@ seoTitle: "Korea Bookkeeping Guide for Foreign Freelancers"
 thumbnailSuggestion: "Organized sales ledger, expense receipts, bank statement, and simple-versus-double-entry comparison."
 description: "A practical Korean bookkeeping guide for foreign freelancers and sole proprietors, covering ledgers, evidence, expense records, filing methods, and retention."
 pubDate: 2026-08-10
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-08-10
 category: "3.3% Freelancer Tax"
 difficulty: "Intermediate"
@@ -51,6 +51,10 @@ Every return number should trace back to a ledger and source document. Store con
 | Client invoice | Assign a reference and record gross fee, currency, client and service date. Keep cancelled invoices with their replacements. |
 | Bank transaction | Record the net deposit, bank charges and withholding in separate columns linked to the invoice reference. |
 | Year-end check | Reconcile client totals to payer statements. Ask which bookkeeping method applies using the activity code and revenue for the relevant prior period. |
+
+### Find the missing amount in a platform deposit
+
+Start with the platform’s settlement report for a single payout. Add the order amounts, subtract customer refunds and then subtract the platform charge. Compare the result with the bank credit. If the figures disagree, check for a reserve carried to next month or an advance released from the previous month. Record the opening and closing reserve balances alongside the payout. This allows a second person to trace the difference without inventing an expense to balance the books.
 
 ### Build a month-end reconciliation
 

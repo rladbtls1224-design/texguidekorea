@@ -2,7 +2,7 @@
 title: "Severance Pay Tax in Korea for Foreigners"
 description: "A practical guide to how foreigners should think about Korean severance pay, tax withholding, final payslips, and records after leaving a job."
 pubDate: 2026-07-14
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-14
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -48,6 +48,12 @@ Download or request documents while you still have employer contact, Korean phon
 | Salary and unused leave | Ask which amounts appear on the wage statement and whether the final payroll includes a settlement adjustment. |
 | Retirement income | Request the 퇴직소득 원천징수영수증 and check the recorded service dates, gross benefit and withholding. |
 | Transfer to an IRP | Obtain the receiving provider’s confirmation and ask whether the transfer affects the timing of tax or the amount deposited in cash. |
+
+### Explain a difference between the exit statement and the bank deposit
+
+An employer’s departure summary lists the entire retirement benefit, while the employee’s ordinary bank account shows only the final salary. Ask whether the employer sent part of the settlement directly to a retirement provider. Request the transfer date, destination and transaction reference. Compare those details with the receiving account’s activity before asking payroll to reissue a payment.
+
+If the disagreement concerns service length, draw a timeline covering the first day of work, any break, changes of legal employer and the last day. Ask which dates the employer used in its calculation. Keep questions about the gross benefit separate from questions about tax deducted from it.
 
 ### Check a final payroll bundle
 

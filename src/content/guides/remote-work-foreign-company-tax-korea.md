@@ -4,7 +4,7 @@ seoTitle: "Remote Work in Korea for a Foreign Company"
 thumbnailSuggestion: "Split-screen remote worker, overseas employer building, Korea location pin, and payroll and tax arrows."
 description: "How remote work from Korea for an overseas employer can affect tax residency, Korean-source salary, payroll, treaties, foreign tax credits, and records."
 pubDate: 2026-07-28
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-28
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -47,6 +47,10 @@ Employment articles often consider residence, work location, length of presence,
 ### Include employer-side risk
 
 Long-term or business-critical work from Korea can raise payroll, withholding, labor, social insurance, and permanent-establishment questions for the employer. Obtain written approval and coordinated advice before assuming the arrangement affects only the employee's personal return.
+
+### Explain a midyear move to the payroll team
+
+A worker moves to Seoul in August and receives a performance bonus in October. The employer’s award letter covers work from January through June. Attach the performance dates, move date and actual payment date to the same enquiry. Ask payroll which period its system used and whether the employer recorded the change of work location. Keep its written answer with the bonus statement.
 
 ### Mark work locations on a payslip calendar
 

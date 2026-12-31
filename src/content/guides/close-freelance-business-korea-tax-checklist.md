@@ -4,7 +4,7 @@ seoTitle: "Close a Korean Business: Tax Checklist for Foreigners"
 thumbnailSuggestion: "Business registration certificate marked closed beside a final VAT return, income records, invoice archive, and completion checklist."
 description: "A step-by-step tax checklist for foreign freelancers closing a Korean business registration, covering closure reporting, final VAT, annual income tax, assets, invoices, records, and certificates."
 pubDate: 2026-08-17
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-08-17
 category: "3.3% Freelancer Tax"
 difficulty: "Intermediate"
@@ -49,6 +49,10 @@ If you paid employees, contractors, rent, or other amounts subject to withholdin
 ### Keep the annual income tax calendar open
 
 Business income earned before closure is generally reviewed in the next annual global income tax cycle. Maintain Hometax access or appoint a representative, keep a bank account available for payment or refund, and store records for the required retention period.
+
+### If a refund arrives after closure
+
+A supplier may issue a credit after you have filed the last return. Match the credit to the original purchase and identify which period included it. Send both documents to the person who prepared that return. Ask whether the credit affects the closed business’s figures and how to receive any revised notice once you lose access to the old premises.
 
 ### Close the last open invoice
 

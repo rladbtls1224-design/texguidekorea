@@ -2,7 +2,7 @@
 title: "D-2 Student Part-Time Work Tax Guide"
 description: "A simple tax guide for D-2 students in Korea who have part-time work, tutoring, withholding, or income document questions."
 pubDate: 2026-07-05
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 lastReviewed: 2026-07-05
 category: "Visa & Tax"
 difficulty: "Beginner"
@@ -71,6 +71,10 @@ List each payer, work period, gross payment, tax withheld, and contract type. If
 ### When should a D-2 student ask for help?
 
 Ask for help if your income comes from several sources, you are unsure whether work was permitted, you received overseas income, or you need documents for visa extension. Start with official immigration and NTS sources, then use the [income tax filing guide](/guides/korea-income-tax-filing-foreigners/) for tax workflow context.
+
+### When a campus payment has no payslip
+
+Send the university finance office the name of the program and the month paid. Ask whether the amount appears on a wage statement, a different payment statement or a scholarship record. Save its answer with the award letter so you can explain why the deposit appears under the university’s name.
 
 ### Separate campus and café pay
 
