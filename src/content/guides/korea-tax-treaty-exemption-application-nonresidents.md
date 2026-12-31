@@ -4,7 +4,7 @@ seoTitle: "Korea Tax Treaty Exemption and Reduced Rate Forms"
 thumbnailSuggestion: "16:9 editorial workflow of a non-resident assembling a certificate of residence, treaty article, Korean payer form, beneficial-owner check, and submission timeline; navy, teal, restrained amber, document text kept symbolic."
 description: "A practical guide to Korea's tax-treaty exemption and reduced-rate application forms for non-residents receiving Korean-source income."
 pubDate: 2026-09-02
-updatedDate: 2026-09-02
+updatedDate: 2026-12-31
 lastReviewed: 2026-09-02
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -44,5 +44,6 @@ The payer or withholding agent needs enough time to review the application and a
 
 If Korean tax has already been withheld, do not overwrite the history with a new prospective form. Reconcile the gross income and tax actually withheld, obtain the withholding receipt, and use the applicable refund-request procedure. Treat deadlines as case-specific and verify them before relying on a treaty claim.
 
+### Check the name on a residence certificate
 
-
+A foreign company invoices through a trading name while its residence certificate uses the registered name. Provide a registry extract connecting the names. Ask the payer to confirm the intended recipient and relevant form before processing the payment.

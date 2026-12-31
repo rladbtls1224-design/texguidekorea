@@ -4,7 +4,7 @@ seoTitle: "Korea Housing Loan Tax Deductions for Foreigners"
 thumbnailSuggestion: "Korean apartment, loan agreement, interest statement, and eligibility checklist with a lock and key motif."
 description: "A cautious guide to Korean housing loan and mortgage deductions for foreign employees, including residence, ownership, loan, and document tests."
 pubDate: 2026-08-07
-updatedDate: 2026-08-07
+updatedDate: 2026-12-31
 lastReviewed: 2026-08-07
 category: "Year-End Settlement"
 difficulty: "Intermediate"
@@ -23,8 +23,8 @@ faqs:
   - { question: "Is this the same as the monthly rent credit?", answer: "No. Monthly rent, housing lease loans, and long-term mortgage interest are separate regimes." }
   - { question: "Can foreign employees qualify?", answer: "Some resident foreign employees may qualify if they meet the current statutory and documentation conditions." }
 sources:
-  - { title: "National Tax Service - 2025 Year-End Settlement Resources", url: "https://www.nts.go.kr/english/index.do", type: "official" }
-  - { title: "National Tax Service - Foreigners Year-End Settlement Manual", url: "https://www.nts.go.kr/upload/english/sub/2020%20Year-End%20Tax%20Settlement%20Manual%20for%20Foreigners_English.pdf", type: "official" }
+  - {"title":"National Tax Service - 2025 Year-End Tax Settlement Manual for Foreigners","url":"https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=10790&nttSn=1347688","type":"official"}
+  - {"title":"NTS - Easy Guide for Foreigners' Year-End Tax Settlement 2025 (published January 2026)","url":"https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=10790&nttSn=1347686","type":"official"}
 ---
 
 ### Identify the housing benefit
@@ -42,3 +42,15 @@ Confirm that the borrower, lender, loan purpose, property, and repayment certifi
 ### Review annually
 
 Thresholds and permitted structures can change. Re-check the current NTS materials and employer requirements for each tax year.
+
+### Identify the financing arrangement
+
+| Situation | What to check |
+|---|---|
+| Rent deposit loan | Match the lender’s annual document to the lease, borrowing date and amounts repaid. Ask about the rental deposit loan category. |
+| Home purchase loan | Collect the acquisition and registration dates, loan maturity and interest certificate. Check which long-term mortgage conditions apply. |
+| Refinancing | Keep the old repayment confirmation and new agreement together. Ask whether continuity and repayment terms change eligibility. |
+
+### Separate the loan components
+
+A bank debits ₩900,000 monthly, combining principal, interest and a service fee. Request an annual breakdown and match the loan number to the property and borrower. Check the loan purpose and origination date against the relevant year’s instructions before using a figure from the statement.

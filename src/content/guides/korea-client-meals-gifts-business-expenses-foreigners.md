@@ -5,7 +5,7 @@
   "thumbnailSuggestion": "1200x630 navy and teal illustration with a meal receipt, gift box and meeting notes. Headline CLIENT MEALS & GIFTS.",
   "description": "Classify client meals and gifts in Korea, check receipt thresholds and annual deduction limits, and understand the separate input VAT restriction.",
   "pubDate": "2026-12-27",
-  "updatedDate": "2026-12-27",
+  "updatedDate": "2026-12-31",
   "lastReviewed": "2026-12-27",
   "category": "Income Tax",
   "difficulty": "Intermediate",
@@ -114,3 +114,7 @@ For example, a full-year eligible SME with KRW 100 million of qualifying unrelat
 ### Check VAT separately
 
 Input VAT associated with business entertainment and similar costs is generally non-creditable. Keep the invoice for the income-tax review and flag any VAT charged so your bookkeeping and VAT return treat the purchase consistently. [VAT Act Article 39](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1032155563).
+
+### Explain who attended a meal
+
+A team has lunch with a client and later buys dinner for employees working late. Record participants, purpose and project separately for each receipt. If the card statement groups both transactions under one restaurant, use the approval numbers to preserve the distinction.

@@ -3,7 +3,7 @@ title: "Choosing Tax Documents for Visa Extension in Korea"
 seoTitle: "Tax Documents for Visa Extension: Which Certificate?"
 description: "Choose the right Korean income, national tax clearance, payment-history, or local tax certificate from an immigration office's exact document request."
 pubDate: 2026-07-04
-updatedDate: 2026-10-26
+updatedDate: 2026-12-31
 lastReviewed: 2026-10-26
 category: "Tax Documents"
 difficulty: "Beginner"
@@ -85,3 +85,7 @@ These are document-selection examples, not sample visa approvals or a claim that
 ### Keep selection, issuance, and acceptance separate
 
 Once the name and period are clear, follow the [income certificate issuance procedure](/procedures/how-to-get-income-certificate/) where relevant. Then compare the result against the request before submitting it. Being able to download a certificate proves that issuance succeeded; the receiving institution still decides whether the document meets its application requirements.
+
+### Decode a vague request for income proof
+
+A visa checklist names 소득금액증명 but an employer supplies 근로소득 원천징수영수증. Ask the receiving office whether it requires the tax-office certificate, the employer receipt or both. Write down the income year and permitted issue window before ordering documents.

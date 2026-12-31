@@ -8,7 +8,7 @@ description: Made a business loss in Korea? Learn what foreign freelancers
   should check about loss offsets, carryforwards, bookkeeping evidence, and
   rental-business exceptions.
 pubDate: 2026-10-15
-updatedDate: 2026-10-15
+updatedDate: 2026-12-31
 lastReviewed: 2026-10-15
 category: 3.3% Freelancer Tax
 difficulty: Intermediate
@@ -124,3 +124,7 @@ Review the schedule during [global income tax filing](/guides/global-income-tax-
 Treat refund expectations separately from the existence of a loss. Keep withholding and other prepaid tax records available for the final reconciliation. Business losses, share-sale losses and VAT calculations address different questions.
 
 This guide was reviewed on October 15, 2026. Seek individual advice for mixed income, rental activities, old unreported losses, changed filing methods or missing records before claiming a deduction.
+
+### Trace an opening loss
+
+A bookkeeping file shows a ₩4 million prior loss, but the last accepted return shows ₩2.5 million remaining. Retrieve the schedule showing amounts used and any amendments. Reconcile the ₩1.5 million gap before using either number in this year's forecast.

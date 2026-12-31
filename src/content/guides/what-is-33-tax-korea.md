@@ -2,7 +2,7 @@
 title: "What Is 3.3% Tax in Korea?"
 description: "A simple explanation of Korea's common 3.3% withholding for freelancers, teachers, contractors, and foreign workers."
 pubDate: 2026-07-05
-updatedDate: 2026-07-05
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-05
 category: "3.3% Freelancer Tax"
 difficulty: "Beginner"
@@ -23,8 +23,10 @@ faqs:
   - { question: "Does 3.3% mean I am a freelancer?", answer: "It often suggests freelance or business-type payment, but you should check the contract and payer reporting." }
   - { question: "Can 3.3% tax be refunded?", answer: "A refund may be possible in some cases, but it depends on the final filing calculation and is not guaranteed." }
 sources:
-  - { title: "National Tax Service – English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax – Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
+  - {"title":"NTS - Prefilled refund filing: 3% national and 0.3% local withholding explained","url":"https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239072&mi=41095","type":"official"}
+  - {"title":"NTS - Withholding tax rates, including resident business income","url":"https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7703&mi=2415","type":"official"}
+  - {"title":"National Tax Service – English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax – Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
 ---
 
 ### Why people talk about 3.3%
@@ -63,3 +65,7 @@ The withheld amount may reduce tax due or contribute to a refund calculation, bu
 ### What should you read next?
 
 Start with the [3.3% freelancer tax guide](/guides/freelancer-3-3-tax-refund-korea/), then use the [Hometax filing procedure](/procedures/how-to-file-income-tax-on-hometax/) if filing review is needed.
+
+### Read a payment backwards
+
+An invoice for ₩300,000 and a bank credit of ₩290,100 differ by ₩9,900. Divide ₩9,900 by ₩300,000 to get 3.3%. Ask the payer for the statement showing what the deduction represents. Use the gross fee as the denominator when checking the percentage.

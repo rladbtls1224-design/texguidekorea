@@ -2,7 +2,7 @@
 title: "Korean Year-End Settlement vs Tax Filing for Foreigners"
 description: "Learn the difference between employer year-end settlement and separate income tax filing in Korea for foreign employees and freelancers."
 pubDate: 2026-07-05
-updatedDate: 2026-07-05
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-05
 category: "Year-End Settlement"
 difficulty: "Beginner"
@@ -23,8 +23,10 @@ faqs:
   - { question: "Do salary employees need separate filing?", answer: "Many salary-only employees may not, but separate filing can be relevant if there is other income or incomplete settlement." }
   - { question: "Do freelancers use year-end settlement?", answer: "Freelancers usually need to review filing rather than employer year-end settlement, depending on income reporting." }
 sources:
-  - { title: "National Tax Service – English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax – Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
+  - {"title":"NTS - Wage income: year-end settlement timing and calculation","url":"https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7870&mi=6591","type":"official"}
+  - {"title":"NTS - Guide to Filing 2025 Global Income Tax Return for Foreigners","url":"https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?bbsId=30698&mi=10788&nttSn=1350825","type":"official"}
+  - {"title":"National Tax Service – English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax – Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
 ---
 
 ### Why the terms are confusing
@@ -67,3 +69,7 @@ Start by identifying your income types. If you had one salary employer and no ot
 ### What should you do next?
 
 Ask your employer whether settlement was completed and collect final records. Then compare your situation with the [income tax filing guide](/guides/korea-income-tax-filing-foreigners/). If filing appears needed, use the [Hometax filing procedure](/procedures/how-to-file-income-tax-on-hometax/) as a navigation guide.
+
+### Compare two seemingly finished cases
+
+Two employees receive final wage settlement receipts. One also holds a statement for freelance design work. Locate that payer on the documents actually included in settlement. If the fee is absent, review its classification and separate filing requirements before treating the year as closed.

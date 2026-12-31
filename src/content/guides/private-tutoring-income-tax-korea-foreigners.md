@@ -4,7 +4,7 @@ seoTitle: "Private Tutoring Income Tax in Korea for Foreigners"
 thumbnailSuggestion: "16:9 tutor desk branching into employee, one-off lecture, and recurring business-income paths, with 3.3%, May filing, receipts, and visa-permission checkpoints; modern flat editorial illustration in navy, teal, and warm yellow; no classroom brand logos."
 description: "How foreigners earning private tutoring or lesson income in Korea should classify payments, check registration and visa permission, keep records, and file tax."
 pubDate: 2026-09-30
-updatedDate: 2026-09-30
+updatedDate: 2026-12-31
 lastReviewed: 2026-09-30
 category: "3.3% Freelancer Tax"
 difficulty: "Intermediate"
@@ -48,3 +48,7 @@ Record lesson date, student or payer, gross fee, refund, platform fee, withholdi
 ### Reconcile before filing
 
 Compare your ledger with Hometax payer submissions and withholding statements. Investigate missing or duplicated amounts. Report foreign-platform or overseas-client payments based on the applicable residence and source rules rather than assuming they disappear because the payer is abroad.
+
+### Reconcile cancelled lessons
+
+A parent prepays for ten lessons, two are cancelled and one is refunded. Record the lesson dates, refund and remaining credit. Match the payment to the agreement and ask how the unused lesson should appear in the period records.

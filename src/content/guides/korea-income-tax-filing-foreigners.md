@@ -3,7 +3,7 @@ title: "Korea Income Tax Filing Guide for Foreigners"
 seoTitle: "Do Foreigners Need to File Korean Income Tax?"
 description: "Decide which Korean income tax filing path to check: completed salary settlement, uncombined jobs, freelance or mixed income, overseas income, and departure."
 pubDate: 2026-07-04
-updatedDate: 2026-10-26
+updatedDate: 2026-12-31
 lastReviewed: 2026-10-26
 category: "Income Tax"
 difficulty: "Beginner"
@@ -82,3 +82,7 @@ As of this review on **October 26, 2026**, the ordinary filing season for **2025
 Before preparing figures, record the income year, each income category, whether salary was combined and settled, any unresolved residence issue, and the filing route you need to confirm. Then move to the [preparation checklist](/guides/global-income-tax-filing-korea-foreigners/).
 
 If the only immediate task is to provide an existing income certificate to another institution, begin with [choosing the correct certificate](/guides/tax-documents-visa-extension-korea/). A document deadline should prompt an early check of the records; it should not determine which tax return you submit.
+
+### Sort a first filing folder
+
+An employee earns occasional design fees and has a wage settlement receipt. Create one folder for wages and another for client statements. Compare both against the draft return by payer. If the same client appears twice, check the statement version before changing the return.

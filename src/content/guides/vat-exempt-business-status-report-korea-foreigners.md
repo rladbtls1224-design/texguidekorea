@@ -4,7 +4,7 @@ seoTitle: Korea VAT-Exempt Business Status Report Guide
 thumbnailSuggestion: "1200x630 illustration: VAT EXEMPT card beside annual revenue ledger and a separate business-status report folder; headline EXEMPT? STILL REPORT; navy and teal, no official seals."
 description: VAT-exempt business in Korea? Check annual business status reporting, deadlines, revenue records, exclusions and the separate income tax return.
 pubDate: 2026-10-20
-updatedDate: 2026-10-20
+updatedDate: 2026-12-31
 lastReviewed: 2026-10-20
 category: Hometax Guides
 difficulty: Intermediate
@@ -108,3 +108,7 @@ Keep a short reconciliation note explaining any difference between your source r
 ### Prepare the income tax return separately
 
 Use the report as a reconciliation checkpoint for the [annual income tax return](/guides/global-income-tax-filing-korea-foreigners/). Keep the same source ledger and explain later adjustments. Reporting revenue here does not by itself settle income tax, establish deductible expenses or complete other tax obligations.
+
+### Reconcile exempt and other activity
+
+A provider earns fees from lessons and also sells materials separately. Match receipts to each activity and keep refunds in the same category as the original sale. Ask which totals belong on the business status report before combining them.

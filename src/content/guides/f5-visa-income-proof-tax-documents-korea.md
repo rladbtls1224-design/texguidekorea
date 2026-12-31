@@ -4,7 +4,7 @@ seoTitle: "F-5 Visa Income Proof and Tax Documents in Korea"
 thumbnailSuggestion: "16:9 permanent-residency application folder with a Certificate of Income, tax-payment certificate, filing timeline, and document-consistency check; clean navy, teal, and cream editorial style; suggest official paperwork without copying government seals or cards."
 description: "How F-5 permanent-residence applicants can organize Korean income proof, tax certificates, filing records, and explanations before an immigration application."
 pubDate: 2026-09-29
-updatedDate: 2026-09-29
+updatedDate: 2026-12-31
 lastReviewed: 2026-09-29
 category: "Visa & Tax"
 difficulty: "Intermediate"
@@ -24,9 +24,11 @@ faqs:
   - { question: "Can I use my current employment contract if last year's income was low?", answer: "A contract may explain current circumstances but does not automatically replace certified past income. Ask immigration what supplementary evidence is accepted for your subtype." }
   - { question: "Can a spouse's income be included?", answer: "Some F-5 categories may allow specified family or household income, while others apply different rules. Confirm the subtype-specific rule before combining amounts." }
 sources:
-  - { title: "Hi Korea - Immigration and Visa Information", url: "https://www.hikorea.go.kr/", type: "official" }
-  - { title: "National Tax Service - Hometax", url: "https://www.hometax.go.kr/", type: "official" }
-  - { title: "Government24 - Government Certificates and Services", url: "https://www.gov.kr/", type: "official" }
+  - {"title":"Government24 – Certificate of Income: purpose and application","url":"https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12100000021","type":"official"}
+  - {"title":"Government24 – National Tax Clearance Certificate","url":"https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12100000011","type":"official"}
+  - {"title":"Hi Korea - Immigration and Visa Information","url":"https://www.hikorea.go.kr/","type":"official"}
+  - {"title":"National Tax Service - Hometax","url":"https://www.hometax.go.kr/","type":"official"}
+  - {"title":"Government24 - Government Certificates and Services","url":"https://www.gov.kr/","type":"official"}
 ---
 
 ### Start with the F-5 subtype
@@ -57,3 +59,7 @@ Compare the certificate with withholding receipts, filed returns, employer detai
 ### Build a reviewer-friendly packet
 
 Place the official subtype checklist first, followed by the income certificate, tax-payment certificates, and only then explanatory records. Add a one-page timeline for employer changes, business income, parental leave, or other facts that create a visible mismatch. Use consistent names, registration numbers, tax years, and translations throughout.
+
+### Build a household evidence index
+
+Two household members supply income certificates for different years. Make an index with the person, document, income year and issue date. Ask whether both incomes may be considered under the particular F-5 route and which year the office requires.

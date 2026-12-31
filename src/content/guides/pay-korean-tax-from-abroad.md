@@ -2,7 +2,7 @@
 title: "How to Pay Korean Tax from Abroad"
 description: "A practical guide for foreigners who left Korea or are overseas and need to check Korean tax payment, Hometax access, or records."
 pubDate: 2026-07-05
-updatedDate: 2026-07-05
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-05
 category: "Hometax Guides"
 difficulty: "Intermediate"
@@ -23,9 +23,11 @@ faqs:
   - { question: "What if I cannot log in to Hometax overseas?", answer: "Check official support options and contact the relevant tax office. Authentication can be a practical barrier." }
   - { question: "Can someone else pay for me?", answer: "Do not rely on informal help without understanding authorization, privacy, and payment risks. Ask official channels what is allowed." }
 sources:
-  - { title: "National Tax Service – English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax – Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
-  - { title: "Wetax – Local Tax Services", url: "https://www.wetax.go.kr/", type: "official" }
+  - {"title":"National Tax Service - Help Desk for Foreign Taxpayers","url":"https://www.nts.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=8328&mi=10795","type":"official"}
+  - {"title":"Government24 – National Tax Payment History Certificate","url":"https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12100000018","type":"official"}
+  - {"title":"National Tax Service – English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax – Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
+  - {"title":"Wetax – Local Tax Services","url":"https://www.wetax.go.kr/","type":"official"}
 ---
 
 ### Why paying from abroad can be harder
@@ -64,3 +66,7 @@ Review the tax year, amount, taxpayer name, and tax type. If the notice came by 
 ### What should you do before leaving Korea?
 
 If possible, set up Hometax, download important certificates, confirm year-end settlement or filing status, and keep payer contact details before departure. This can save a lot of friction later.
+
+### Trace an overseas payment
+
+A transfer leaves an overseas bank but the Korean account still shows an outstanding bill. Compare the assessment reference, value date, currency, fees and recipient amount. Ask the collecting office to trace the payment before sending a duplicate.

@@ -2,7 +2,7 @@
 title: "Korea Tax Filing for Foreigners With Side Income"
 description: "A guide for foreign employees in Korea who also have freelance, tutoring, online, or side income outside their main job."
 pubDate: 2026-07-08
-updatedDate: 2026-07-08
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-08
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -24,9 +24,11 @@ faqs:
   - { question: "Can foreign students or visa holders do side work?", answer: "Tax reporting and immigration work permission are separate. Check visa rules with official immigration guidance before doing side work." }
   - { question: "What if my side income is not on Hometax?", answer: "Ask the payer whether it was reported, check the income category and year, and keep your own records before filing." }
 sources:
-  - { title: "National Tax Service - English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax - Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
-  - { title: "Hi Korea - Immigration and Visa Information", url: "https://www.hikorea.go.kr/", type: "official" }
+  - {"title":"NTS - Guide to Filing 2025 Global Income Tax Return for Foreigners","url":"https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?bbsId=30698&mi=10788&nttSn=1350825","type":"official"}
+  - {"title":"NTS - Withholding tax rates, including resident business income","url":"https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7703&mi=2415","type":"official"}
+  - {"title":"National Tax Service - English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax - Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
+  - {"title":"Hi Korea - Immigration and Visa Information","url":"https://www.hikorea.go.kr/","type":"official"}
 ---
 
 ### Why side income changes the tax question
@@ -79,3 +81,7 @@ When you check Hometax, compare official records with your own records. If you k
 ### When to ask for help
 
 Ask a tax professional if you have multiple payers, unclear income categories, overseas clients, cash payments, missing Hometax income, or visa concerns. A side-income case can be simple, but it can also affect filing, refund estimates, income certificates, and future visa paperwork.
+
+### Reconcile a side gig after settlement
+
+A developer completes payroll settlement and later receives a statement from a weekend client. Match the client’s payer number against the wage receipt. Record any overlap and ask how to include the separate activity without duplicating wages already reported.

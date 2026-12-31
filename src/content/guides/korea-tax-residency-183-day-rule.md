@@ -2,7 +2,7 @@
 title: "Korea Tax Residency 183-Day Rule for Foreigners"
 description: "Understand how foreigners should approach Korea tax residency and the commonly discussed 183-day rule without over-simplifying the result."
 pubDate: 2026-07-05
-updatedDate: 2026-07-05
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-05
 category: "Visa & Tax"
 difficulty: "Intermediate"
@@ -24,8 +24,10 @@ faqs:
   - { question: "Can a tax treaty affect residency?", answer: "A treaty may matter in some cross-border cases, but application depends on facts and documents." }
   - { question: "Should I get professional help?", answer: "Yes, if you have overseas income, remote work, business income, or treaty questions." }
 sources:
-  - { title: "National Tax Service – English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Korean Law Information Center – Korean Laws and Regulations", url: "https://www.law.go.kr/", type: "official" }
+  - {"title":"National Tax Service - Tax Residency FAQ","url":"https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=11742&nttSn=1643","type":"official"}
+  - {"title":"National Tax Service - Individual Income Tax and Benefit Guide for Foreigners 2026","url":"https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?nttSn=1350804","type":"official"}
+  - {"title":"National Tax Service – English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Korean Law Information Center – Korean Laws and Regulations","url":"https://www.law.go.kr/","type":"official"}
 ---
 
 ### Why the 183-day rule is only a starting point
@@ -68,3 +70,9 @@ Create a basic timeline of your stay in Korea and another list of income by coun
 ### What should you do next?
 
 Read the broader [Korean tax residency guide](/guides/korea-tax-residency-foreigners/) and, if filing may be relevant, the [global income tax guide](/guides/global-income-tax-filing-korea-foreigners/). For complex cases, ask a qualified professional who can review your actual records.
+
+When the day count is clear but home or family ties are uncertain, continue with the [residence evidence guide](/guides/korea-tax-residency-foreigners/#build-a-residence-evidence-file).
+
+### Test an incomplete travel calendar
+
+A passport shows a departure but no corresponding entry stamp because an automated gate was used. Request official entry and exit records. Mark uncertain dates explicitly and document housing and employment ties before drawing conclusions from the count.

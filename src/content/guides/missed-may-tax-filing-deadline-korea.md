@@ -2,7 +2,7 @@
 title: "Missed the May Tax Filing Deadline in Korea?"
 description: "What foreigners should check after missing Korea's May income tax filing deadline, including records, payment, refunds, Hometax access, and professional help."
 pubDate: 2026-07-08
-updatedDate: 2026-07-08
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-08
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -79,3 +79,7 @@ Use official NTS or Hometax information for general procedures. For personal cal
 ### What not to do
 
 Do not assume the issue is small because the income was small. Do not assume 3.3% withholding guarantees a refund. Do not pay a tax amount from an unofficial message without verifying it through official channels. And do not wait until next May if the missed filing relates to a previous tax year.
+
+### Find evidence of acceptance
+
+A filer saved a PDF in May but cannot find a receipt number. Look for the accepted return under the same taxpayer, tax year and filing type. Ask the office to confirm submission status before choosing a late return or a correction.

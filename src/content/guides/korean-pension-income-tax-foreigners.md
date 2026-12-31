@@ -4,7 +4,7 @@ seoTitle: "Korea Pension Income Tax Guide for Foreigners"
 thumbnailSuggestion: "Pension payment statement crossing Korea and overseas locations, with withholding and filing checkboxes."
 description: "How foreigners should review Korean pension income tax, including National Pension, private pension accounts, lump sums, withholding, residence, and treaties."
 pubDate: 2026-08-08
-updatedDate: 2026-08-08
+updatedDate: 2026-12-31
 lastReviewed: 2026-08-08
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -42,3 +42,15 @@ Determine tax residence when the payment is made and read the relevant treaty ar
 ### Reconcile withholding
 
 Keep the gross payment, tax withheld, exchange-rate evidence, and foreign-country reporting. If tax was withheld inconsistently with a treaty, review the refund or correction procedure promptly.
+
+### Identify each payment stream
+
+| Situation | What to check |
+|---|---|
+| Regular public pension | Request the annual pension statement, payment country and tax withheld. Identify the scheme before reading a treaty article. |
+| Employer retirement benefit | Check the former employer’s retirement statement and whether payment went to a plan or directly to the recipient. |
+| Private plan distribution | Ask the provider for a split between contributions and earnings and identify any amount rolled into another account. |
+
+### Separate a pension from a withdrawal
+
+A retiree receives monthly pension payments and a one-time transfer from an old plan. Request a separate annual statement for each plan, including any foreign tax retained. Record the type of benefit, service period and payer country before checking the treaty. Keep currency conversion records for each payment stream.

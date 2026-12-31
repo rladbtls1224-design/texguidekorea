@@ -8,7 +8,7 @@ description: Received a Korean VAT preliminary payment notice? Check your
   taxpayer type, payment details, exceptions, and how the amount connects to
   your final VAT return.
 pubDate: 2026-10-10
-updatedDate: 2026-10-10
+updatedDate: 2026-12-31
 lastReviewed: 2026-10-10
 category: Hometax Guides
 difficulty: Intermediate
@@ -129,3 +129,7 @@ A useful folder contains the notice, prior final return, current ledger, invoice
 ### Before the deadline
 
 Check the current announcement again if your business may qualify for special relief. Confirm the actual status of any extension or alternative filing instead of assuming that another business's treatment applies. Ask the tax office or a qualified representative when the taxpayer category, amount or procedure remains unclear.
+
+### Match a preliminary notice to a final return
+
+A business receives an interim VAT notice and later prepares the full return. Record the notice number, period, paid amount and transfer date. Compare the prior-payment field to that receipt before authorizing the final payment.

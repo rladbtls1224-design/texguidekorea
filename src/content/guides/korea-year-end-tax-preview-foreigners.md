@@ -5,7 +5,7 @@
   "thumbnailSuggestion": "1200x630 navy and teal editorial illustration: an estimated-tax worksheet beside an October-to-December calendar. Headline TAX PREVIEW. No official seals, real account details or guaranteed refund claims.",
   "description": "Prepare for Korea's 2026 Hometax year-end tax preview: service dates, salary inputs, refund estimates, and checks for foreign employees.",
   "pubDate": "2026-10-24",
-  "updatedDate": "2026-10-24",
+  "updatedDate": "2026-12-31",
   "lastReviewed": "2026-10-24",
   "category": "Year-End Settlement",
   "difficulty": "Intermediate",
@@ -115,8 +115,8 @@
       "type": "official"
     },
     {
-      "title": "Korean government legal guidance — Tax benefits for foreign nationals",
-      "url": "https://m.easylaw.go.kr/MOM/SubCsmOvRetrieve.laf?ccfNo=1&cciNo=1&cnpClsNo=1&csmSeq=2497&langCd=700101",
+      "title": "Restriction of Special Taxation Act, Article 18-2 — foreign workers",
+      "url": "https://www.law.go.kr/법령/조세특례제한법/제18조의2",
       "type": "official"
     },
     {
@@ -178,7 +178,7 @@ Ask payroll these questions:
 - Are previous-employer figures included correctly?
 - Is a treaty exemption or special election relevant to these wages?
 
-For the foreign-worker flat-tax option, [official legal guidance](https://m.easylaw.go.kr/MOM/SubCsmOvRetrieve.laf?ccfNo=1&cciNo=1&cnpClsNo=1&csmSeq=2497&langCd=700101) states that eligible workers electing the special treatment cannot also use the ordinary exemptions, deductions and credits covered by that restriction. An ordinary deduction-based forecast therefore needs a separate comparison with the eligible special treatment.
+For the foreign-worker flat-tax option, [official legal guidance](https://www.law.go.kr/법령/조세특례제한법/제18조의2) states that eligible workers electing the special treatment cannot also use the ordinary exemptions, deductions and credits covered by that restriction. An ordinary deduction-based forecast therefore needs a separate comparison with the eligible special treatment.
 
 Do not switch tax methods solely because one screen shows a larger refund. Compare final liabilities using consistent compensation figures and confirm eligibility. See the [foreign-worker flat-tax guide](/guides/flat-tax-rate-foreign-workers-korea/).
 
@@ -218,3 +218,6 @@ Continue your employer's actual settlement process. Freelance or other income ma
 
 The useful outcome is a documented forecast and fewer unresolved questions when final settlement begins.
 
+### Compare a preview with the final figure
+
+An employee previews annual tax before a December bonus. Save the assumptions for remaining wages and deductions. When the final receipt arrives, replace projected amounts one at a time to identify which input explains the difference.

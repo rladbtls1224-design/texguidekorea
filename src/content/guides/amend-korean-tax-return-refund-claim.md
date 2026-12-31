@@ -4,7 +4,7 @@ seoTitle: "Amend Korean Tax Return and Claim a Refund"
 thumbnailSuggestion: "Original tax return changing to a corrected return, refund arrow, calendar, and Hometax screen motif."
 description: "How foreigners can correct a Korean tax return, distinguish an additional-tax amendment from a refund claim, and organize evidence before filing."
 pubDate: 2026-08-07
-updatedDate: 2026-08-07
+updatedDate: 2026-12-31
 lastReviewed: 2026-08-07
 category: "Hometax Guides"
 difficulty: "Intermediate"
@@ -42,3 +42,15 @@ Create a one-page reconciliation from the original figures to the corrected figu
 ### Track both taxes
 
 Monitor the NTS decision, refund account, and any separate local income tax correction. Keep submission receipts and notices until the process is complete.
+
+### Which filing record can you find?
+
+| Situation | What to check |
+|---|---|
+| An accepted return with income omitted | Compare original and corrected totals. Ask about 수정신고 and any additional payment before selecting a form. |
+| An accepted return showing too much tax | Keep the proof of the missing credit or duplicated income. Ask whether 경정청구 applies and confirm the claim deadline. |
+| Only a draft or payment receipt | Check submission history first. If no return was accepted, ask about 기한후신고. Payment alone cannot identify the accepted version. |
+
+### Find the version that needs correcting
+
+A freelancer finds a second payer statement after filing. Before editing anything, download the accepted return and its submission receipt. Compare the payer number and gross amount with the return attachments. A statement dated later can replace an earlier one. Ask whether it adds income or corrects a figure already included, then check which correction procedure fits.

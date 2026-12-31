@@ -8,7 +8,7 @@ description: Selling overseas shares while living in Korea? Review residence
   history, overseas-share tax rules, KRW gain records, losses, and filing
   preparation.
 pubDate: 2026-10-13
-updatedDate: 2026-10-13
+updatedDate: 2026-12-31
 lastReviewed: 2026-10-13
 category: Income Tax
 difficulty: Intermediate
@@ -143,3 +143,7 @@ Keep capital gains preparation separate from dividend reporting and ordinary ann
 Confirm residence history, asset classification and available acquisition evidence before a large or complex disposal. Keep copies of the calculation, submitted return and payment confirmation. Also assess overseas financial-account reporting separately; a capital gains return is not a substitute for that review.
 
 This guide was reviewed on October 13, 2026. Recheck the official rules for the disposal year, especially where residence, inherited or gifted holdings, employee awards or cross-border relief affect the result.
+
+### Reconcile a partial sale across brokers
+
+An investor transfers 80 shares between brokers and sells 30. The receiving broker shows no acquisition cost. Retrieve the original purchase confirmation and transfer statement before estimating a gain. Keep the remaining 50 shares identifiable in the cost records.

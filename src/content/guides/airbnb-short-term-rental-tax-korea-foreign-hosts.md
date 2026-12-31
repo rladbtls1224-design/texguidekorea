@@ -4,7 +4,7 @@ seoTitle: "Airbnb and Short-Term Rental Tax in Korea"
 thumbnailSuggestion: "16:9 apartment calendar with guest stays, platform payout, lodging-registration check, income-tax folder, and VAT receipt trail; modern editorial infographic in navy, teal, and coral; do not use the Airbnb logo or display currency amounts."
 description: "A practical guide for foreign hosts reviewing Korean income tax, VAT, lodging permission, platform payouts, expenses, and records for short-term rentals."
 pubDate: 2026-10-01
-updatedDate: 2026-10-01
+updatedDate: 2026-12-31
 lastReviewed: 2026-10-01
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -53,3 +53,7 @@ The NTS has a dedicated tax guide for shared-accommodation operators, including 
 ### Allocate mixed-use costs
 
 For a property also used personally, support the guest-use portion with an occupancy calendar and a reasonable method. Repairs, furniture, utilities, cleaning, management, interest, and depreciation can follow different rules. Keep invoices in the taxpayer's or business's correct name and do not deduct deposits or loan principal as ordinary expenses.
+
+### Reconcile one booking
+
+A guest pays ₩330,000, including a ₩30,000 cleaning fee. The platform retains ₩24,000 and deposits ₩306,000. Match the reservation ID to the payout and show the fee separately. If the host also pays a cleaner, keep that invoice in a different row. The guest charge and cleaner payment describe different transactions.

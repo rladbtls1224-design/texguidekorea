@@ -2,7 +2,7 @@
 title: "How to Visit a Korean Tax Office as a Foreigner"
 description: "What foreigners should prepare before visiting a Korean tax office for filing, certificates, refund questions, missing income, or Hometax problems."
 pubDate: 2026-07-13
-updatedDate: 2026-07-13
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-13
 category: "Hometax Guides"
 difficulty: "Beginner"
@@ -23,8 +23,10 @@ faqs:
   - { question: "Can the tax office fix missing income?", answer: "It may guide you, but payer reporting problems may also require the employer or payer to correct records." }
   - { question: "Will the tax office give immigration advice?", answer: "It can explain tax records, but immigration document acceptance should be confirmed with immigration or the requesting office." }
 sources:
-  - { title: "National Tax Service - English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax - Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
+  - {"title":"National Tax Service - Help Desk for Foreign Taxpayers","url":"https://www.nts.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=8328&mi=10795","type":"official"}
+  - {"title":"National Tax Service - Requesting Services and Certificates","url":"https://www.nts.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=238887&mi=40009","type":"official"}
+  - {"title":"National Tax Service - English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax - Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
 ---
 
 ### Prepare the question before the visit
@@ -38,3 +40,15 @@ Bring payslips, contracts, bank deposits, withholding receipts, tax notices, and
 ### After the visit
 
 Save any receipt, filing confirmation, or explanation. If the office tells you to ask your employer or payer for correction, write down exactly what record needs to be corrected.
+
+### Useful phrases at the counter
+
+| Situation | What to check |
+|---|---|
+| Which desk handles this request? | 어느 창구로 가면 될까요? Show the exact certificate name or a redacted checklist so staff can direct you. |
+| Can I get an English copy? | 영문으로 발급받을 수 있나요? Check whether the name matches the spelling required by the recipient. |
+| What else do I need? | 추가로 필요한 서류가 무엇인가요? Ask staff to write down the missing document and whether a return visit is required. |
+
+### Prepare a one-page counter request
+
+Write the Korean document name, income year, reason for the request and deadline. For example, “2025년 귀속 소득금액증명을 발급받고 싶습니다” asks for a certificate of income for 2025. Replace the year as needed. Check the name and period on the printout before leaving the desk.

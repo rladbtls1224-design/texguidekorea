@@ -8,7 +8,7 @@ description: Understand Korean income tax interim prepayment notices, first-half
   estimated reporting, exemptions, and the records foreign business owners
   should prepare.
 pubDate: 2026-10-11
-updatedDate: 2026-10-11
+updatedDate: 2026-12-31
 lastReviewed: 2026-10-11
 category: Income Tax
 difficulty: Intermediate
@@ -125,3 +125,7 @@ If you need online payment navigation, see [how to pay Korean tax online](/proce
 Store the interim notice, payment confirmation and any estimated return together. When preparing the annual return, compare these records with the prepaid tax shown in the calculation. Investigate mismatches instead of entering the same amount twice or assuming it was imported.
 
 This guide was reviewed on October 11, 2026. Recheck official November instructions and your own notice before acting, because later relief or individual extensions may affect the payment date. Complex residence, bookkeeping or classification questions need an individual review.
+
+### Read a notice against the bank history
+
+A taxpayer receives an interim bill after making an unrelated payment. Compare the tax period, reference number and payment type on both documents. If the amounts happen to match, still obtain confirmation of which liability the transfer cleared.

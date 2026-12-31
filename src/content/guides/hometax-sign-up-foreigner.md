@@ -3,7 +3,7 @@
   "title": "How to Sign Up for Hometax as a Foreigner",
   "description": "Set up Hometax access as a foreign resident: prepare identity records, choose authentication, test the task you need, and handle failed registration.",
   "pubDate": "2026-07-04",
-  "updatedDate": "2026-10-26",
+  "updatedDate": "2026-12-31",
   "lastReviewed": "2026-10-26",
   "category": "Hometax Guides",
   "difficulty": "Beginner",
@@ -134,3 +134,7 @@ Ask the provider when the failure happens in its app; ask Hometax support when i
 Mina creates an ID successfully and assumes her visa paperwork is ready. When she opens the certificate service, it requests additional authentication. She completes that step and then checks the requested tax year. The useful checkpoint was opening the required document service, not merely receiving an account-completion message.
 
 If you already have an account but access fails, use the [login troubleshooting guide](/guides/hometax-login-problems-foreigners/). Once access works, continue to the [income certificate procedure](/procedures/how-to-get-income-certificate/) or [filing procedure](/procedures/how-to-file-income-tax-on-hometax/).
+
+### Run a low-risk access check
+
+After registration, sign out and back in using the method you expect to use at filing time. Confirm the correct personal or business profile appears and that you can open a records page. Resolve a name mismatch before starting a return.

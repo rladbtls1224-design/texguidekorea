@@ -2,7 +2,7 @@
 title: "Korean Tax vs National Pension and Health Insurance for Foreigners"
 description: "Understand the difference between income tax, local income tax, national pension, and health insurance deductions on Korean payslips."
 pubDate: 2026-07-08
-updatedDate: 2026-07-08
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-08
 category: "Income Tax"
 difficulty: "Beginner"
@@ -24,10 +24,12 @@ faqs:
   - { question: "Why do I see income tax and local income tax?", answer: "Local income tax is connected to income tax but can appear separately. Check payment and filing records carefully." }
   - { question: "Which deduction affects year-end settlement?", answer: "Income tax withholding is directly connected to year-end settlement. Pension and insurance may also affect records, but they are separate systems." }
 sources:
-  - { title: "National Tax Service - English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax - Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
-  - { title: "National Pension Service", url: "https://www.nps.or.kr/", type: "official" }
-  - { title: "National Health Insurance Service", url: "https://www.nhis.or.kr/", type: "official" }
+  - {"title":"National Pension Service - Social Security Agreement Country Guide","url":"https://www.nps.or.kr/eng/soclsecuagre/ctrtcny/getOHAI0025M0.do?div=03&menuId=MN24001394","type":"official"}
+  - {"title":"National Tax Service - 2025 Year-End Tax Settlement Manual for Foreigners","url":"https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=10790&nttSn=1347688","type":"official"}
+  - {"title":"National Tax Service - English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax - Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
+  - {"title":"National Pension Service","url":"https://www.nps.or.kr/","type":"official"}
+  - {"title":"National Health Insurance Service","url":"https://www.nhis.or.kr/","type":"official"}
 ---
 
 ### Why payslip deductions are confusing
@@ -78,3 +80,7 @@ Ask for a clear payslip, a withholding receipt, and year-end settlement records.
 ### When to get help
 
 Ask for help if your payslip deductions seem inconsistent, if your employer cannot explain withholding, if you changed jobs, or if you are leaving Korea and expecting refunds from more than one system. The amounts may look similar on a payslip, but the rules behind them are different.
+
+### Explain a difference in net pay
+
+An employee’s national income tax falls by ₩30,000 while an insurance adjustment rises by ₩45,000. With other items unchanged, take-home pay falls by ₩15,000. Match the two changes to their respective statements before asking payroll about an apparent missing refund.

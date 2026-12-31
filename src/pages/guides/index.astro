@@ -8,7 +8,7 @@ import { getCollection } from 'astro:content';
 import { categories as categoryCards } from '../../data/categories';
 import { isGuidePublic } from '../../data/recommendedGuidePublication';
 
-const guides = (await getCollection('guides', (entry) => isGuidePublic(entry.slug))).sort((a, b) => b.data.updatedDate.valueOf() - a.data.updatedDate.valueOf());
+const guides = (await getCollection('guides', (entry) => isGuidePublic(entry.slug))).sort((a, b) => b.data.updatedDate.valueOf() - a.data.updatedDate.valueOf() || b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 const categories = [...new Set(guides.map((guide) => guide.data.category))];
 const officialSources = [
   { title: 'National Tax Service - English Website', url: 'https://www.nts.go.kr/english/main.do', type: 'official' },

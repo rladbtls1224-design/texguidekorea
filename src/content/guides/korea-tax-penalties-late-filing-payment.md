@@ -4,7 +4,7 @@ seoTitle: "Korea Tax Penalties for Late Filing and Payment"
 thumbnailSuggestion: "Missed deadline calendar leading to separate filing and payment penalty paths, with a corrective-action checklist; calm, non-alarmist styling."
 description: "What foreigners should know about Korean late-filing, underreporting, and late-payment penalties, and how prompt correction and documented review can reduce further risk."
 pubDate: 2026-08-16
-updatedDate: 2026-08-16
+updatedDate: 2026-12-31
 lastReviewed: 2026-08-16
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -48,3 +48,7 @@ The timing of a late return or amended return can affect available reductions. D
 ### Close the national and local tax loop
 
 After correcting national income tax, confirm the connected local income tax return and payment. Save acceptance receipts, payment confirmations, and the final account balance so a later visa, banking, or tax-payment certificate request is not surprised by an unresolved amount.
+
+### Reconstruct a late payment
+
+A return was accepted on time but the bank rejected the debit. Save the filing receipt, failed transfer message and successful payment date. Ask the office to separate any filing issue from the unpaid balance and identify the calculation period.

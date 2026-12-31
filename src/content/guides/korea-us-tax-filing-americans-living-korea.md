@@ -4,7 +4,7 @@ seoTitle: "Korea and U.S. Tax Guide for Americans Living in Korea"
 thumbnailSuggestion: "16:9 editorial two-country filing desk with a Korean withholding receipt, U.S. Form 1040, treaty document, foreign tax credit shield, and separate Korea and U.S. deadline calendars; navy, teal, and one red deadline accent; no flags dominating the image or tiny text."
 description: "How Americans living in Korea should separate Korean and U.S. filing duties, coordinate foreign tax credits or exclusions, and organize cross-border records."
 pubDate: 2026-09-19
-updatedDate: 2026-09-19
+updatedDate: 2026-12-31
 lastReviewed: 2026-09-19
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -46,3 +46,6 @@ The foreign tax credit generally addresses qualifying Korean income tax paid on 
 
 U.S. account reporting, including FBAR when applicable, is separate from income tax. Korean filing, U.S. filing, payment, extensions, and information returns can have different deadlines. Preserve Korean certificates, English translations where useful, account maximums, exchange-rate workpapers, and amended-return records.
 
+### Match Korean and US reporting periods
+
+A Korean statement covers January to December but a US brokerage correction arrives later. Save the date and version of each document. Maintain a currency worksheet so both preparers can trace the same payment even if their reporting categories differ.

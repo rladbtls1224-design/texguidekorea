@@ -4,7 +4,7 @@ seoTitle: "Korea Tax Invoice vs Cash Receipt vs Card Receipt"
 thumbnailSuggestion: "16:9 editorial comparison of three Korean transaction documents with simple buyer, VAT, expense-proof, and Hometax labels; navy and teal grid, amber check marks, no logos or unreadable form text."
 description: "A plain-English comparison of Korean tax invoices, cash receipts, and credit-card receipts for foreign freelancers and business owners."
 pubDate: 2026-09-02
-updatedDate: 2026-09-02
+updatedDate: 2026-12-31
 lastReviewed: 2026-09-02
 category: "3.3% Freelancer Tax"
 difficulty: "Beginner"
@@ -24,6 +24,8 @@ faqs:
   - { question: "Is a bank transfer proof of a deductible purchase?", answer: "It proves payment but may not satisfy the tax-invoice or qualified-receipt requirements. Keep the contract and required tax evidence as well." }
   - { question: "Can I use a personal cash receipt for business VAT?", answer: "Do not assume so. Request expense-proof issuance using the registered business identifier and verify how it appears in Hometax." }
 sources:
+  - {"title":"National Tax Service - VAT Overview","url":"https://s.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7693&mi=2401","type":"official"}
+  - {"title":"National Tax Service - Simplified Bookkeeping and Expense Evidence Guide","url":"https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7670&mi=2231","type":"official"}
   - { title: "National Tax Service - English VAT Return and Tax Forms", url: "https://www.nts.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=8664&mi=10791", type: "official" }
 ---
 
@@ -42,3 +44,7 @@ One purchase should appear once in the expense and VAT ledgers. When a payment m
 ### Check Hometax and retain context
 
 Download or review the available purchase data, then match it to contracts, delivery, payment, and business purpose. Hometax data helps reconciliation but does not prove that every item is deductible or business-related.
+
+### Avoid three entries for one purchase
+
+A supplier sends a tax invoice, a card slip and a delivery note for one printer. Match supplier number, amount and date. Store one purchase record with three attachments and identify which document supports each filing question.

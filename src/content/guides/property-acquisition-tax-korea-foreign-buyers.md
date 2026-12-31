@@ -4,7 +4,7 @@ seoTitle: "Korea Property Acquisition Tax for Foreign Buyers"
 thumbnailSuggestion: "Home purchase contract moving through payment, local-tax notice, and registration steps, with a foreign buyer and a calculator; no exact rate printed on the image."
 description: "A guide to Korean acquisition tax for foreign property buyers, including the tax base, home-count and use factors, local surtaxes, reporting, payment, and purchase records."
 pubDate: 2026-08-15
-updatedDate: 2026-08-15
+updatedDate: 2026-12-31
 lastReviewed: 2026-08-15
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -49,3 +49,7 @@ The tax date may depend on payment, registration, contract, construction complet
 ### Preserve the purchase file
 
 Keep the contract, bank remittances, foreign-exchange documents, tax return, receipts, register, and professional invoices for as long as the property is owned and through the later sale review. Reconstructing acquisition basis years later is expensive and can reduce the amount of cost you can support.
+
+### Separate closing costs from purchase price
+
+A buyer transfers a single balance to a closing agent. Obtain an itemized settlement showing price, registration expenses, taxes and fees. Match each official receipt to the property and purchaser before using the figures in a later sale calculation.

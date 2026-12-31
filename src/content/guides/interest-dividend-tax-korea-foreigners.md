@@ -4,7 +4,7 @@ seoTitle: "Korea Interest and Dividend Tax for Foreigners"
 thumbnailSuggestion: "Korean bank account and stock dividend statement feeding into a tax summary with restrained finance styling."
 description: "How Korean and overseas interest and dividends may be taxed for foreign residents and non-residents, including withholding, aggregation, and treaties."
 pubDate: 2026-08-01
-updatedDate: 2026-08-01
+updatedDate: 2026-12-31
 lastReviewed: 2026-08-01
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -26,7 +26,7 @@ faqs:
 sources:
   - { title: "National Tax Service - Interest and Dividend Income Withholding", url: "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7914&mi=40359", type: "official" }
   - { title: "National Tax Service - Tax Residency FAQ", url: "https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=11742&nttSn=1643", type: "official" }
-  - { title: "National Tax Service - Tax Treaties", url: "https://www.nts.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=8812&mi=20264", type: "official" }
+  - { title: "National Tax Service - Tax Treaties", url: "https://nts.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=8810&mi=20251", type: "official" }
 ---
 
 ### Classify the taxpayer and the payment
@@ -44,3 +44,7 @@ Korean residents with total interest and dividend income above the applicable an
 ### Include cross-border relief
 
 For overseas income, confirm whether it belongs in the Korean tax base and whether qualifying foreign tax is creditable. For Korean-source payments to a non-resident, review the treaty rate and required claim procedure before payment where possible.
+
+### Read a dividend voucher
+
+A broker records a gross dividend of 100 units, tax of 15 and a custody charge of 2. The account increases by 83. Keep four columns so the fee does not inflate the tax figure. Preserve the currency and payment date for conversion.

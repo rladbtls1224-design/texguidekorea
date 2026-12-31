@@ -5,7 +5,7 @@
   "thumbnailSuggestion": "1200x630 navy and teal editorial illustration showing a passenger car and a mileage log with separate business and personal distances. Headline BUSINESS CAR LOG.",
   "description": "Learn how Korean sole proprietors document business-car mileage, check dedicated insurance, and apply passenger-car income-tax and VAT rules.",
   "pubDate": "2026-12-21",
-  "updatedDate": "2026-12-21",
+  "updatedDate": "2026-12-31",
   "lastReviewed": "2026-12-21",
   "category": "Income Tax",
   "difficulty": "Intermediate",
@@ -129,3 +129,7 @@ For covered owned cars, the decree specifies five-year straight-line depreciatio
 ### Review VAT independently
 
 VAT Act Article 39 generally excludes input VAT on purchases, rentals and maintenance of covered passenger cars, with exceptions for direct business use in specified sectors. Keep the invoices and confirm the car and activity under the VAT rules before claiming input tax. [VAT Act Article 39](https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1022765485).
+
+### Record a mixed trip
+
+A driver travels 32 km to a supplier, then 8 km to a private appointment. Log the odometer reading at the supplier and identify the invoice or meeting behind the first leg. Leave the private leg separately identified when reconciling the day’s distance.

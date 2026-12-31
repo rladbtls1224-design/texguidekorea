@@ -5,7 +5,7 @@
   "thumbnailSuggestion": "1200x630 navy and teal editorial illustration: a small company building, employee and eligibility checklist. Headline SME TAX RELIEF. No government seals or guaranteed refund claims.",
   "description": "Check Korea's SME employee income tax reduction: qualifying workers and employers, rates, annual cap, application steps, and foreign-worker flat-tax restrictions.",
   "pubDate": "2026-10-25",
-  "updatedDate": "2026-10-25",
+  "updatedDate": "2026-12-31",
   "lastReviewed": "2026-10-25",
   "category": "Year-End Settlement",
   "difficulty": "Intermediate",
@@ -100,7 +100,7 @@
     },
     {
       "title": "Enforcement Decree, Article 27 — worker categories, exclusions, industries and application",
-      "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0027&lsiSeq=288915&urlMode=lsScJoRltInfoR",
+      "url": "https://www.law.go.kr/법령/조세특례제한법시행령/제27조",
       "type": "official"
     },
     {
@@ -138,7 +138,7 @@ Changing employers does not ordinarily restart the original reduction clock. The
 
 ### Can foreign workers qualify?
 
-Our reading of the cited law is that nationality alone is not a general exclusion: [Article 30](https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1028573657) and [Decree Article 27](https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0027&lsiSeq=288915&urlMode=lsScJoRltInfoR) define qualifying categories and exclusions without a blanket Korean-citizenship condition. This is a statutory reading, not approval of an individual claim.
+Our reading of the cited law is that nationality alone is not a general exclusion: [Article 30](https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1028573657) and [Decree Article 27](https://www.law.go.kr/법령/조세특례제한법시행령/제27조) define qualifying categories and exclusions without a blanket Korean-citizenship condition. This is a statutory reading, not approval of an individual claim.
 
 Under Article 27, the young-worker category generally uses age 15–34 at contract signing; the older-worker category uses age 60 or above. A military-service age adjustment applies only to the service specified in the rule. Do not assume overseas service qualifies.
 
@@ -195,3 +195,6 @@ Create a short record of unresolved questions: employer eligibility, original st
 
 Use your [withholding receipt](/guides/withholding-tax-receipt-korea/) to reconcile the outcome. If you changed employers, keep the [job-change checklist](/guides/job-change-year-end-settlement-korea-foreigners/) beside the application. For an earlier-year omission, review [correction and refund-claim options](/guides/amend-korean-tax-return-refund-claim/) with the tax office or representative.
 
+### Verify the employer behind a brand
+
+An employee moves to another branch with the same logo but a new employer number. Request the legal employer name and effective date from HR. Compare these with the earlier reduction application before assuming the payroll treatment transfers.

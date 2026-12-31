@@ -2,7 +2,7 @@
 title: "Why Is My Income Missing on Hometax?"
 description: "Common reasons your Korean income does not appear on Hometax, what foreigners should check, and when to ask an employer, payer, or tax office for help."
 pubDate: 2026-07-07
-updatedDate: 2026-07-07
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-07
 category: "Hometax Guides"
 difficulty: "Beginner"
@@ -110,3 +110,7 @@ Visa proof can also be affected. A certificate of income usually reflects offici
 ### When to get help
 
 Get help before the filing deadline if the missing amount is large, the payer refuses to provide a receipt, the income affects visa renewal, or you are not sure whether the income is salary, business income, or other income. For complex cases, a tax professional or the district tax office can help you decide whether to file, amend, or request a correction from the payer.
+
+### Check the payer’s legal name
+
+A platform statement lists a brand, but the income record lists a settlement company. Compare the business number on the annual statement with the payer’s confirmation. Ask for the submission date and any correction reference before reporting missing income.

@@ -4,7 +4,7 @@ seoTitle: "F-4 Visa Tax Guide for Overseas Koreans in Korea"
 thumbnailSuggestion: "16:9 professional editorial scene with an F-4 residence card silhouette beside Korean salary, freelance, and overseas income streams, a residency decision tree, and a May filing calendar; navy, teal, and warm red accents; no official logos or dense text."
 description: "A practical Korean tax guide for F-4 visa holders covering residence, employment and freelance income, overseas income, year-end settlement, and records."
 pubDate: 2026-09-22
-updatedDate: 2026-09-22
+updatedDate: 2026-12-31
 lastReviewed: 2026-09-22
 category: "Visa & Tax"
 difficulty: "Beginner"
@@ -45,3 +45,6 @@ For each overseas item, record the country, payer, income type, service location
 
 Obtain every withholding receipt after a job change, compare it with Hometax, and identify income not included in employer settlement. Preserve residence, exchange-rate, foreign-tax, and expense records before the May filing window.
 
+### Separate an old address from current ties
+
+An overseas Korean retains a family address in Korea while working abroad. Prepare a dated list of homes available, family moves, job sites and visits. Ask about the specific year under review instead of using the visa issue date as the start of residence.

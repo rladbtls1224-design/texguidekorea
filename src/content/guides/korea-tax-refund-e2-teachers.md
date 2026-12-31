@@ -2,7 +2,7 @@
 title: "Korea Tax Refund for E-2 Teachers"
 description: "A cautious guide for E-2 teachers in Korea who want to understand tax refund checks, year-end settlement, Hometax, and filing basics."
 pubDate: 2026-07-05
-updatedDate: 2026-07-05
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-05
 category: "Income Tax"
 difficulty: "Beginner"
@@ -24,8 +24,10 @@ faqs:
   - { question: "Where can E-2 teachers check refund status?", answer: "Refund status may be checked through Hometax or Sontax if the relevant filing or adjustment record is available." }
   - { question: "Should I ask my employer for documents?", answer: "Yes. Ask for salary records and withholding receipts, especially if you leave the job before tax documents are issued." }
 sources:
-  - { title: "National Tax Service – English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax – Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
+  - {"title":"NTS — 2026 year-end settlement refund guidance and employer/direct-payment distinctions","url":"https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2307&nttSn=1349564","type":"official"}
+  - {"title":"NTS - Wage income: year-end settlement timing and calculation","url":"https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7870&mi=6591","type":"official"}
+  - {"title":"National Tax Service – English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax – Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
 ---
 
 ### How E-2 teacher tax refunds usually work
@@ -70,3 +72,9 @@ Start with your payroll records. Look at gross salary, withheld income tax, loca
 Check whether the refund was processed through payroll, Hometax, or another official route. A school may include an adjustment in salary, while a filing-related refund may appear differently. If you cannot match the amount, ask for a written breakdown rather than relying on verbal explanations.
 
 For the next step, read the [year-end settlement guide](/guides/year-end-tax-settlement-foreigners/) and the [refund status procedure](/procedures/how-to-check-tax-refund-status/). If your situation includes more than salary income, also review the [Korea income tax filing guide](/guides/korea-income-tax-filing-foreigners/).
+
+If an organizer paid you a separate fee, compare it with the [teaching fee example](/guides/korea-33-tax-refund-english-teachers/#a-teaching-fee-lands-short).
+
+### Follow the school payroll adjustment
+
+An E-2 teacher receives a settlement receipt in February and sees a change in March pay. Compare the settlement adjustment with the March payslip line by line, separating insurance corrections and bonuses. Ask the school which payday carried the adjustment. For a separately paid workshop, obtain the organizer’s own statement.

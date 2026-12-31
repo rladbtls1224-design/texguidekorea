@@ -4,7 +4,7 @@ seoTitle: "Korea Bookkeeping Guide for Foreign Freelancers"
 thumbnailSuggestion: "Organized sales ledger, expense receipts, bank statement, and simple-versus-double-entry comparison."
 description: "A practical Korean bookkeeping guide for foreign freelancers and sole proprietors, covering ledgers, evidence, expense records, filing methods, and retention."
 pubDate: 2026-08-10
-updatedDate: 2026-08-10
+updatedDate: 2026-12-31
 lastReviewed: 2026-08-10
 category: "3.3% Freelancer Tax"
 difficulty: "Intermediate"
@@ -23,6 +23,7 @@ faqs:
   - { question: "Can bank statements replace receipts?", answer: "Usually not by themselves. They show payment but may not establish supplier, VAT evidence, or business purpose." }
   - { question: "Should I use simple or double-entry books?", answer: "The answer depends on current legal thresholds, business category, prior revenue, and available incentives or penalties." }
 sources:
+  - {"title":"National Tax Service - Simplified Bookkeeping and Expense Evidence Guide","url":"https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7670&mi=2231","type":"official"}
   - { title: "National Tax Service - 2026 Income Tax Guide for Foreigners", url: "https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?nttSn=1350804", type: "official" }
   - { title: "National Tax Service - English Tax Forms", url: "https://www.nts.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=8664&mi=10791", type: "official" }
 ---
@@ -42,3 +43,15 @@ Actual bookkeeping, simplified books, and expense-rate methods are not interchan
 ### Retain a connected file
 
 Every return number should trace back to a ledger and source document. Store contracts, invoices, bank data, tax certificates, asset records, and filed returns with reliable backups.
+
+### Build a ledger you can trace
+
+| Situation | What to check |
+|---|---|
+| Client invoice | Assign a reference and record gross fee, currency, client and service date. Keep cancelled invoices with their replacements. |
+| Bank transaction | Record the net deposit, bank charges and withholding in separate columns linked to the invoice reference. |
+| Year-end check | Reconcile client totals to payer statements. Ask which bookkeeping method applies using the activity code and revenue for the relevant prior period. |
+
+### Build a month-end reconciliation
+
+A designer invoices ₩800,000 in March and receives ₩773,600 in April. The payer statement shows ₩26,400 withheld. Keep the invoice date, service period and cash date in separate columns. The two amounts reconcile to ₩800,000. Do not enter a second sale when the bank feed imports the deposit. Confirm the reporting period separately.

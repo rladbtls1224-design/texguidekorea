@@ -2,7 +2,7 @@
 title: "F-6 Visa Income Proof and Tax Documents"
 description: "A guide to income proof and Korean tax documents that F-6 visa holders or families may need for administrative purposes."
 pubDate: 2026-07-05
-updatedDate: 2026-07-05
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-05
 category: "Visa & Tax"
 difficulty: "Beginner"
@@ -24,9 +24,11 @@ faqs:
   - { question: "Is a spouse's income certificate enough?", answer: "That depends on the administrative process and family facts. Check official instructions rather than assuming." }
   - { question: "What if income is missing from official records?", answer: "Check reporting status with the employer or payer and ask the relevant office what alternative documents are accepted." }
 sources:
-  - { title: "Hi Korea – Immigration and Visa Information", url: "https://www.hikorea.go.kr/", type: "official" }
-  - { title: "Hometax – Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
-  - { title: "Government24 – Government Services and Certificates", url: "https://www.gov.kr/", type: "official" }
+  - {"title":"Government24 – Certificate of Income: purpose and application","url":"https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12100000021","type":"official"}
+  - {"title":"National Tax Service - Requesting Services and Certificates","url":"https://www.nts.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=238887&mi=40009","type":"official"}
+  - {"title":"Hi Korea – Immigration and Visa Information","url":"https://www.hikorea.go.kr/","type":"official"}
+  - {"title":"Hometax – Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
+  - {"title":"Government24 – Government Services and Certificates","url":"https://www.gov.kr/","type":"official"}
 ---
 
 ### Why F-6 income proof can be confusing
@@ -69,3 +71,7 @@ You may see requests for a certificate of income, tax payment certificate, withh
 ### What should you do first?
 
 Start by asking the requesting office for a written list. Then check Hometax access and whether the income shown matches your records. If you need a practical procedure, use the [income certificate guide](/procedures/how-to-get-income-certificate/). If the request is visa-related, also verify with Hi Korea or the relevant immigration office.
+
+### Plan for a spouse with no certificate
+
+One spouse has a wage receipt while the other cannot obtain the requested income certificate. Record the exact message from the issuing service. Ask the receiving office which evidence of filing status it accepts before requesting a substitute.

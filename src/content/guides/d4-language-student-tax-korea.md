@@ -2,7 +2,7 @@
 title: "Do D-4 Language Students Pay Tax in Korea?"
 description: "A cautious guide for D-4 language students in Korea who have part-time income, tutoring income, or tax document questions."
 pubDate: 2026-07-05
-updatedDate: 2026-07-05
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-05
 category: "Visa & Tax"
 difficulty: "Beginner"
@@ -22,9 +22,11 @@ faqs:
   - { question: "Can D-4 students work part-time?", answer: "This is an immigration question and can depend on current rules and permission. Check Hi Korea or the relevant office." }
   - { question: "Does cash income matter?", answer: "Cash payment does not automatically mean there is no tax issue. Keep records and verify your situation." }
 sources:
-  - { title: "Hi Korea – Immigration and Visa Information", url: "https://www.hikorea.go.kr/", type: "official" }
-  - { title: "National Tax Service – English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax – Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
+  - {"title":"NTS - Wage income: year-end settlement timing and calculation","url":"https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7870&mi=6591","type":"official"}
+  - {"title":"National Tax Service - Help Desk for Foreign Taxpayers","url":"https://www.nts.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=8328&mi=10795","type":"official"}
+  - {"title":"Hi Korea – Immigration and Visa Information","url":"https://www.hikorea.go.kr/","type":"official"}
+  - {"title":"National Tax Service – English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax – Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
 ---
 
 ### Why D-4 students should be careful
@@ -63,3 +65,7 @@ First, check whether the work is permitted under your visa situation. Then check
 ### When should you ask for help?
 
 Ask for help if you are unsure whether the work was permitted, if you need visa documents, or if you received income from multiple sources. Official sources should guide decisions.
+
+### Resolve a mismatch in paid hours
+
+A language student records 24 paid hours, but the payslip shows 20. Compare the payroll cutoff with the four remaining shifts and the next payslip. Ask for a correction if they are still missing. Retain copies of work authorization and attendance records separately from the wage reconciliation.

@@ -2,7 +2,7 @@
 title: "Korea Local Income Tax for Foreigners"
 description: "A simple guide to local income tax in Korea for foreigners, including how it relates to national income tax, payment, and records."
 pubDate: 2026-07-05
-updatedDate: 2026-07-05
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-05
 category: "Income Tax"
 difficulty: "Beginner"
@@ -22,8 +22,10 @@ faqs:
   - { question: "Is local income tax paid on Hometax?", answer: "Not always. Local tax services such as Wetax may be relevant, so verify the correct official payment route." }
   - { question: "Should I keep local tax receipts?", answer: "Yes. Keep national and local tax payment confirmations because certificates or records may be requested later." }
 sources:
-  - { title: "Wetax – Local Tax Services", url: "https://www.wetax.go.kr/", type: "official" }
-  - { title: "National Tax Service – English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
+  - {"title":"NTS — 2026 filing notice including the Wetax handoff (Korean)","url":"https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&nttSn=1350715","type":"official"}
+  - {"title":"Government24 – Local Tax Clearance Certificate","url":"https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000056","type":"official"}
+  - {"title":"Wetax – Local Tax Services","url":"https://www.wetax.go.kr/","type":"official"}
+  - {"title":"National Tax Service – English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
 ---
 
 ### What is local income tax?
@@ -62,3 +64,7 @@ Before paying, confirm the tax year, payer name, amount, and whether the payment
 ### When should you ask for help?
 
 Ask for help if the amount does not match your filing result, if you paid one tax but another remains unpaid, or if you need proof for visa or business purposes. Use the [online payment procedure](/procedures/how-to-pay-korean-tax-online/) as a practical checklist.
+
+### Check both payment records
+
+A national return shows an accepted filing and a bank transfer. Create a second row for local income tax with its own assessment period, receipt number and payment status. If a local portal shows no payment, ask the municipality to trace the local reference before paying again.

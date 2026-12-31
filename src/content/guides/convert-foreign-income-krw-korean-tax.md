@@ -4,7 +4,7 @@ seoTitle: "Korea Tax Exchange Rates for Foreign Income"
 thumbnailSuggestion: "Foreign-currency payments from several dates converting into KRW through a documented exchange-rate ledger; show calendar, bank statement, and calculator."
 description: "How foreign residents can convert salary, freelance, investment, and other foreign-currency income into Korean won using consistent dates, rates, and evidence for Korean tax filing."
 pubDate: 2026-08-15
-updatedDate: 2026-08-15
+updatedDate: 2026-12-31
 lastReviewed: 2026-08-15
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -48,3 +48,7 @@ Save the source name, URL or downloaded table, date, and whether the rate is a s
 ### Reconcile income, basis, and credits
 
 Foreign income, asset cost, sale proceeds, and foreign tax can use different relevant dates. Review the entire transaction chain so a currency gain, investment basis, or foreign tax credit is not calculated from incompatible conversions.
+
+### Explain the exchange difference
+
+A platform reports USD 1,000, retains USD 35 and sends USD 965 to a bank that converts it to won. Record the gross amount, fee, currency, conversion date and bank credit separately. Keep a copy of the rate source used for the return so another reader can reproduce the calculation.

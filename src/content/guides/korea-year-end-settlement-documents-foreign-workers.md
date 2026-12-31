@@ -2,7 +2,7 @@
 title: "Korea Year-End Settlement Documents for Foreign Workers"
 description: "A practical checklist of documents foreign workers may need for Korean year-end tax settlement, employer requests, and record keeping."
 pubDate: 2026-07-05
-updatedDate: 2026-07-05
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-05
 category: "Year-End Settlement"
 difficulty: "Beginner"
@@ -24,8 +24,10 @@ faqs:
   - { question: "Can my employer decide which deductions apply?", answer: "Employers can guide the payroll process, but eligibility depends on current rules and documents. Verify uncertain items with official sources." }
   - { question: "Should I keep the final settlement record?", answer: "Yes. It can be useful for later filing checks, visa documents, banking, or employment proof." }
 sources:
-  - { title: "National Tax Service – English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax – Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
+  - {"title":"National Tax Service - 2025 Year-End Tax Settlement Manual for Foreigners","url":"https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=10790&nttSn=1347688","type":"official"}
+  - {"title":"NTS — foreign-worker year-end settlement guidance, January 2026 (2025 income year)","url":"https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&nttSn=1347723","type":"official"}
+  - {"title":"National Tax Service – English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax – Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
 ---
 
 ### Why year-end settlement documents matter
@@ -70,3 +72,7 @@ Ask your employer what they need and when they need it. Keep a personal folder w
 Employer year-end settlement may not cover every income source. If you received freelance income, business income, or payments from more than one payer, read the [income tax filing guide](/guides/korea-income-tax-filing-foreigners/) and consider whether a separate filing review is needed.
 
 Do not submit documents you do not understand just because another coworker used them. Tax treatment can depend on your facts and the current tax year.
+
+### Track missing evidence at payroll cutoff
+
+An annual summary lacks a December hospital payment. Ask the hospital for the receipt, compare its patient and service date with the summary, and check whether payroll can still accept it. Keep a copy of the final submission list to prevent a duplicate claim.

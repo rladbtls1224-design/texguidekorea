@@ -4,7 +4,7 @@ seoTitle: "Is Money Sent From Abroad Taxable in Korea?"
 thumbnailSuggestion: "16:9 editorial international bank transfer entering a four-way classification fork labelled symbolically as savings, income, gift, or loan, with bank statements and evidence folders; navy and teal with one amber question marker; no cash piles, flags, or exact tax rates."
 description: "How foreigners should classify overseas money transferred to Korea as existing savings, income, a gift, a loan, or another payment before deciding the Korean tax result."
 pubDate: 2026-09-20
-updatedDate: 2026-09-20
+updatedDate: 2026-12-31
 lastReviewed: 2026-09-20
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -45,3 +45,6 @@ Korean residents can face tax on worldwide income, while non-residents generally
 
 A Korean bank may ask for identification, transaction purpose, or source-of-funds documents under financial and foreign-exchange procedures. That review does not decide whether income or gift tax applies. Keep the same factual explanation and evidence for the bank, accountant, and tax filing.
 
+### Trace the origin of a remittance
+
+A transfer contains savings accumulated before moving and recent foreign wages. Keep the opening balance, wage statements and transfer advice. Identify the source periods separately and ask how the residence and remittance rules apply to each part.

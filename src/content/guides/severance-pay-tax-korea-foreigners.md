@@ -2,7 +2,7 @@
 title: "Severance Pay Tax in Korea for Foreigners"
 description: "A practical guide to how foreigners should think about Korean severance pay, tax withholding, final payslips, and records after leaving a job."
 pubDate: 2026-07-14
-updatedDate: 2026-07-14
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-14
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -23,8 +23,10 @@ faqs:
   - { question: "What document should I ask for?", answer: "Ask for a severance calculation statement, final payslip, and any withholding or retirement income records." }
   - { question: "Can severance affect my income proof?", answer: "It may affect official records depending on how it is reported. Check Hometax and employer documents." }
 sources:
-  - { title: "National Tax Service - English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax - Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
+  - {"title":"NTS — Retirement income calculation (Korean)","url":"https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7880&mi=6448","type":"official"}
+  - {"title":"National Tax Service - Help Desk for Foreign Taxpayers","url":"https://www.nts.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=8328&mi=10795","type":"official"}
+  - {"title":"National Tax Service - English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax - Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
 ---
 
 ### Separate final pay items
@@ -38,3 +40,15 @@ If you later file tax, check a refund, or need income proof, the final pay recor
 ### Before leaving Korea
 
 Download or request documents while you still have employer contact, Korean phone access, and bank access. It can be much harder after departure.
+
+### Request the right departure records
+
+| Situation | What to check |
+|---|---|
+| Salary and unused leave | Ask which amounts appear on the wage statement and whether the final payroll includes a settlement adjustment. |
+| Retirement income | Request the 퇴직소득 원천징수영수증 and check the recorded service dates, gross benefit and withholding. |
+| Transfer to an IRP | Obtain the receiving provider’s confirmation and ask whether the transfer affects the timing of tax or the amount deposited in cash. |
+
+### Check a final payroll bundle
+
+A departing worker receives ₩4.2 million in one transfer. Payroll lists ₩2 million regular pay, ₩300,000 unused leave and ₩1.9 million severance before deductions. Those gross figures also total ₩4.2 million. Ask for separate withholding records and a gross-to-net reconciliation before assuming no deductions or further payments are pending.

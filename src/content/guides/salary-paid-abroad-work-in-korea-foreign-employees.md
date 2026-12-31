@@ -4,7 +4,7 @@ seoTitle: "Salary Paid Abroad for Work in Korea: Tax Guide"
 thumbnailSuggestion: "16:9 editorial split-payroll diagram showing work performed in Korea, an overseas employer payment, a Korean tax return, and a treaty or foreign-tax-credit checkpoint; navy and teal with one amber warning accent; no flags, currency amounts, or tiny text."
 description: "How foreign employees working in Korea should review salary paid by an overseas employer, Korean-source wages, payroll reporting, treaties, and filing duties."
 pubDate: 2026-09-28
-updatedDate: 2026-09-28
+updatedDate: 2026-12-31
 lastReviewed: 2026-09-28
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -24,9 +24,9 @@ faqs:
   - { question: "Does staying under 183 days automatically remove Korean tax?", answer: "No. A treaty exemption normally requires all conditions in the employment article to be satisfied, including employer and cost-bearing conditions. Domestic residence rules are also a separate test." }
   - { question: "What is a shadow payroll?", answer: "It is a Korean payroll calculation used to report and withhold Korean tax on compensation paid elsewhere. Whether one is required depends on the employer, assignment, payer, and Korean withholding rules." }
 sources:
-  - { title: "National Tax Service - Individual Income Tax and Benefit Guide for Foreigners 2026", url: "https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?nttSn=1350804", type: "official" }
-  - { title: "National Tax Service - Tax Treaties", url: "https://nts.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=8810&mi=20251", type: "official" }
-  - { title: "National Tax Service - Year-End Tax Settlement Manual for Foreigners", url: "https://www.nts.go.kr/upload/english/sub/2020%20Year-End%20Tax%20Settlement%20Manual%20for%20Foreigners_English.pdf", type: "official" }
+  - {"title":"National Tax Service - 2025 Year-End Tax Settlement Manual for Foreigners","url":"https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=10790&nttSn=1347688","type":"official"}
+  - {"title":"National Tax Service - Individual Income Tax and Benefit Guide for Foreigners 2026","url":"https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?nttSn=1350804","type":"official"}
+  - {"title":"National Tax Service - Tax Treaties","url":"https://nts.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=8810&mi=20251","type":"official"}
 ---
 
 ### The payment country is not the work country
@@ -57,3 +57,7 @@ If another country also taxes the same salary, check treaty relief and Korea's f
 4. Test Korean residence and source rules.
 5. Test every condition of the relevant treaty article.
 6. Reconcile Korean withholding, foreign withholding, and any return still required.
+
+### Match a split payroll
+
+A worker receives a home-country salary and a Korean allowance. A shadow payroll also lists the salary in won. Match the foreign deposit to the converted entry using the payroll period and exchange rate before adding the allowance.

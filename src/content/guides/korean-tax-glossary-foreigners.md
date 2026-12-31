@@ -2,7 +2,7 @@
 title: "Korean Tax Glossary for Foreigners"
 description: "A plain-English glossary of Korean tax terms foreigners often see on Hometax, payslips, certificates, and visa document requests."
 pubDate: 2026-07-05
-updatedDate: 2026-07-05
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-05
 category: "Tax Documents"
 difficulty: "Beginner"
@@ -23,9 +23,11 @@ faqs:
   - { question: "Can I rely on English translations only?", answer: "Use English explanations for orientation, but confirm exact Korean document names for official tasks." }
   - { question: "Where should I start if I do not know a term?", answer: "Start with the glossary page, then open the guide or procedure linked from that term." }
 sources:
-  - { title: "National Tax Service – English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax – Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
-  - { title: "Government24 – Government Services and Certificates", url: "https://www.gov.kr/", type: "official" }
+  - {"title":"NTS — foreign-worker year-end settlement guidance, January 2026 (2025 income year)","url":"https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&nttSn=1347723","type":"official"}
+  - {"title":"NTS - Wage income: year-end settlement timing and calculation","url":"https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7870&mi=6591","type":"official"}
+  - {"title":"National Tax Service – English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax – Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
+  - {"title":"Government24 – Government Services and Certificates","url":"https://www.gov.kr/","type":"official"}
 ---
 
 ### How to use this glossary
@@ -70,3 +72,7 @@ If a government office asks for a document, confirm the Korean name and year. Th
 ### Where to continue
 
 For a full list of definitions, use the [glossary hub](/glossary/). For practical filing and document steps, use the [Hometax guide for foreigners](/guides/hometax-guide-foreigners/).
+
+### Read three similar tax terms
+
+On a wage receipt, locate 결정세액 (final tax), 기납부세액 (tax already paid) and 차감징수세액 (settlement difference). Read across the same tax column. If final tax is ₩500,000 and prior payments are ₩540,000, the arithmetic difference is minus ₩40,000. Ask payroll when the adjustment was reflected.

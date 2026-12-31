@@ -3,7 +3,7 @@
   "title": "Creator and YouTuber Tax in Korea for Foreigners",
   "description": "Organize Korean creator income, reconcile platform payouts, identify business-registration and VAT questions, and prepare evidence before filing.",
   "pubDate": "2026-07-18",
-  "updatedDate": "2026-10-26",
+  "updatedDate": "2026-12-31",
   "lastReviewed": "2026-10-26",
   "category": "Income Tax",
   "difficulty": "Intermediate",
@@ -142,3 +142,7 @@ The [2026 NTS foreign-individual guide](https://www.nts.go.kr/english/na/ntt/sel
 ### Leave the preparation stage with a usable file
 
 A useful file contains a revenue map, a payout reconciliation, a cost list, business-registration information and a short list of unanswered classification questions. Once those agree, move to the [income-tax filing procedure](/procedures/how-to-file-income-tax-on-hometax/). If a payer or transaction is still unexplained, resolve it before approving an automatically filled return.
+
+### Account for a sponsored product
+
+A camera company sends a lens and pays a production fee. Save the sponsorship agreement and highlight whether the lens must be returned. Pair the cash payment with its invoice and log the return shipment or transfer of ownership. Ask how the noncash part should be classified.

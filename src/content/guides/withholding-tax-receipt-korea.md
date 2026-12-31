@@ -2,7 +2,7 @@
 title: "How to Get a Withholding Tax Receipt in Korea"
 description: "Learn what a Korean withholding tax receipt is, why foreigners may need it, and how to request or check payment records."
 pubDate: 2026-07-05
-updatedDate: 2026-07-05
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-05
 category: "Tax Documents"
 difficulty: "Beginner"
@@ -23,8 +23,10 @@ faqs:
   - { question: "Can I see withholding records on Hometax?", answer: "Some reported records may appear in Hometax, but availability depends on reporting and the relevant tax year." }
   - { question: "Is a withholding receipt the same as a certificate of income?", answer: "No. A withholding receipt is payer-specific, while a certificate of income is an official certificate based on reported income." }
 sources:
-  - { title: "Hometax – Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
-  - { title: "National Tax Service – English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
+  - {"title":"NTS - Wage income: year-end settlement timing and calculation","url":"https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7870&mi=6591","type":"official"}
+  - {"title":"National Tax Service - 2025 Year-End Tax Settlement Manual for Foreigners","url":"https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=10790&nttSn=1347688","type":"official"}
+  - {"title":"Hometax – Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
+  - {"title":"National Tax Service – English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
 ---
 
 ### Why you may need this receipt
@@ -63,3 +65,7 @@ Contact the employer, school, client, or payer and ask for the relevant withhold
 ### What if the payer does not respond?
 
 Check Hometax if you can log in. If records are missing or inconsistent, contact the tax office or a qualified professional for next steps.
+
+### Read the workplace section
+
+A wage receipt shows two workplace names and a combined total. Match each payer number to the employment dates. Before sending the document to a bank, ask whether it wants the combined receipt or one from each employer and whether a particular issue date is required.

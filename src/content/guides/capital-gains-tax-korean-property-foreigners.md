@@ -4,7 +4,7 @@ seoTitle: "Korean Property Capital Gains Tax for Foreigners"
 thumbnailSuggestion: "Korean apartment sale contract, before-and-after price chart, calculator, and two-month deadline calendar."
 description: "A practical guide to Korean capital gains tax when a foreigner sells Korean property, including residence, basis, deductions, withholding, and deadlines."
 pubDate: 2026-08-02
-updatedDate: 2026-08-02
+updatedDate: 2026-12-31
 lastReviewed: 2026-08-02
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -44,3 +44,7 @@ Principal-home exemptions, multiple-home rules, holding-period deductions, unreg
 ### Prepare before closing
 
 The buyer, escrow professional, or bank may request tax documents, especially when the seller is overseas. Confirm withholding, remittance, certificate, and filing requirements before the final settlement, then protect the two-month preliminary return deadline.
+
+### Reconstruct a purchase file
+
+A seller has the purchase agreement and bank transfer but has lost the broker invoice. Request a duplicate showing the property, service and date. Reconcile it with the transfer before listing any amount as a potential cost. Keep proposed costs separate from those an adviser confirms.

@@ -8,7 +8,7 @@ description: Running a joint business in Korea? Understand business-level income
   records, partner allocation evidence, and the separate tax questions foreign
   partners should review.
 pubDate: 2026-10-23
-updatedDate: 2026-10-23
+updatedDate: 2026-12-31
 lastReviewed: 2026-10-23
 category: Income Tax
 difficulty: Intermediate
@@ -61,7 +61,6 @@ sources:
     url: https://d.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7802&mi=2480
     type: official
 ---
-
 
 ### Identify the business structure first
 
@@ -118,3 +117,7 @@ The ordinary annual filing period described by NTS is May 1 to May 31 of the fol
 Confirm [business registration requirements](/guides/business-registration-foreign-freelancers-korea/) and any separate work-authorization question. An allocation worksheet does not establish immigration permission or replace registration updates.
 
 If the partners' worksheets disagree, resolve the shared business total and agreement evidence first. Keep a written explanation of the correction and use the same revised source figures when reviewing affected returns.
+
+### Compare profit sharing with withdrawals
+
+Partners agree on a 60:40 split but withdraw equal monthly amounts. Prepare one schedule for the agreement and another for cash drawings. Reconcile partner loans and reimbursements before asking how annual income should be allocated.

@@ -4,7 +4,7 @@ seoTitle: "Korea Earned Income Tax Credit for Foreigners (2026)"
 thumbnailSuggestion: "16:9 editorial decision graphic showing a foreign resident checking Korean nationality-family, income, property, and application-date boxes before an EITC payment; navy and teal with one amber deadline accent; no flags, logos, cash piles, or small text."
 description: "A 2026 eligibility guide to Korea's earned income and child tax credits for foreign residents, including nationality exceptions, household tests, income, property, and application timing."
 pubDate: 2026-08-20
-updatedDate: 2026-08-20
+updatedDate: 2026-12-31
 lastReviewed: 2026-08-20
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -50,3 +50,6 @@ List housing, land, buildings, lease deposits, financial assets, securities, veh
 
 The regular and half-year routes are not interchangeable. The half-year system is designed for qualifying households with wage income only and is later reconciled against annual facts. If either spouse has business income or another disqualifying income type, verify whether the household must use the regular application. Apply through the current Hometax path or a tax office, keep the confirmation, and monitor requests for corrected family, income, or property evidence.
 
+### Check which year the notice covers
+
+An applicant changes jobs in January after the income year printed on a benefit notice. Match the household members and income statements to the dates in that notice. If a spouse moved in a different year, record both dates for the eligibility enquiry.

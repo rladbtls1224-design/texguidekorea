@@ -2,7 +2,7 @@
 title: "VAT Guide for Foreign Freelancers in Korea"
 description: "A cautious introduction to Korean VAT questions for foreign freelancers, contractors, creators, and small business owners."
 pubDate: 2026-07-17
-updatedDate: 2026-07-17
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-17
 category: "3.3% Freelancer Tax"
 difficulty: "Intermediate"
@@ -23,8 +23,10 @@ faqs:
   - { question: "What if a client asks for a tax invoice?", answer: "Ask what document is required and get advice before issuing or promising anything." }
   - { question: "Can foreigners use Hometax for VAT?", answer: "Hometax is used for many tax services, but access and obligations depend on your registration and situation." }
 sources:
-  - { title: "National Tax Service - English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax - Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
+  - {"title":"National Tax Service - VAT Overview","url":"https://s.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7693&mi=2401","type":"official"}
+  - {"title":"National Tax Service - General and Simplified VAT Taxpayers","url":"https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7693&mi=227","type":"official"}
+  - {"title":"National Tax Service - English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax - Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
 ---
 
 ### Why VAT is easy to mix up
@@ -38,3 +40,15 @@ Regular clients, tax invoice requests, business registration, and large recurrin
 ### Keep clean records
 
 Separate invoices, receipts, expenses, and payment confirmations. Clean records make both VAT and income tax review easier.
+
+### Separate the three billing questions
+
+| Situation | What to check |
+|---|---|
+| What did you supply? | Describe the service or product and keep a sample deliverable. Ask which VAT category covers that specific supply. |
+| Who received it? | Record the contracting party, where the service was used and how payment arrived. An overseas billing address alone leaves these questions open. |
+| What document is required? | Confirm the registration type and requested receipt or invoice before promising a tax invoice. Keep evidence of payment separately. |
+
+### Read the contract before invoicing
+
+Two clients offer ₩1 million for similar projects. One agreement says VAT included and the other says VAT extra. Identify the service supplied, the client’s location and your registration status. Confirm the VAT treatment and the agreed total in writing before issuing an invoice. Track income withholding separately from any VAT line.

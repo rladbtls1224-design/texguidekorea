@@ -2,7 +2,7 @@
 title: "Korea Tax Treaty Exemption for Foreign Teachers"
 description: "Understand when foreign teachers in Korea may need to ask about tax treaty exemption, employer forms, residency, timing, and official confirmation."
 pubDate: 2026-07-08
-updatedDate: 2026-07-08
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-08
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -24,9 +24,10 @@ faqs:
   - { question: "Can I claim treaty benefits after tax was withheld?", answer: "Possibly in some situations, but it depends on the facts and procedure. Ask the NTS or a qualified tax professional." }
   - { question: "Is a treaty exemption the same as a tax refund?", answer: "No. A treaty position can affect whether income is taxed or withheld, while a refund is the result of a tax calculation or correction." }
 sources:
-  - { title: "National Tax Service - English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax - Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
-  - { title: "Ministry of Foreign Affairs - Treaties", url: "https://www.mofa.go.kr/eng/index.do", type: "official" }
+  - {"title":"National Tax Service - Tax Treaties","url":"https://nts.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=8810&mi=20251","type":"official"}
+  - {"title":"NTS — foreign-worker year-end settlement guidance, January 2026 (2025 income year)","url":"https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&nttSn=1347723","type":"official"}
+  - {"title":"National Tax Service - English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax - Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
 ---
 
 ### Why treaty advice can be risky
@@ -77,3 +78,7 @@ A treaty exemption is not the same thing as a normal tax refund. A refund usuall
 ### When to get professional help
 
 Get help if the amount is large, if your employer disagrees, if you changed schools, if you arrived or left mid-year, or if your home-country residency is unclear. Treaty questions are technical and can affect both Korean and home-country reporting.
+
+### Preserve the original invitation
+
+A teacher renews a contract at a different school. Compare the first invitation, arrival record, employer identity and renewal dates. Ask which institution and time period the treaty provision covers before relying on the first school’s treatment.

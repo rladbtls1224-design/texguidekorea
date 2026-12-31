@@ -1,0 +1,84 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+const title = 'Year-end settlement document planner';
+const items = [
+  ['Start here', 'Payroll submission instructions', '연말정산 안내문', 'Ask HR for the income year, cutoff, secure delivery method and final receipt date.', 'year-end-tax-settlement-foreigners'],
+  ['Start here', 'Simplified annual records', '연말정산 간소화 자료', 'Check the person, relevant months and missing providers. Ask payroll how to handle corrections.', 'korea-year-end-settlement-documents-foreign-workers'],
+  ['I changed jobs', 'Previous employer wage receipt', '근로소득 원천징수영수증', 'Match the former workplace and wage total to the new employer’s settlement.', 'job-change-year-end-settlement-korea-foreigners'],
+  ['I paid rent', 'Lease and payment history', '임대차계약서 · 이체확인증', 'Separate rent from maintenance charges and check the address evidence payroll accepts.', 'monthly-rent-tax-deduction-korea-foreigners'],
+  ['I support a family member', 'Relationship and income evidence', '가족관계 증빙서류', 'Check overseas document and translation requirements and coordinate with other family members.', 'dependent-deductions-foreign-workers-korea'],
+  ['I paid medical bills', 'Medical payment receipts', '의료비 영수증', 'Match reimbursements and identify costs missing from the annual summary.', 'medical-expense-tax-credit-korea-foreigners'],
+  ['I made donations', 'Donation receipts', '기부금 영수증', 'Compare donor name, date and receipt number with electronic entries.', 'donation-tax-credit-korea-foreigners'],
+  ['I paid into a retirement plan', 'Pension contributions', '연금계좌 납입증명서', 'Distinguish new personal deposits from transfers and employer contributions.', 'pension-savings-irp-tax-credit-korea-foreigners'],
+  ['I also freelanced', 'Separate service payment records', '사업소득 지급명세서', 'Keep these for a separate filing check. Ask the payer to confirm the income category.', 'korea-tax-filing-side-income-foreigners']
+];
+---
+<BaseLayout title={title} description="Build and print an English and Korean checklist for payroll, former jobs, rent, family documents, medical expenses and side income." canonical="/tools/year-end-documents/">
+  <main class="section narrow article">
+    <Breadcrumbs items={[{label: title}]} />
+    <h1>{title}</h1>
+    <p>Select the situations that apply, then check off records as you collect them. The Korean labels help you ask for documents. Confirm eligibility and deadlines with payroll for your income year.</p>
+    <div class="controls" hidden>
+      <fieldset>
+        <legend>What changed or needs checking?</legend>
+        {items.slice(2).map(([label], i) => <label><input type="checkbox" value={i+2} />{label}</label>)}
+      </fieldset>
+      <p class="meta">Your choices stay in this page. Print or save a PDF before leaving. No personal details are needed.</p>
+      <div class="actions">
+        <button class="button" id="print-plan">Print checklist</button>
+        <button class="button secondary" id="clear-plan">Start over</button>
+      </div>
+      <p role="status"></p>
+    </div>
+    <noscript>All options are shown. Enable JavaScript to filter your list.</noscript>
+    <ol>
+      {items.map(([,name,ko,note,slug]) => <li class="card">
+        <label><input type="checkbox" /><strong>{name}</strong></label>
+        <span lang="ko">{ko}</span>
+        <p>{note}</p>
+        <a href={`/guides/${slug}/`}>Read the guide for {name.toLowerCase()}</a>
+      </li>)}
+    </ol>
+    <p>Compare the <a href="https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=10790&nttSn=1347688">NTS English manual for 2025 income</a> with the instructions for your own year. Document requests can change.</p>
+  </main>
+  <script>
+    const controls = document.querySelector<HTMLElement>('.controls')!;
+    const choices = controls.querySelectorAll<HTMLInputElement>('input');
+    const rows = document.querySelectorAll<HTMLElement>('ol > li.card');
+    function refresh() {
+      let total = 0, done = 0;
+      rows.forEach((row, index) => {
+        row.hidden = index >= 2 && !choices[index-2].checked;
+        if (row.hidden) return;
+        total++;
+        if (row.querySelector('input:checked')) done++;
+      });
+      controls.querySelector('[role=status]')!.textContent = `${done} of ${total} records collected`;
+    }
+    controls.hidden = false;
+    document.querySelector('main')!.addEventListener('change', refresh);
+    document.querySelector('#print-plan')!.addEventListener('click', () => window.print());
+    document.querySelector('#clear-plan')!.addEventListener('click', () => {
+      document.querySelectorAll<HTMLInputElement>('main input').forEach(el => el.checked = false);
+      refresh();
+    });
+    window.addEventListener('pageshow', refresh);
+    refresh();
+  </script>
+</BaseLayout>
+<style>
+  fieldset { border: 1px solid var(--line); min-width: 0; background: white; border-radius: 8px }
+  legend, [role=status] { font-weight: 700; color: var(--primary-dark) }
+  label { display: flex; align-items: center; gap: 12px; min-height: 44px; cursor: pointer }
+  input { width: 20px; height: 20px; min-height: 0; flex: none; accent-color: var(--primary) }
+  li { margin: 12px 0; break-inside: avoid }
+  span { color: var(--accent) }
+  button { font: inherit; cursor: pointer }
+  @media print {
+    .controls, :global(.site-header), :global(.site-footer), :global(.breadcrumbs), li a { display:none }
+    main.article { overflow: visible; padding:0 }
+    li { padding: 6px; margin: 4px 0 }
+    p { margin: 4px 0 }
+  }
+</style>

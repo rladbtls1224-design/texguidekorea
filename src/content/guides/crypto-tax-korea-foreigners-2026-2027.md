@@ -4,7 +4,7 @@ seoTitle: "Korea Crypto Tax for Foreigners (2026-2027)"
 thumbnailSuggestion: "Bitcoin-style coin and exchange ledger crossing a 2026-to-2027 calendar with a Korean tax document motif; avoid exchange logos."
 description: "What foreign residents should know about Korea crypto tax in 2026, the planned 2027 start, cost records, overseas accounts, and reporting."
 pubDate: 2026-07-27
-updatedDate: 2026-07-27
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-27
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -46,3 +46,6 @@ Tax on crypto gains and foreign financial account reporting are separate. A pers
 
 Crypto legislation can change quickly. Confirm the start date, deduction, rate, valuation method, residency treatment, and reporting forms against the NTS immediately before relying on them.
 
+### Avoid counting a wallet transfer twice
+
+One exchange shows a withdrawal of 0.5 units and a second shows a deposit of 0.499. Match the transaction hash and timestamp, then check the fee record for the difference. Preserve the original purchase history alongside the transfer so the receiving account can be reconciled later.

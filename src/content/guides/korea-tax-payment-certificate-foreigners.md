@@ -3,7 +3,7 @@ title: "Korea Tax Payment Certificate for Foreigners"
 seoTitle: "Korea Tax Certificates: Clearance vs Payment History"
 description: "Distinguish Korean national tax clearance, tax payment history, and local tax clearance, then follow a practical certificate issuance and checking checklist."
 pubDate: 2026-07-12
-updatedDate: 2026-10-26
+updatedDate: 2026-12-31
 lastReviewed: 2026-10-26
 category: "Tax Documents"
 difficulty: "Beginner"
@@ -72,3 +72,7 @@ A successful issuance does not establish that the document is the one the receiv
 **The institution wants an income amount:** return to the [document-selection guide](/guides/tax-documents-visa-extension-korea/). A tax payment figure is not a substitute for the annual income amount the institution has asked to assess.
 
 For a packet with wrong names, missing income, release-date questions, or rejected printouts, use the [visa document troubleshooting checklist](/guides/korean-tax-documents-visa-extension/). Keep the tax authority's explanation of its records separate from the receiving institution's decision on document acceptance.
+
+### Read the requested certificate literally
+
+A lender asks for proof of no outstanding national tax and a separate local certificate. A payment history showing last month’s transfer answers a different question. Copy the lender’s two Korean document names and confirm each issuing authority before applying.

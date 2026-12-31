@@ -2,7 +2,7 @@
 title: "Year-End Tax Settlement in Korea for Foreign Workers"
 description: "A practical overview of Korea year-end tax settlement for foreign employees, including employer roles, documents, and separate filing checks."
 pubDate: 2026-07-04
-updatedDate: 2026-10-26
+updatedDate: 2026-12-31
 lastReviewed: 2026-10-26
 category: "Year-End Settlement"
 difficulty: "Beginner"
@@ -99,3 +99,7 @@ Compare the adjustment with your payslip and ask payroll about any unexplained d
 Ask your employer's payroll or HR contact first. If the issue relates to income outside that employer, Hometax records, residency, or treaty questions, consider asking a tax professional. Keep copies of messages, receipts, and final documents. If you later need a certificate for visa extension, the income shown in official systems may matter more than informal payslips.
 
 Read the [income tax filing guide](/guides/korea-income-tax-filing-foreigners/) if you have non-salary income, and the [income certificate procedure](/procedures/how-to-get-income-certificate/) if your next goal is paperwork.
+
+### Check the final payroll adjustment
+
+An employee expects ₩80,000 back from the national tax column but the payslip increases by ₩55,000. Reconcile the local tax line and any insurance adjustments separately. Ask payroll to identify the pay period that includes the settlement and keep the final receipt with that payslip.

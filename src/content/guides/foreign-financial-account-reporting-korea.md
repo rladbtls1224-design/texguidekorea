@@ -4,7 +4,7 @@ seoTitle: "Korea Foreign Financial Account Reporting Guide"
 thumbnailSuggestion: "World map with overseas bank, brokerage, and crypto account icons flowing into a June filing checklist."
 description: "A 2026 guide to Korea's foreign financial account report, including the KRW 500 million threshold, foreign-resident exemptions, crypto, and June filing."
 pubDate: 2026-07-29
-updatedDate: 2026-07-29
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-29
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -43,3 +43,7 @@ The account report discloses specified foreign account information. It does not 
 ### Correct errors early
 
 The NTS describes significant penalties for non-reporting and under-reporting, with additional consequences for large amounts. Voluntary amended or late reporting may reduce penalties depending on timing, so obtain advice promptly if a past report was missed.
+
+### Reconstruct an account transfer
+
+Savings leave bank A on Friday and arrive at bank B on Monday across month-end. Obtain both statements and the transfer receipt. Mark the currency and posting date at each institution before applying the official valuation and reporting instructions.

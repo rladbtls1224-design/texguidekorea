@@ -4,7 +4,7 @@ seoTitle: "Korea Tax on Prize Money, Awards, and Contest Winnings"
 thumbnailSuggestion: "16:9 award envelope flowing through employer prize, public contest, government award, and lottery lanes, ending at a withholding receipt and filing decision; restrained navy, gold, and teal editorial illustration; no currency amounts or lottery-brand imagery."
 description: "How foreigners receiving Korean prize money, employee awards, contest winnings, or lottery prizes should identify the income type, withholding, and filing treatment."
 pubDate: 2026-10-09
-updatedDate: 2026-10-09
+updatedDate: 2026-12-31
 lastReviewed: 2026-10-09
 category: "Income Tax"
 difficulty: "Beginner"
@@ -58,3 +58,7 @@ If the recipient works for the payer, ask why the award was made. A routine sale
 ### Nonresidents and cross-border winners
 
 A foreign winner may still have Korean-source income and Korean withholding. Check the relevant domestic source rule and treaty rather than assuming foreign residence removes tax. Keep residence certificates and confirm whether the Korean withholding is final or refundable under an applicable procedure.
+
+### Document a noncash award
+
+An organizer awards a laptop and pays travel expenses separately. Request the value used on the payment statement, any withholding record and the reimbursement breakdown. Match these with the contest rules before classifying the entire package as one prize.

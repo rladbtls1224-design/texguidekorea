@@ -5,7 +5,7 @@
   "thumbnailSuggestion": "1200x630 navy and teal editorial illustration: baby icon with separate employer-payroll and Employment Insurance payment documents. Headline PARENTAL PAY TAX. No government seals, personal details or guaranteed refund claims.",
   "description": "Compare Korean parental leave benefits, employer childbirth support and childcare allowances, including 2026 limits and foreign-worker payroll checks.",
   "pubDate": "2026-10-26",
-  "updatedDate": "2026-10-26",
+  "updatedDate": "2026-12-31",
   "lastReviewed": "2026-10-26",
   "category": "Year-End Settlement",
   "difficulty": "Intermediate",
@@ -96,12 +96,12 @@
   "sources": [
     {
       "title": "Income Tax Act Article 12 — exempt statutory benefits and employer family payments",
-      "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0012&lsiSeq=280405&urlMode=lsScJoRltInfoR",
+      "url": "https://www.law.go.kr/법령/소득세법/제12조",
       "type": "official"
     },
     {
       "title": "Income Tax Act Enforcement Decree Article 17-2 — employer childbirth-support scope",
-      "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=02&joNo=0017&lsiSeq=290841&urlMode=lsScJoRltInfoR",
+      "url": "https://www.law.go.kr/법령/소득세법시행령/제17조의2",
       "type": "official"
     },
     {
@@ -144,7 +144,7 @@ The [NTS wage-income guide](https://s.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntn
 
 ### Are statutory parental-leave benefits taxable?
 
-[Income Tax Act Article 12(3)(ma)](https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0012&lsiSeq=280405&urlMode=lsScJoRltInfoR) lists qualifying parental-leave benefits, reduced-hours childcare benefits and maternity benefits received under the Employment Insurance Act as exempt. It also contains provisions for specified public-sector and school arrangements; those should be checked under their own legal basis.
+[Income Tax Act Article 12(3)(ma)](https://www.law.go.kr/법령/소득세법/제12조) lists qualifying parental-leave benefits, reduced-hours childcare benefits and maternity benefits received under the Employment Insurance Act as exempt. It also contains provisions for specified public-sector and school arrangements; those should be checked under their own legal basis.
 
 Keep the award notice beside the payment history. Do not assume a company-funded payment is the same statutory benefit simply because both arrive during leave.
 
@@ -154,7 +154,7 @@ Tax classification does not itself establish entitlement to a benefit. Foreign e
 
 The [NTS explanation](https://s.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7867&mi=6431) describes full exemption for qualifying employer payments connected to the employee's or spouse's childbirth, subject to statutory conditions.
 
-Under [Decree Article 17-2](https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=02&joNo=0017&lsiSeq=290841&urlMode=lsScJoRltInfoR), the count concerns the **first and second qualifying payments within two years after birth**, and is calculated per employer. The decree also defines excluded related-party relationships: the test differs for an individual employer and a corporate employer.
+Under [Decree Article 17-2](https://www.law.go.kr/법령/소득세법시행령/제17조의2), the count concerns the **first and second qualifying payments within two years after birth**, and is calculated per employer. The decree also defines excluded related-party relationships: the test differs for an individual employer and a corporate employer.
 
 Make a dated record of each installment. Do not select whichever two payments are largest or assume a third installment has the same treatment. Ask payroll to explain the treatment of any amount outside the qualifying rule.
 
@@ -164,7 +164,7 @@ For example, if your employer pays support in January and July and considers ano
 
 This monthly allowance is a separate category from childbirth support. The [government's 2026 changes notice](https://www.korea.kr/news/policyNewsView.do?newsId=148957488) states that, for payments from January 1, 2026, the ceiling changed from KRW 200,000 per worker per month to **KRW 200,000 per eligible child per month**.
 
-[Article 12(3)(meo)(2)](https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0012&lsiSeq=280405&urlMode=lsScJoRltInfoR) uses the child's age at the beginning of the tax year for the qualifying age test. Ask payroll to check the statutory age definition against the child's exact date of birth rather than relying on an informal age description.
+[Article 12(3)(meo)(2)](https://www.law.go.kr/법령/소득세법/제12조) uses the child's age at the beginning of the tax year for the qualifying age test. Ask payroll to check the statutory age definition against the child's exact date of birth rather than relying on an informal age description.
 
 Illustration: if two children both qualify, the combined monthly ceiling is KRW 400,000. If the qualifying allowance actually paid is KRW 300,000, the ceiling does not create another KRW 100,000 of cash entitlement. Do not apply this 2026 ceiling retrospectively to older payments without reviewing that year's rules.
 
@@ -196,3 +196,6 @@ Before [year-end settlement](/guides/year-end-tax-settlement-foreigners/), ask p
 
 A payment exemption is also distinct from a [dependent deduction](/guides/dependent-deductions-foreign-workers-korea/). Check each claim separately instead of assuming one establishes the other.
 
+### Match a leave payment to its issuer
+
+A parent receives an employer top-up and a benefit payment in the same month. Compare the benefit notice with the payslip and bank sender. Ask payroll which amount it included in taxable wages before combining figures from the two sources.

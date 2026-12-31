@@ -4,7 +4,7 @@ seoTitle: "Korea Tax on Employer-Paid Housing for Foreign Workers"
 thumbnailSuggestion: "Foreign employee, company-provided apartment, lease and payroll benefit flowing into a taxable-or-excluded decision fork; no currency amount."
 description: "How foreign workers should review employer-provided housing, rent reimbursements, deposits, utilities, and relocation benefits for Korean payroll and year-end settlement."
 pubDate: 2026-08-17
-updatedDate: 2026-08-17
+updatedDate: 2026-12-31
 lastReviewed: 2026-08-17
 category: "Year-End Settlement"
 difficulty: "Intermediate"
@@ -48,3 +48,7 @@ Eligible foreign workers considering the special flat rate should model the enti
 ### Keep documents through the assignment
 
 Retain the original lease, renewals, deposit return, employer policy, reimbursements, and payroll decisions. Assignment extensions or a change from employer lease to personal lease can alter the analysis during the same tax year.
+
+### Compare a lease with a housing allowance
+
+Two colleagues occupy similar apartments. One lease names the employer, while the other employee signs personally and receives cash. Compare the leaseholder, rent payer and payroll line in each file. Ask payroll to explain the treatment using the actual agreement.

@@ -3,7 +3,7 @@
   "title": "Hometax Login Problems for Foreigners",
   "description": "Diagnose Hometax access problems by failure stage, collect a useful error record, and separate authentication trouble from missing tax records.",
   "pubDate": "2026-07-05",
-  "updatedDate": "2026-10-26",
+  "updatedDate": "2026-12-31",
   "lastReviewed": "2026-10-26",
   "category": "Hometax Guides",
   "difficulty": "Beginner",
@@ -137,3 +137,7 @@ Alex signs in and sees no refund for the year selected. He considers opening a s
 Access is restored when you can complete the intended checkpoint: open the requested certificate, view the relevant filing record, or reach the payment page with the correct identity. A successful login by itself does not confirm a submission, payment, or refund.
 
 Save the resulting receipt or document if you complete an action, then sign out. If access works but a record is still wrong, continue with the [income certificate](/procedures/how-to-get-income-certificate/) or [refund-status procedure](/procedures/how-to-check-tax-refund-status/) and keep the access problem separate from the record investigation.
+
+### Identify the failing step
+
+A user can authenticate on a phone but the desktop session returns to the login page. Note the time, browser, sign-in method and exact message. Test whether the phone can open the same service. Share the error wording with support while keeping credentials and verification codes private.

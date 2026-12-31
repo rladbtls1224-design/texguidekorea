@@ -9,8 +9,8 @@ export async function getStaticPaths() {
 }
 
 const { entry } = Astro.props;
-const { Content } = await render(entry);
+const { Content, headings } = await render(entry);
 ---
-<GuideLayout entry={entry}>
+<GuideLayout entry={entry} headings={headings.filter(h => h.depth === 3)}>
   <Content />
 </GuideLayout>

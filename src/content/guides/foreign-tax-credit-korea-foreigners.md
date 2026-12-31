@@ -4,7 +4,7 @@ seoTitle: "Foreign Tax Credit in Korea for Foreigners"
 thumbnailSuggestion: "Two tax receipts from different countries connected by a shield and checkmark to show double-tax relief."
 description: "How Korea's foreign tax credit can reduce double taxation for foreign residents, including qualifying tax, credit limits, exchange rates, and documents."
 pubDate: 2026-07-29
-updatedDate: 2026-07-29
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-29
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -24,9 +24,9 @@ faqs:
   - { question: "What exchange rate should I use?", answer: "The official guidance ties won conversion to the applicable basic or arbitrage rate at the time of paying the foreign tax. Preserve the rate source and date." }
   - { question: "Does a treaty automatically calculate the credit?", answer: "No. A treaty may require double-tax relief, but the domestic calculation, limits, forms, and evidence still need to be applied." }
 sources:
-  - { title: "National Tax Service - Foreign Tax Credit Calculation Guide", url: "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7802&mi=2355", type: "official" }
-  - { title: "National Tax Service - Foreign Tax Credit Guidance", url: "https://www.nts.go.kr/upload/english/sub/2020%20Easy%20Guide%20for%20Foreigners%27%20Year-end%20Tax%20Settlement.pdf", type: "official" }
-  - { title: "National Tax Service - Tax Treaties", url: "https://www.nts.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=8812&mi=20264", type: "official" }
+  - { title: "National Tax Service - FAQ on foreign tax credits", url: "https://i.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=11741&nttSn=1626", type: "official" }
+  - { title: "National Tax Service - 2025 global income return guide", url: "https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?bbsId=30698&mi=10788&nttSn=1350825", type: "official" }
+  - { title: "National Tax Service - Tax Treaties", url: "https://nts.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=8810&mi=20251", type: "official" }
 ---
 
 ### Confirm that the same income is in the Korean return
@@ -44,3 +44,7 @@ The credit is limited by the portion of Korean calculated tax attributable to fo
 ### Build an evidence package
 
 Keep the foreign return, assessment, payment receipt, income statement, translation if needed, and exchange-rate record. If foreign tax is assessed or refunded later, ask whether the Korean return requires an amendment.
+
+### Separate tax charged from tax retained
+
+A statement shows 500 foreign currency units withheld, then a later assessment refunds 120. Keep both notices and calculate the 380 remaining before conversion. Ask which amount, currency date and credit limit apply to the matching Korean income.

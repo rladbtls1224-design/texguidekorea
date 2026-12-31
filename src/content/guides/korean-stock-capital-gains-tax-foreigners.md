@@ -4,7 +4,7 @@ seoTitle: "Korea Stock Capital Gains Tax for Foreigners"
 thumbnailSuggestion: "Korean brokerage statement, stock chart, sale ledger, residence-status card, and tax calculator."
 description: "A practical overview of Korean stock capital gains tax for foreign residents and non-residents, including share type, ownership, treaties, filing, and records."
 pubDate: 2026-08-08
-updatedDate: 2026-08-08
+updatedDate: 2026-12-31
 lastReviewed: 2026-08-08
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -23,6 +23,7 @@ faqs:
   - { question: "Does a tax treaty exempt every foreign investor?", answer: "No. Treaty wording, residence, beneficial ownership, property-rich-company rules, and documentation can affect the result." }
   - { question: "Is securities transaction tax the same as capital gains tax?", answer: "No. They are separate taxes with different tax bases and compliance mechanics." }
 sources:
+  - {"title":"NTS - Share capital gains taxpayer scope","url":"https://j.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=8800&mi=12274","type":"official"}
   - { title: "National Tax Service - 2026 Income Tax Guide for Foreigners", url: "https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?nttSn=1350804", type: "official" }
   - { title: "National Tax Service - English Tax Forms", url: "https://www.nts.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=8664&mi=10791", type: "official" }
 ---
@@ -42,3 +43,15 @@ Review capital gains tax, securities transaction tax, dividend withholding, and 
 ### Check before the sale
 
 Large, private, cross-border, or pre-IPO transactions should be reviewed before signing because ownership and treaty evidence can be difficult to reconstruct after closing.
+
+### Prepare the facts a broker will need
+
+| Situation | What to check |
+|---|---|
+| Korean listed shares | Identify the market, sale route, holding size and dates. Ask which shareholder tests apply for the year. |
+| Unlisted or private transfer | Collect the purchase agreement, sale contract and evidence of consideration. Ask about the relevant valuation and reporting route. |
+| Overseas exchange | Identify the issuer, market and residence period before using guidance intended for domestic shares. |
+
+### Reconcile share quantities
+
+An investor starts with 100 shares, receives 20 through a corporate action and sells 50. The closing position should show 70 before other movements. If the broker shows a different figure, request the action history and transfer records. Confirm listing status and investor classification separately before calculating any gain.

@@ -2,7 +2,7 @@
 title: "E-7 Visa Tax Documents and Income Proof in Korea"
 description: "Learn which Korean tax documents E-7 workers may need for visa extension, income proof, Hometax records, and employer paperwork."
 pubDate: 2026-07-08
-updatedDate: 2026-07-08
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-08
 category: "Visa & Tax"
 difficulty: "Beginner"
@@ -24,10 +24,12 @@ faqs:
   - { question: "What if I changed employers?", answer: "Check records from each employer and confirm that income was reported for the correct year. A previous employer may still need to provide a withholding receipt." }
   - { question: "Do E-7 workers need separate tax filing?", answer: "Not always. Many salary employees go through employer year-end settlement, but separate filing may be relevant if there is other income, job changes, or incomplete settlement." }
 sources:
-  - { title: "Hi Korea - Immigration and Visa Information", url: "https://www.hikorea.go.kr/", type: "official" }
-  - { title: "Hometax - Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
-  - { title: "National Tax Service - English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Government24 - Government Services and Certificates", url: "https://www.gov.kr/", type: "official" }
+  - {"title":"Government24 – Certificate of Income: purpose and application","url":"https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12100000021","type":"official"}
+  - {"title":"National Tax Service - Requesting Services and Certificates","url":"https://www.nts.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=238887&mi=40009","type":"official"}
+  - {"title":"Hi Korea - Immigration and Visa Information","url":"https://www.hikorea.go.kr/","type":"official"}
+  - {"title":"Hometax - Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
+  - {"title":"National Tax Service - English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Government24 - Government Services and Certificates","url":"https://www.gov.kr/","type":"official"}
 ---
 
 ### Why E-7 workers should check tax records early
@@ -83,3 +85,7 @@ For visa-related requests, always use the latest official checklist. Requirement
 4. Compare official certificates with payslips and withholding receipts.
 5. Keep copies of previous-employer records if you changed jobs.
 6. Ask a tax professional or tax office for help if income is missing or reported incorrectly.
+
+### Explain a salary change
+
+An E-7 employee receives a raise in July. The annual certificate and current monthly salary multiplied by twelve differ. Prepare a short timeline with both rates, the effective date and months paid. Ask the requesting office whether it wants past income, current contractual salary or both.

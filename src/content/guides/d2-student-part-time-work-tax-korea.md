@@ -2,7 +2,7 @@
 title: "D-2 Student Part-Time Work Tax Guide"
 description: "A simple tax guide for D-2 students in Korea who have part-time work, tutoring, withholding, or income document questions."
 pubDate: 2026-07-05
-updatedDate: 2026-07-05
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-05
 category: "Visa & Tax"
 difficulty: "Beginner"
@@ -24,9 +24,11 @@ faqs:
   - { question: "What if 3.3% was withheld from my tutoring income?", answer: "Review the 3.3% tax guide and check whether annual filing should be reviewed based on your records." }
   - { question: "Should students use Hometax?", answer: "Hometax may be needed for filing, refund checks, or certificates, but students should verify the correct process with official sources." }
 sources:
-  - { title: "Hi Korea – Immigration and Visa Information", url: "https://www.hikorea.go.kr/", type: "official" }
-  - { title: "National Tax Service – English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax – Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
+  - {"title":"NTS - Wage income: year-end settlement timing and calculation","url":"https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7870&mi=6591","type":"official"}
+  - {"title":"NTS - Withholding tax rates, including resident business income","url":"https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7703&mi=2415","type":"official"}
+  - {"title":"Hi Korea – Immigration and Visa Information","url":"https://www.hikorea.go.kr/","type":"official"}
+  - {"title":"National Tax Service – English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax – Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
 ---
 
 ### Why D-2 students should keep tax records
@@ -69,3 +71,7 @@ List each payer, work period, gross payment, tax withheld, and contract type. If
 ### When should a D-2 student ask for help?
 
 Ask for help if your income comes from several sources, you are unsure whether work was permitted, you received overseas income, or you need documents for visa extension. Start with official immigration and NTS sources, then use the [income tax filing guide](/guides/korea-income-tax-filing-foreigners/) for tax workflow context.
+
+### Separate campus and café pay
+
+A student receives a campus payment and café wages in the same month. Match each deposit to its payer and request the Korean income category printed on each statement. If the campus payment includes a scholarship, ask the university for a breakdown. Take questions about permitted work to the international office separately.

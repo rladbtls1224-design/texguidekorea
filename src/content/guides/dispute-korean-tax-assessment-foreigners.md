@@ -8,7 +8,7 @@ description: Disagree with a Korean tax assessment? Identify the notice stage,
   preserve service evidence, and compare pre-assessment review with
   post-assessment remedies.
 pubDate: 2026-10-18
-updatedDate: 2026-10-18
+updatedDate: 2026-12-31
 lastReviewed: 2026-10-18
 category: Tax Documents
 difficulty: Intermediate
@@ -130,3 +130,7 @@ If the issue instead concerns your own filing, review [amending a Korean return 
 Retain the official submission receipt, attachment list and correspondence. Check for requests to supplement the file. On receiving a decision, preserve its delivery evidence and confirm any next-step deadline promptly.
 
 This guide was reviewed on October 18, 2026. It is an orientation to official national-tax procedures, not a calculation of your individual appeal deadline. Obtain case-specific assistance where service dates, jurisdiction or available remedies are unclear.
+
+### Preserve proof of delivery
+
+A notice is dated Monday but arrives Thursday. Save the envelope or electronic delivery record with the notice and note when it became accessible. Give both dates to the adviser immediately. Ask for confirmation of the applicable objection route and deadline before waiting for a callback.

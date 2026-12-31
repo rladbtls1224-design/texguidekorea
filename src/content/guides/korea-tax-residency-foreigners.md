@@ -2,7 +2,7 @@
 title: "Korea Tax Residency Rules for Foreigners"
 description: "A cautious overview of Korean tax residency for foreigners, including stay period, living base, income source, and treaty questions."
 pubDate: 2026-07-04
-updatedDate: 2026-07-04
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-05
 category: "Visa & Tax"
 difficulty: "Intermediate"
@@ -23,8 +23,10 @@ faqs:
   - { question: "Can a tax treaty change the result?", answer: "A treaty may affect certain cases, but application depends on facts and documents." }
   - { question: "Should remote workers be careful?", answer: "Yes. Cross-border work and payment sources can create complex questions." }
 sources:
-  - { title: "National Tax Service – English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Korean Law Information Center – Korean Laws and Regulations", url: "https://www.law.go.kr/", type: "official" }
+  - {"title":"National Tax Service - Tax Residency FAQ","url":"https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=11742&nttSn=1643","type":"official"}
+  - {"title":"National Tax Service - Tax Treaties","url":"https://nts.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=8810&mi=20251","type":"official"}
+  - {"title":"National Tax Service – English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Korean Law Information Center – Korean Laws and Regulations","url":"https://www.law.go.kr/","type":"official"}
 ---
 
 ### Why tax residency matters
@@ -73,3 +75,7 @@ Collect entry and exit dates, work contracts, housing records, income records by
 Do not make a filing decision based only on a checklist. Use this guide to identify the issue, then check the National Tax Service or consult a qualified professional. This is especially important if you have overseas investment income, foreign salary, remote work, business income, or a tax treaty claim.
 
 For broader filing context, read the [income tax filing guide](/guides/korea-income-tax-filing-foreigners/). If your question relates to special foreign worker taxation, read the [flat tax rate guide](/guides/flat-tax-rate-foreign-workers-korea/).
+
+### Build a residence evidence file
+
+A worker’s family moves in March, the lease begins in April and employment starts in May. Keep all three dates alongside travel records. Ask which events establish a home or lasting ties and whether the answer changes during the year.

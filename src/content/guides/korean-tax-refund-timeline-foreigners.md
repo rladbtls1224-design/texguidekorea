@@ -2,7 +2,7 @@
 title: "Korean Tax Refund Timeline for Foreigners"
 description: "A cautious overview of Korean tax refund timing for foreigners after year-end settlement, Hometax filing, or 3.3% withholding review."
 pubDate: 2026-07-05
-updatedDate: 2026-07-05
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-05
 category: "Income Tax"
 difficulty: "Beginner"
@@ -23,8 +23,10 @@ faqs:
   - { question: "Does Hometax showing a refund mean it is paid?", answer: "No. It may show filing or expected status before payment is completed." }
   - { question: "What if my refund is delayed?", answer: "Check notices, bank account details, tax year, and filing status, then contact the relevant tax office if needed." }
 sources:
-  - { title: "National Tax Service – English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax – Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
+  - {"title":"NTS — 2026 year-end settlement refund guidance and employer/direct-payment distinctions","url":"https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2307&nttSn=1349564","type":"official"}
+  - {"title":"NTS - Prefilled refund filing: 3% national and 0.3% local withholding explained","url":"https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239072&mi=41095","type":"official"}
+  - {"title":"National Tax Service – English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax – Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
 ---
 
 ### Why refund timing varies
@@ -63,3 +65,7 @@ Check whether the filing was submitted, whether the refund bank account is corre
 ### What is the next step?
 
 Use the [refund status procedure](/procedures/how-to-check-tax-refund-status/) and keep records of filing confirmation and payment status.
+
+### Locate the last confirmed refund stage
+
+A portal shows a return receipt dated May 20 and a bank account field, but no payment reference. Record the status as submitted. Ask whether an amount has been determined and whether payment has been issued. If it has, request the payment date and destination details before contacting the bank.

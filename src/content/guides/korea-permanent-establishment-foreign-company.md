@@ -4,7 +4,7 @@ seoTitle: "Korea Permanent Establishment Guide for Foreign Companies"
 thumbnailSuggestion: "16:9 editorial risk map connecting an overseas company to a Korean office, remote employee, dependent agent, and project site, with a central permanent-establishment decision node; navy, teal, amber."
 description: "How foreign companies should review Korean permanent-establishment risk from offices, employees, agents, projects, contracts, and remote work."
 pubDate: 2026-09-10
-updatedDate: 2026-09-10
+updatedDate: 2026-12-31
 lastReviewed: 2026-09-10
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -43,3 +43,7 @@ Test Korean business-place rules, then the treaty's PE article, including any fi
 ### Assess consequences and controls
 
 If PE risk exists, quantify the profits potentially attributable to Korean functions, assets, and risks and review registration, returns, bookkeeping, withholding, payroll, VAT, and transfer pricing. If the conclusion is no PE, keep the factual analysis and create operating limits that personnel can follow.
+
+### Document a home office arrangement
+
+An overseas company reimburses rent for a worker in Seoul. Collect the lease, access rules, client meeting records and signing authority. Ask the company’s adviser to evaluate premises and contract activity separately using the applicable treaty.

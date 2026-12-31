@@ -5,7 +5,7 @@
   "thumbnailSuggestion": "1200x630 navy and teal editorial illustration: a refund notice connected to a bank-account confirmation card. Headline REFUND ACCOUNT. No government seals, real personal details or guaranteed payment claims.",
   "description": "Register or change a Korean national tax refund account, check account ownership and payment status, and distinguish employer and local-tax refunds.",
   "pubDate": "2026-10-30",
-  "updatedDate": "2026-10-30",
+  "updatedDate": "2026-12-31",
   "lastReviewed": "2026-10-30",
   "category": "Hometax Guides",
   "difficulty": "Beginner",
@@ -199,3 +199,6 @@ Telephone reporting is not a universal fallback. The [NTS identity-theft protect
 
 Before [leaving Korea](/guides/leaving-korea-tax-checklist-foreigners/), check that you can still access the necessary services and that the account you intend to use remains active. Retain a private copy of the accepted report and refund correspondence.
 
+### Trace a returned transfer
+
+A refund status changes to sent, but a closed account was on file. Record the issuing office, payment date and masked account digits. Ask whether the bank returned the transfer and which reference to use for reissue before submitting another request.

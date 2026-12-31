@@ -4,7 +4,7 @@ seoTitle: "Freelancer Business Expenses in Korea"
 thumbnailSuggestion: "Freelancer desk with categorized receipts, laptop, camera, phone, and a Korean expense ledger."
 description: "How foreign freelancers in Korea should identify, document, and separate deductible business expenses for global income tax filing."
 pubDate: 2026-07-30
-updatedDate: 2026-07-30
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-30
 category: "3.3% Freelancer Tax"
 difficulty: "Intermediate"
@@ -44,3 +44,7 @@ Phone, internet, workspace, vehicle, and travel costs can include personal use. 
 ### Match the filing method
 
 Actual bookkeeping, simple books, and official expense-rate methods do not produce the same calculation. Determine the method and record-keeping obligation for the relevant industry, revenue level, and tax year before finalizing deductions.
+
+### Split a shared software bill
+
+A client reimburses ₩40,000 of a ₩100,000 software subscription. Attach the invoice, reimbursement clause and both payment records. Flag any private use. The ₩60,000 cash difference alone does not establish the deductible amount. Ask how the reimbursement was booked before claiming a cost.

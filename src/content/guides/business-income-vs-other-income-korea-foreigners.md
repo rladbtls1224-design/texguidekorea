@@ -4,7 +4,7 @@ seoTitle: "Korea Business Income vs Other Income for Foreigners"
 thumbnailSuggestion: "Split-path classification graphic: recurring freelance invoices on one side, a one-off payment on the other, meeting at a Korean tax return; use simple labels only."
 description: "How foreigners in Korea can distinguish recurring business income from one-off other income, and why the classification affects expenses, withholding, records, and May tax filing."
 pubDate: 2026-08-11
-updatedDate: 2026-08-11
+updatedDate: 2026-12-31
 lastReviewed: 2026-08-11
 category: "3.3% Freelancer Tax"
 difficulty: "Intermediate"
@@ -49,3 +49,6 @@ Download payer statements and Hometax income data, then compare them with bank r
 
 Reporting income does not retroactively authorize work under a visa, and a visa restriction does not make received income tax-free. If either point is unclear, obtain immigration and tax advice from qualified professionals in the respective fields.
 
+### Compare two lectures
+
+A lecturer gives one guest talk and also teaches a paid weekly course. Create a separate record for each engagement with dates, who set the curriculum, the contract term and the category reported by each payer. If both statements use the same category, ask each organizer to explain its choice before combining the amounts.

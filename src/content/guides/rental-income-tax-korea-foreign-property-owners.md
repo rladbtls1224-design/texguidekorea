@@ -4,7 +4,7 @@ seoTitle: "Korea Rental Income Tax for Foreign Property Owners"
 thumbnailSuggestion: "Korean apartment, lease agreement, monthly rent deposits, expense receipts, and a May filing calendar in a clean editorial layout."
 description: "How foreign owners of Korean property should organize rental income, deposits, expenses, residence status, and annual Korean tax filing."
 pubDate: 2026-08-12
-updatedDate: 2026-08-12
+updatedDate: 2026-12-31
 lastReviewed: 2026-08-12
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -49,3 +49,6 @@ Keep invoices, proof of payment, and an explanation for repairs, insurance, mana
 
 A resident may combine qualifying rental income with other aggregate income, while a non-resident may need a Korean filing contact or representative. Confirm both national income tax and the connected local income tax, and keep a Korean bank or payment plan in place if you live abroad.
 
+### Reconcile a property manager’s payout
+
+A manager collects ₩1.2 million rent, deducts ₩80,000 in fees and remits ₩1.12 million. Keep the rent ledger and management invoice. Record refundable deposits separately so the bank total can be explained to a preparer.

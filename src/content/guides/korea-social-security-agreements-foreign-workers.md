@@ -4,7 +4,7 @@ seoTitle: "Korea Social Security Agreements for Foreign Workers"
 thumbnailSuggestion: "16:9 editorial worker assigned between Korea and another country with two pension systems, one certificate of coverage, and a barrier preventing duplicate contributions; navy and teal with one amber document accent; no flags, government logos, or tiny text."
 description: "How foreign workers should use Korea's social security agreements, certificates of coverage, and totalization rules without confusing pension contributions with income tax."
 pubDate: 2026-09-22
-updatedDate: 2026-09-22
+updatedDate: 2026-12-31
 lastReviewed: 2026-09-22
 category: "Year-End Settlement"
 difficulty: "Intermediate"
@@ -43,3 +43,7 @@ An exemption prevents duplicate contributions for a qualifying period. Totalizat
 ### Reconcile payroll and contribution history
 
 Compare payroll deductions with the certificate period and NPS record. If contributions continued after an exemption should have applied, ask about correction and refund procedures promptly. Review income tax and other social insurance lines separately so one approved exemption is not extended beyond its legal scope.
+
+### Build an assignment timeline
+
+A posting is extended by six months beyond the end date printed on a coverage certificate. Mark that gap and collect the extension letter. Ask the issuing institution about an updated certificate before payroll relies on the original one.

@@ -2,7 +2,7 @@
 title: "F-2-7 Visa Income Proof and Tax Records in Korea"
 description: "A practical guide to income proof, tax records, Hometax certificates, and common document checks for foreigners preparing F-2-7 visa paperwork in Korea."
 pubDate: 2026-07-08
-updatedDate: 2026-07-08
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-08
 category: "Visa & Tax"
 difficulty: "Beginner"
@@ -24,10 +24,12 @@ faqs:
   - { question: "What if my Hometax income is lower than my actual income?", answer: "Check whether the payer reported the income, whether you selected the correct tax year, and whether the income category is different. Ask the payer or a tax office about correction options if needed." }
   - { question: "Is tax paid the same as income proof?", answer: "No. A tax payment certificate and a certificate of income show different things. Confirm which one the office requested before issuing documents." }
 sources:
-  - { title: "Hi Korea - Immigration and Visa Information", url: "https://www.hikorea.go.kr/", type: "official" }
-  - { title: "Hometax - Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
-  - { title: "National Tax Service - English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Government24 - Government Services and Certificates", url: "https://www.gov.kr/", type: "official" }
+  - {"title":"Government24 – Certificate of Income: purpose and application","url":"https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12100000021","type":"official"}
+  - {"title":"NTS – National tax certificate application and release periods","url":"https://www.nts.go.kr/taxpayer_advocate/na/ntt/selectNttInfo.do?nttSn=1302741","type":"official"}
+  - {"title":"Hi Korea - Immigration and Visa Information","url":"https://www.hikorea.go.kr/","type":"official"}
+  - {"title":"Hometax - Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
+  - {"title":"National Tax Service - English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Government24 - Government Services and Certificates","url":"https://www.gov.kr/","type":"official"}
 ---
 
 ### Why F-2-7 income proof needs early checking
@@ -85,3 +87,7 @@ If you have both salary and side income, do not assume employer year-end settlem
 ### When to get professional help
 
 Ask for help if your income record affects visa eligibility, if income is missing from Hometax, if you have several employers or payers, or if overseas income and Korean tax residency are involved. Immigration and tax questions can overlap, but they are not the same problem. A tax professional can help you understand the tax record, while the immigration office decides what documents it will accept.
+
+### Test the income figure before submitting
+
+An applicant’s spreadsheet uses annual gross salary, but the points checklist names a specific certificate field. Highlight the field on a sample certificate and record its Korean label and year. Ask the office to confirm the relevant line before calculating points.

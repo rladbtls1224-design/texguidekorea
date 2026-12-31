@@ -2,7 +2,7 @@
 title: "Do Foreigners Have to Pay Taxes in Korea?"
 description: "A simple guide to when foreigners in Korea may need to pay or file income tax, based on income type, residency, and work situation."
 pubDate: 2026-07-04
-updatedDate: 2026-07-04
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-05
 category: "Income Tax"
 difficulty: "Beginner"
@@ -23,8 +23,10 @@ faqs:
   - { question: "Can students owe tax in Korea?", answer: "Students with part-time or freelance income may need to check withholding, reporting, and visa conditions." }
   - { question: "Where should I verify the latest rules?", answer: "Check the National Tax Service, Hometax, or a qualified Korean tax professional." }
 sources:
-  - { title: "National Tax Service – English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax – Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
+  - {"title":"National Tax Service - Tax Residency FAQ","url":"https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=11742&nttSn=1643","type":"official"}
+  - {"title":"NTS - Guide to Filing 2025 Global Income Tax Return for Foreigners","url":"https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?bbsId=30698&mi=10788&nttSn=1350825","type":"official"}
+  - {"title":"National Tax Service – English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax – Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
 ---
 
 ### Who needs to think about Korean tax?
@@ -75,3 +77,7 @@ Next, decide which workflow fits your situation. Employees usually begin with th
 Do not rely only on a friend with a similar visa. Small differences can matter, including length of stay, payer type, income category, overseas income, tax treaty eligibility, and whether a previous employer already reported something. Use Hometax and National Tax Service information as the official baseline, and keep copies of documents you submit or receive.
 
 For next steps, read the [Korea Income Tax Filing Guide for Foreigners](/guides/korea-income-tax-filing-foreigners/), then use the [Do I Need to File Tax in Korea?](/tools/do-i-need-to-file-tax/) checklist for a general direction.
+
+### Start with the income record
+
+A new arrival has one Korean payslip, a foreign savings account and no freelance clients. Start with a timeline of arrival, work location and payment dates. Take the payslip to payroll for settlement questions. Keep interest and residence questions on a separate list for the tax office.

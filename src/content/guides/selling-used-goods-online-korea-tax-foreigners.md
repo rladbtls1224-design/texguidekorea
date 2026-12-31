@@ -4,7 +4,7 @@ seoTitle: "Selling Used Goods Online in Korea: Tax Guide"
 thumbnailSuggestion: "16:9 phone marketplace screen contrasting a closet clean-out with repeated inventory resale, plus purchase records, shipping labels, and a business-registration decision fork; clean editorial illustration, teal and amber, no platform logos or currency amounts."
 description: "When selling on Korean secondhand platforms looks like disposal of personal belongings versus a taxable resale business, and what records foreign sellers should keep."
 pubDate: 2026-10-06
-updatedDate: 2026-10-06
+updatedDate: 2026-12-31
 lastReviewed: 2026-10-06
 category: "Income Tax"
 difficulty: "Beginner"
@@ -56,3 +56,7 @@ If the activity is a business, consider business registration, comprehensive inc
 ### Keep a simple evidence file
 
 Export platform histories periodically. Save photos, descriptions, purchase receipts, settlement reports, and shipping records. For higher-value goods, keep serial numbers, authentication, repair records, and proof of personal use. Consistent evidence is especially helpful when many deposits look commercial without context.
+
+### Separate personal sales from resale stock
+
+A seller clears out a home and also buys items to refurbish for resale. Tag each listing with acquisition date, original purpose, repair cost and sale receipt. Keep the two groups visible when asking about business registration.

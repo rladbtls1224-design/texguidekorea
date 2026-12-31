@@ -2,7 +2,7 @@
 title: "Korean Withholding Tax for Foreign Freelancers"
 description: "A practical guide to Korean withholding tax for foreign freelancers, including 3.3% payments, records, filing checks, and refund cautions."
 pubDate: 2026-07-05
-updatedDate: 2026-07-05
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-05
 category: "3.3% Freelancer Tax"
 difficulty: "Beginner"
@@ -23,8 +23,10 @@ faqs:
   - { question: "Does withholding finish my tax obligation?", answer: "Not necessarily. You may still need to review annual filing depending on income and records." }
   - { question: "What if a client did not give me a receipt?", answer: "Ask the payer for payment and withholding records and compare them with Hometax if available." }
 sources:
-  - { title: "National Tax Service – English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax – Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
+  - {"title":"NTS - Withholding tax rates, including resident business income","url":"https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7703&mi=2415","type":"official"}
+  - {"title":"NTS - Prefilled refund filing: 3% national and 0.3% local withholding explained","url":"https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239072&mi=41095","type":"official"}
+  - {"title":"National Tax Service – English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax – Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
 ---
 
 ### Why withholding matters
@@ -67,3 +69,7 @@ Keep a simple spreadsheet or folder with payer name, payment date, gross amount,
 ### What is the next step?
 
 Read [What Is 3.3% Tax in Korea?](/guides/what-is-33-tax-korea/) and then use the [Hometax filing procedure](/procedures/how-to-file-income-tax-on-hometax/) if filing review is relevant.
+
+### Check the payer’s reported gross fee
+
+A client sends ₩967,000 and later issues a statement showing ₩967,000 as the gross fee. If the agreed gross was ₩1 million, request a breakdown of the ₩33,000 difference. Ask whether the statement needs correction before carrying the bank deposit into the gross-income field.

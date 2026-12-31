@@ -4,7 +4,7 @@ seoTitle: "Korea Non-Resident Income Tax Guide"
 thumbnailSuggestion: "Split residence-status decision graphic with a Korea map, overseas globe, income arrows, and a clear Resident versus Non-Resident fork; no flags or tiny text."
 description: "How Korean income tax works for non-resident foreigners, including Korean-source income, withholding, filing, tax treaties, and residence-status checks."
 pubDate: 2026-08-03
-updatedDate: 2026-08-03
+updatedDate: 2026-12-31
 lastReviewed: 2026-08-03
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -42,3 +42,7 @@ Apply Korean domestic rules first, then test whether a tax treaty changes the re
 ### Confirm whether filing remains
 
 Ask whether withholding was final, whether income must be aggregated, and whether you had a Korean business place or permanent establishment. Keep proof of the conclusion because banks, payers, and tax offices may request it later.
+
+### Map a short assignment
+
+A consultant is paid abroad for a project involving ten days in Korea and remote preparation overseas. Record where each task took place, who contracted for it and who bore the cost. Ask which source and treaty provisions the payer used.

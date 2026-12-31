@@ -2,7 +2,7 @@
 title: "Korea 3.3% Tax Refund Guide for Foreign Freelancers"
 description: "Understand Korean 3.3% withholding tax for foreign freelancers, refund checks, filing steps, Hometax records, and common mistakes."
 pubDate: 2026-07-04
-updatedDate: 2026-10-26
+updatedDate: 2026-12-31
 lastReviewed: 2026-10-26
 category: "3.3% Freelancer Tax"
 difficulty: "Beginner"
@@ -103,3 +103,7 @@ After preparing the numbers, use the [return preparation guide](/guides/global-i
 After filing or after a refund is processed, Hometax may show refund status or payment status. Timing and display can vary, so use the [refund status procedure](/procedures/how-to-check-tax-refund-status/) for general navigation. Be careful with services or people who promise a refund before reviewing your records. Refunds are not guaranteed.
 
 If you are new to the topic, read the [income tax filing guide](/guides/korea-income-tax-filing-foreigners/) first, then the [Hometax filing procedure](/procedures/how-to-file-income-tax-on-hometax/).
+
+### When a client pays two invoices together
+
+Two fees of ₩600,000 and ₩400,000 produce a combined ₩967,000 deposit if exactly 3.3% is withheld and there are no other adjustments. Ask for the payer statement showing the ₩33,000 difference. Match both invoice numbers to one deposit before checking your return.

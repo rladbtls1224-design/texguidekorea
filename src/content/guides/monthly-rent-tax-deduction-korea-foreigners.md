@@ -1,8 +1,8 @@
 ---
-title: "Monthly Rent Tax Deduction in Korea for Foreigners"
-description: "What foreign workers should know about Korean monthly rent tax deduction or rent-related year-end settlement documents."
+title: "Monthly Rent Tax Credit in Korea for Foreigners"
+description: "Match a Korean lease with rent transfers, address evidence and the NTS monthly rent tax credit guidance before payroll submission."
 pubDate: 2026-07-15
-updatedDate: 2026-07-15
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-15
 category: "Year-End Settlement"
 difficulty: "Intermediate"
@@ -23,8 +23,10 @@ faqs:
   - { question: "Can cash rent count?", answer: "Cash without proper proof can be difficult. Ask official sources or payroll what evidence is accepted." }
   - { question: "Is rent deduction handled by Hometax?", answer: "It may appear in year-end settlement workflows, but employer instructions and official guidance should be checked." }
 sources:
-  - { title: "National Tax Service - English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax - Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
+  - {"title":"NTS — Monthly rent tax credit and evidence (Korean)","url":"https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239025&mi=6594","type":"official"}
+  - {"title":"NTS — foreign-worker year-end settlement guidance, January 2026 (2025 income year)","url":"https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&nttSn=1347723","type":"official"}
+  - {"title":"National Tax Service - English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax - Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
 ---
 
 ### Why rent deductions are not automatic
@@ -38,3 +40,15 @@ Keep the rental contract, bank transfer records, landlord details, and address r
 ### When to get help
 
 Ask for help if your contract is not in your name, payment proof is missing, or your housing situation changed during the year.
+
+### Reconcile a lease after moving
+
+| Situation | What to check |
+|---|---|
+| Old home | Record the final month, last transfer and any rent settled against the deposit. Ask the landlord for a written breakdown. |
+| New home | Match the address, contract dates and tenant’s name with the required residence records and transfers. |
+| Annual submission | Mark any overlapping dates, household claims and rent receipts. Ask payroll to check the applicable income and housing tests and possible overlap with spending deductions. |
+
+### Rebuild a rent payment history
+
+A tenant sends ₩850,000 each month, including a ₩70,000 maintenance charge. Compare the lease breakdown with the bank transfers and list ₩780,000 separately as monthly rent. Record the move date and any change of landlord. Check the relevant year’s conditions before using the rent subtotal in a claim.

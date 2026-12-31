@@ -2,7 +2,7 @@
 title: "Korean Tax Notices and Letters for Foreigners"
 description: "How foreigners should read and respond to Korean tax notices, payment letters, refund notices, or correction requests."
 pubDate: 2026-07-18
-updatedDate: 2026-07-18
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-18
 category: "Hometax Guides"
 difficulty: "Beginner"
@@ -23,9 +23,11 @@ faqs:
   - { question: "What if I do not understand Korean?", answer: "Use official support, a trusted translator, or a tax professional. Do not ignore the deadline." }
   - { question: "Can notices arrive after leaving Korea?", answer: "Yes, tax or local tax issues may appear later. Keep Hometax access and contact details when possible." }
 sources:
-  - { title: "National Tax Service - English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax - Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
-  - { title: "Wetax - Local Tax Services", url: "https://www.wetax.go.kr/", type: "official" }
+  - {"title":"NTS - Taxpayer remedies guide","url":"https://www.nts.go.kr/tax_inquiry/guide_04.html","type":"official"}
+  - {"title":"National Tax Service - Help Desk for Foreign Taxpayers","url":"https://www.nts.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=8328&mi=10795","type":"official"}
+  - {"title":"National Tax Service - English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax - Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
+  - {"title":"Wetax - Local Tax Services","url":"https://www.wetax.go.kr/","type":"official"}
 ---
 
 ### Verify before paying
@@ -39,3 +41,15 @@ Find the tax type, tax year, deadline, amount, and office contact. These fields 
 ### Keep proof
 
 Save the notice and any payment confirmation. If you call a tax office, write down the date, contact point, and answer.
+
+### Recognize the instruction on the letter
+
+| Situation | What to check |
+|---|---|
+| 소명자료 제출 | Identify the transactions the office wants explained, assemble the supporting records and verify the response deadline. |
+| 납부고지서 | Match the issuer, taxpayer, assessment period, amount and payment reference with the official account record. |
+| 과세예고통지 | Preserve the delivery date and promptly ask which pre-assessment response options and deadlines apply before waiting for a bill. |
+
+### Read a notice in four passes
+
+First identify the issuer and the tax period. Next find the action requested, then the deadline and finally the reference number. A document asking for evidence may also display an amount. Before paying, confirm what that figure represents using an independently located official contact. Keep the envelope and a dated record of your enquiry.

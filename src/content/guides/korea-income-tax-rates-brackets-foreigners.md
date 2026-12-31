@@ -4,7 +4,7 @@ seoTitle: "Korea Income Tax Rates for Foreigners (2026)"
 thumbnailSuggestion: "Clean progressive tax-bracket staircase in Korean won with a calculator and foreign resident card silhouette."
 description: "A plain-English guide to Korea's progressive income tax rates, taxable income, local income tax, withholding, and the foreign-worker flat tax option."
 pubDate: 2026-07-28
-updatedDate: 2026-07-28
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-28
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -46,3 +46,7 @@ Employers and payers may withhold tax during the year. The final calculation can
 ### Compare special rules carefully
 
 Some eligible foreign workers can choose a special flat-tax method. Because that method can replace ordinary deductions, exemptions, and credits, compare both results using the same income year and verified eligibility before choosing.
+
+### Distinguish tax base from salary
+
+A payroll projection lists gross earnings, taxable earnings and a smaller tax base. Mark the line used to enter the rate table. In a comparison spreadsheet, change only that line and hold credits constant to see how a change affects the estimate.

@@ -2,7 +2,7 @@
 title: "Korean Visa Types: Tax Filing, Income Proof, and Hometax Documents"
 description: "Learn how Korean visa types such as E-2, D-2, D-4, F-6, F-2, F-5 and E-7 may relate to tax filing, income proof, Hometax certificates, and visa extension documents."
 pubDate: 2026-07-06
-updatedDate: 2026-07-06
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-06
 category: "Visa & Tax"
 difficulty: "Beginner"
@@ -25,10 +25,12 @@ faqs:
   - { question: "Can I use Hometax documents for visa extension?", answer: "Hometax can issue common tax certificates, but whether a document is accepted depends on the requested document name, year, issue date, and requesting office." }
   - { question: "What if my income certificate is blank?", answer: "Check the tax year, whether the payer reported the income, and whether you selected the right certificate. Ask the requesting office what alternatives are accepted if records are missing." }
 sources:
-  - { title: "Hi Korea - Immigration and Visa Information", url: "https://www.hikorea.go.kr/", type: "official" }
-  - { title: "National Tax Service - English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax - Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
-  - { title: "Government24 - Government Services and Certificates", url: "https://www.gov.kr/", type: "official" }
+  - {"title":"Government24 – Certificate of Income: purpose and application","url":"https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12100000021","type":"official"}
+  - {"title":"Government24 – National Tax Clearance Certificate","url":"https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12100000011","type":"official"}
+  - {"title":"Hi Korea - Immigration and Visa Information","url":"https://www.hikorea.go.kr/","type":"official"}
+  - {"title":"National Tax Service - English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax - Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
+  - {"title":"Government24 - Government Services and Certificates","url":"https://www.gov.kr/","type":"official"}
 ---
 
 ### Why visa type matters, but does not answer everything
@@ -91,3 +93,7 @@ If a document comes from Hometax or Government24, it usually depends on official
 Start with the official checklist or request message. Write down the document name, year, issue date requirement, and whether online certificates are accepted. Then check Hometax early enough to fix login problems, missing income, or payer-record questions before the appointment.
 
 If your income history is complicated, collect supporting records such as contracts, payslips, withholding receipts, business payment statements, and employer certificates. These may not replace official tax certificates, but they can help you understand what should appear in your tax records.
+
+### Separate the visa route from the evidence
+
+A worker switches status and receives a fresh document checklist. Compare the old and new requests by applicant, income period and issuing office. Highlight any changed wording before reusing a certificate obtained for the earlier application.

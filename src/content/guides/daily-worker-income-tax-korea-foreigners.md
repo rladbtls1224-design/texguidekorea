@@ -8,7 +8,7 @@ description: Paid by the day in Korea? Distinguish qualifying daily-worker wages
   from regular employment and 3.3% freelance income before deciding how tax
   filing works.
 pubDate: 2026-10-22
-updatedDate: 2026-10-22
+updatedDate: 2026-12-31
 lastReviewed: 2026-10-22
 category: Income Tax
 difficulty: Intermediate
@@ -63,7 +63,6 @@ sources:
 
 ---
 
-
 ### Start with the work arrangement
 
 Keep the contract and actual work history together. The label on a job advertisement, bank transfer or translated payslip is a starting point for questions, not enough evidence to choose a tax-return category.
@@ -110,3 +109,7 @@ Make a separate list of other salary, business and other income for the year. Ma
 Do not move correctly classified daily wages into a freelance refund claim simply because another job used business-income withholding. If a category changes, reassess the affected return with the corrected evidence.
 
 Tax classification does not establish immigration permission to do the work. Confirm work authorization separately where relevant.
+
+### Check two sites under one contractor
+
+A worker receives two deposits for three sites. List shifts by work site, then group them by the legal payer printed on the wage records. Ask the contractor which dates each transfer covers before treating a missing site name as missing income.

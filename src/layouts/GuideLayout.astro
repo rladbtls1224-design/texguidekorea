@@ -11,7 +11,7 @@ import DisclaimerBlock from '../components/DisclaimerBlock.astro';
 import { formatKoreaDate } from '../utils/date';
 
 type Faq = { question: string; answer: string };
-const { entry } = Astro.props as { entry: any };
+const { entry, headings } = Astro.props as { entry: any; headings: { text: string; slug: string }[] };
 const showPaymentCheck = entry.slug === 'freelancer-3-3-tax-refund-korea';
 const url = `/guides/${entry.slug}/`;
 const jsonLd = [
@@ -63,17 +63,18 @@ const jsonLd = [
     <p class="meta">Published by <a href="/about/#publisher">{entry.data.author}</a> | Last reviewed: {formatKoreaDate(entry.data.lastReviewed)} | Last updated: {formatKoreaDate(entry.data.updatedDate)}</p>
     <p class="meta"><a href="/editorial-policy/#review-dates">What our review dates mean</a> · <a href="/contact/">Report a correction</a></p>
     <p><CategoryPill label={entry.data.category} /> <span class="meta">{entry.data.difficulty}</span></p>
-    <div class="summary-box"><strong>Summary:</strong> {entry.data.description}</div>
+    <QuickAnswerBox text={entry.data.quickAnswer} />
+    {entry.data.category === 'Year-End Settlement' && <a class="button secondary" href="/tools/year-end-documents/">Build a bilingual document checklist</a>}
     <nav class="toc" aria-label="Table of contents">
       <strong>Table of contents</strong>
       <a href="#who-this-guide-is-for">Who this guide is for</a>
-      <a href="#quick-answer">Quick answer</a>
+
       {showPaymentCheck && <a href="#payment-check">3.3% payment calculator</a>}
       <a href="#key-points">Key points</a>
-      <a href="#step-by-step">Detailed explanation</a>
+      {headings.map(h => <a href={`#${h.slug}`}>{h.text}</a>)}
       <a href="#documents">Documents you may need</a>
       <a href="#common-mistakes">Common mistakes</a>
-      <a href="#professional-help">When to ask a tax professional</a>
+
       <a href="#faq">FAQ</a>
       <a href="#related-guides">Related guides</a>
       <a href="#official-sources">Official sources</a>
@@ -82,14 +83,14 @@ const jsonLd = [
       <h2>Who this guide is for</h2>
       <ul>{entry.data.audience.map((item: string) => <li>{item}</li>)}</ul>
     </section>
-    <QuickAnswerBox text={entry.data.quickAnswer} />
+
     {showPaymentCheck && <PaymentCheck />}
     <section id="key-points">
       <h2>Key points</h2>
       <ul>{entry.data.keyPoints.map((item: string) => <li>{item}</li>)}</ul>
     </section>
     <section id="step-by-step">
-      <h2>Detailed explanation</h2>
+      <h2>How to apply this guide</h2>
       <slot />
     </section>
     <section id="documents">
@@ -99,10 +100,6 @@ const jsonLd = [
     <section id="common-mistakes">
       <h2>Common mistakes</h2>
       <ul>{entry.data.mistakes.map((item: string) => <li>{item}</li>)}</ul>
-    </section>
-    <section id="professional-help">
-      <h2>When should you ask a tax professional?</h2>
-      <p>Ask a qualified tax professional if you have income from several countries, business income, unclear tax residency, treaty questions, missing documents, late filing concerns, or a visa situation that depends on tax records. This site explains general patterns only and cannot review your personal facts.</p>
     </section>
     <FaqSection faqs={entry.data.faqs} />
     <RelatedGuides links={entry.data.related} />

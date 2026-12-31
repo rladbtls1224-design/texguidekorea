@@ -2,7 +2,7 @@
 title: "Hometax Fact Certificate Guide for Foreigners"
 description: "A practical guide to Korean fact certificates on Hometax, including when foreigners may be asked for business, income, or filing-related proof."
 pubDate: 2026-07-12
-updatedDate: 2026-07-12
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-12
 category: "Tax Documents"
 difficulty: "Beginner"
@@ -23,9 +23,11 @@ faqs:
   - { question: "Can foreigners issue it online?", answer: "Possibly, but access depends on authentication, the certificate type, and whether the record exists." }
   - { question: "What if I cannot find the certificate?", answer: "Ask the requesting office for the Korean name and contact Hometax or a tax office for the correct route." }
 sources:
-  - { title: "Hometax - Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
-  - { title: "Government24 - Government Services and Certificates", url: "https://www.gov.kr/", type: "official" }
-  - { title: "National Tax Service - English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
+  - {"title":"National Tax Service - Requesting Services and Certificates","url":"https://www.nts.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=238887&mi=40009","type":"official"}
+  - {"title":"National Tax Service - Help Desk for Foreign Taxpayers","url":"https://www.nts.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=8328&mi=10795","type":"official"}
+  - {"title":"Hometax - Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
+  - {"title":"Government24 - Government Services and Certificates","url":"https://www.gov.kr/","type":"official"}
+  - {"title":"National Tax Service - English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
 ---
 
 ### Start with the Korean document name
@@ -39,3 +41,15 @@ A fact certificate can only reflect official records. If income was not reported
 ### Practical next step
 
 Check Hometax early. If the menu is unclear, take the request list to a tax office or ask official support before issuing the wrong document.
+
+### Match the Korean label to the question
+
+| Situation | What to check |
+|---|---|
+| 소득금액증명 | For an income amount, confirm the income year and whether the figure is available for issue yet. |
+| 사실증명(신고사실없음) | For a question about the absence of a filing, confirm the requested period and what that document can certify. |
+| 납세증명서 | For a question about outstanding national taxes, confirm whether the recipient also wants a separate local certificate. |
+
+### Ask what fact must be certified
+
+A bank asks for proof that no return was filed, while its English checklist simply says “tax certificate.” Ask for the exact Korean wording, tax type and period. A screen showing no search results cannot explain whether a record is absent or still processing. Confirm which fact the issuing office can certify.

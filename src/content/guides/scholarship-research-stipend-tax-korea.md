@@ -4,7 +4,7 @@ seoTitle: "Korea Tax on Scholarships and Research Stipends"
 thumbnailSuggestion: "16:9 editorial university funding letter divided into tuition, living allowance, research duties, and assistant wages, with each stream entering a classification checklist; navy, teal, and one gold academic accent; no university logos or tiny text."
 description: "How foreign students and researchers should distinguish scholarships, tuition support, living allowances, assistant wages, grants, and research payments for Korean tax."
 pubDate: 2026-09-23
-updatedDate: 2026-09-23
+updatedDate: 2026-12-31
 lastReviewed: 2026-09-23
 category: "Visa & Tax"
 difficulty: "Intermediate"
@@ -45,3 +45,6 @@ Some treaties have student, trainee, teacher, professor, or researcher articles.
 
 Confirm that the university's payroll report, Hometax data, visa work permission, bank receipts, and award documents tell the same story. If a payment was misclassified or withholding was omitted, resolve it before relying on a year-end certificate or May return.
 
+### Read a university award letter
+
+A student receives tuition relief and a monthly payment tied to laboratory hours. Ask the university for separate statements identifying the funding source, work expectations and any amount reported to the tax authority. Keep the tuition credit distinct from the bank deposit.

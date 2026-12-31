@@ -2,7 +2,7 @@
 title: "Do Foreigners Report Overseas Income in Korea?"
 description: "Learn when overseas income may matter for foreigners in Korea, including tax residency, Korean-source income, foreign-source income, and treaty questions."
 pubDate: 2026-07-08
-updatedDate: 2026-07-08
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-08
 category: "Visa & Tax"
 difficulty: "Intermediate"
@@ -24,9 +24,10 @@ faqs:
   - { question: "What if I already paid tax overseas?", answer: "Foreign tax paid may be relevant, but the treatment depends on Korean rules, treaty provisions, and filing details. Keep proof of foreign tax payment." }
   - { question: "Should remote workers ask a tax professional?", answer: "Yes, especially if clients, bank accounts, tax residency, and work location involve more than one country." }
 sources:
-  - { title: "National Tax Service - English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax - Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
-  - { title: "Ministry of Foreign Affairs - Treaties", url: "https://www.mofa.go.kr/eng/index.do", type: "official" }
+  - {"title":"National Tax Service - Tax Residency FAQ","url":"https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=11742&nttSn=1643","type":"official"}
+  - {"title":"National Tax Service FAQ - Credit for Foreign Tax","url":"https://i.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=11741&nttSn=1626","type":"official"}
+  - {"title":"National Tax Service - English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax - Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
 ---
 
 ### Why overseas income is not a simple yes-or-no question
@@ -79,3 +80,7 @@ If two countries may tax the same income, a tax treaty or foreign tax credit may
 ### When to get help
 
 Ask a qualified tax professional if overseas income is large, recurring, connected to remote work, already taxed abroad, or relevant to visa income proof. International tax mistakes can create problems in both Korea and your home country.
+
+### Distinguish income from a later transfer
+
+An overseas client pays in November and the worker transfers the money to Korea in January. Preserve the service dates, foreign bank credit and Korean transfer confirmation. Ask which dates matter under the residence rules for each year.

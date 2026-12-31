@@ -2,7 +2,7 @@
 title: "Hometax Guide for Foreigners: What You Can Do Online"
 description: "A practical overview of what foreigners can use Hometax for, including filing, certificates, tax payment, refund checks, and records."
 pubDate: 2026-07-05
-updatedDate: 2026-07-05
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-05
 category: "Hometax Guides"
 difficulty: "Beginner"
@@ -23,8 +23,10 @@ faqs:
   - { question: "What can I do on Hometax?", answer: "Common tasks include filing, certificate issuance, payment checks, refund status checks, and reported income review." }
   - { question: "Is Hometax available in English?", answer: "Some information may be available in English, but not every workflow is easy for non-Korean speakers." }
 sources:
-  - { title: "Hometax – Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
-  - { title: "National Tax Service – English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
+  - {"title":"National Tax Service - Requesting Services and Certificates","url":"https://www.nts.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=238887&mi=40009","type":"official"}
+  - {"title":"National Tax Service - Help Desk for Foreign Taxpayers","url":"https://www.nts.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=8328&mi=10795","type":"official"}
+  - {"title":"Hometax – Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
+  - {"title":"National Tax Service – English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
 ---
 
 ### What Hometax is used for
@@ -65,3 +67,7 @@ The hardest part is often access. If your name, phone, registration details, or 
 ### How should foreigners use this guide?
 
 Use this page as a map. Choose the task you need, then follow the more specific procedure. For login issues, read [Hometax Login Problems for Foreigners](/guides/hometax-login-problems-foreigners/).
+
+### Choose the right Hometax task
+
+If a lender wants proof of last year’s income, start with certificate issuance. If you need to know what a client reported, look for payer statements. If you need evidence that a return was accepted, find the submission receipt. Write the target document in Korean before searching so a similar menu does not send you down the wrong path.

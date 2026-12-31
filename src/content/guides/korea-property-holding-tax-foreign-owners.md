@@ -4,7 +4,7 @@ seoTitle: "Korea Property Holding Tax for Foreign Owners"
 thumbnailSuggestion: "16:9 editorial ownership-stage graphic of a foreign homeowner with a Korean apartment, June 1 snapshot calendar, local property-tax notice, and December comprehensive holding-tax notice; navy, teal, and restrained amber; no exact tax rate or flags."
 description: "How foreign owners should review Korea's annual property tax and comprehensive real estate holding tax, including the June 1 ownership date, valuations, notices, and one-home rules."
 pubDate: 2026-08-25
-updatedDate: 2026-08-25
+updatedDate: 2026-12-31
 lastReviewed: 2026-08-25
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -49,3 +49,7 @@ Apply the current year's deductions, ratios, rates, tax-burden cap, and property
 ### Reconcile notices and payment records
 
 Compare each notice with the ownership map, official values, classification, and prior-year position. The NTS 2026 guide lists December 1 through December 15 as the ordinary comprehensive holding-tax payment period. If a notice is missing or appears wrong, raise the issue promptly with the issuing authority and preserve the corrected notice and receipt for a later sale, rental filing, or estate review.
+
+### Identify two similar property bills
+
+A homeowner receives a municipal notice and a national notice naming the same apartment. Record the issuer, tax name, reference and ownership date on each. Ask the issuing offices which assessment each covers before assuming one duplicates the other.

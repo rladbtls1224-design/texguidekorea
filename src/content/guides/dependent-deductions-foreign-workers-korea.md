@@ -2,7 +2,7 @@
 title: "Dependent Deductions for Foreign Workers in Korea"
 description: "What foreign workers should check before claiming dependent-related deductions during Korean year-end settlement or tax filing."
 pubDate: 2026-07-16
-updatedDate: 2026-07-16
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-16
 category: "Year-End Settlement"
 difficulty: "Intermediate"
@@ -23,8 +23,10 @@ faqs:
   - { question: "What documents are needed?", answer: "Family relationship proof and dependent income information are commonly important, but ask payroll for the exact list." }
   - { question: "Should documents be translated?", answer: "Foreign documents may need translation or other verification depending on the employer or tax review." }
 sources:
-  - { title: "National Tax Service - English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax - Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
+  - {"title":"National Tax Service - 2025 Year-End Tax Settlement Manual for Foreigners","url":"https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=10790&nttSn=1347688","type":"official"}
+  - {"title":"NTS — foreign-worker year-end settlement guidance, January 2026 (2025 income year)","url":"https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&nttSn=1347723","type":"official"}
+  - {"title":"National Tax Service - English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax - Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
 ---
 
 ### Why dependent deductions need care
@@ -38,3 +40,15 @@ Before paying for translations or certificates, ask the employer or tax professi
 ### Keep records
 
 Save copies of submitted family documents, translations, and employer responses. These can help if questions come up later.
+
+### Build a dependent evidence file
+
+| Situation | What to check |
+|---|---|
+| Relationship | List the names as written on both the foreign registry and payroll form. Ask how to document spelling differences. |
+| Income | Collect the relevant annual statements and identify currency, period and income type. Check which income measure the annual manual uses. |
+| Support abroad | Match remittance records to the person receiving support. Ask whether payroll needs originals, a translation or additional evidence. |
+
+### Coordinate a claim across siblings
+
+Two siblings both support a parent abroad. Make a shared checklist with the relationship evidence, relevant income year, parent’s income documents and the person proposing to claim the deduction. Before either submits, ask payroll what proof and translations it will accept and whether another family member has already included the parent.

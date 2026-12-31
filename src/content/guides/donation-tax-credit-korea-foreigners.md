@@ -4,7 +4,7 @@ seoTitle: "Korea Donation Tax Credit for Foreigners"
 thumbnailSuggestion: "Donation receipt, heart and verified organization badge beside a tax credit checklist; no charity logos."
 description: "How Korea's donation tax credit works for foreign employees, including eligible organizations, receipt checks, categories, limits, and carryforwards."
 pubDate: 2026-08-05
-updatedDate: 2026-08-05
+updatedDate: 2026-12-31
 lastReviewed: 2026-08-05
 category: "Year-End Settlement"
 difficulty: "Intermediate"
@@ -23,8 +23,8 @@ faqs:
   - { question: "Can religious donations qualify?", answer: "Some donations to qualifying religious organizations may be eligible, but specific ceilings and evidence rules apply." }
   - { question: "Can unused donations carry forward?", answer: "Certain categories may allow carryforward under current law; preserve prior-year schedules and receipts." }
 sources:
-  - { title: "National Tax Service - 2025 Year-End Settlement Resources", url: "https://www.nts.go.kr/english/index.do", type: "official" }
-  - { title: "National Tax Service - Foreigners Year-End Settlement Manual", url: "https://www.nts.go.kr/upload/english/sub/2020%20Year-End%20Tax%20Settlement%20Manual%20for%20Foreigners_English.pdf", type: "official" }
+  - {"title":"National Tax Service - 2025 Year-End Tax Settlement Manual for Foreigners","url":"https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=10790&nttSn=1347688","type":"official"}
+  - {"title":"NTS - Easy Guide for Foreigners' Year-End Tax Settlement 2025 (published January 2026)","url":"https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=10790&nttSn=1347686","type":"official"}
 ---
 
 ### Verify the organization before claiming
@@ -42,3 +42,15 @@ Check Hometax data against paper receipts and any unused donations carried forwa
 ### Coordinate with the employer
 
 Submit evidence by the employer's deadline and retain copies. If the donation was omitted, review whether a later return or correction claim is available.
+
+### Check a donation receipt before payroll submission
+
+| Situation | What to check |
+|---|---|
+| Recipient | Compare the legal name and registration number of the receiving organization with the name printed on the receipt. |
+| Contribution | Identify the donation category, date, amount and donor. Separate any item received in exchange from an unconditional gift. |
+| Electronic record | Match paper and electronic entries using the receipt number. Ask the charity to correct an incorrect donor name before resubmitting. |
+
+### Match a fundraising receipt
+
+A charity event charges ₩80,000 for a ticket and separately accepts a ₩30,000 contribution. Ask the organizer which amount appears on the donation receipt and under whose name. Compare the receipt number with the electronic summary before adding anything manually. Keep the ticket payment separate while checking eligibility.

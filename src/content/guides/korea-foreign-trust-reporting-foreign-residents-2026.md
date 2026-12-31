@@ -4,7 +4,7 @@ seoTitle: "Korea Foreign Trust Reporting Guide (2026)"
 thumbnailSuggestion: "16:9 editorial graphic of an overseas trust document flowing into a Korean June reporting calendar, with a globe, shield, and checklist; navy and teal with one red deadline accent; no flags, logos, or small text."
 description: "A 2026 guide to Korea's new foreign trust reporting rules for foreign residents, including who should review the duty, what information is reported, and how it differs from foreign financial account reporting."
 pubDate: 2026-08-11
-updatedDate: 2026-08-11
+updatedDate: 2026-12-31
 lastReviewed: 2026-08-11
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -49,3 +49,6 @@ Create two schedules. The first should describe the trust, relevant people, juri
 
 The official 2026 notice uses June 30 for the initial individual reporting cycle and explains special timing when a resident becomes a non-resident. Because the regime is new and can involve foreign legal documents, start translation and professional review well before the filing date.
 
+### Map a trust amendment
+
+A beneficiary is added in September while a trustee changes in November. Keep both versions of the deed and make a dated role chart. Ask which roles, reporting dates and documents are relevant to each person before relying on a year-end snapshot.

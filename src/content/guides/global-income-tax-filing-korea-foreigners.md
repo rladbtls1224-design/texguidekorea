@@ -3,7 +3,7 @@ title: "Global Income Tax Filing: Preparation and Submission Checklist"
 seoTitle: "Global Income Tax Filing in Korea: Preparation Checklist"
 description: "Prepare a Korean comprehensive income tax return by reconciling payer records, income and expenses, tax already paid, national and local submissions, and receipts."
 pubDate: 2026-07-05
-updatedDate: 2026-10-26
+updatedDate: 2026-12-31
 lastReviewed: 2026-10-26
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -99,3 +99,7 @@ The NTS [local-income-tax instructions](https://g.nts.go.kr/nts/cm/cntnts/cntnts
 | Reconciliation record | Worksheet, payer statements, and explanations for resolved differences |
 
 A return can be accepted before an amount due has been paid. Likewise, a refund shown on a submitted return is not evidence that it has reached the bank. Use the [refund-status procedure](/procedures/how-to-check-tax-refund-status/) for follow-up and keep any later correction tied to the same income-year folder.
+
+### Check what a draft already includes
+
+A prefilled return lists wages and one freelance payer. A second client traded under a different brand but shares the payer number. Compare gross annual amounts and payment dates before adding an extra line. Keep a copy of the draft and the final accepted submission.

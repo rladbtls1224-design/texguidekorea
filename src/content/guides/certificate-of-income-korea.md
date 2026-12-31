@@ -3,7 +3,7 @@ title: "Certificate of Income in Korea: What Foreigners Need to Know"
 seoTitle: "Certificate of Income in Korea for Foreigners"
 description: "Learn what a Korean certificate of income is, when foreigners may need it, and how it connects to Hometax, visas, and income proof."
 pubDate: 2026-07-05
-updatedDate: 2026-08-29
+updatedDate: 2026-12-31
 lastReviewed: 2026-08-29
 category: "Tax Documents"
 difficulty: "Beginner"
@@ -25,9 +25,11 @@ faqs:
   - { question: "Why is my income missing from the certificate?", answer: "Possible reasons include wrong year selection, reporting timing, payer reporting issues, or income category differences." }
   - { question: "Is this document enough for visa extension?", answer: "It depends on the visa type and requesting office. Confirm the exact document list with official immigration guidance or the office handling your case." }
 sources:
-  - { title: "Hometax – Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
-  - { title: "Government24 – Government Services and Certificates", url: "https://www.gov.kr/", type: "official" }
-  - { title: "National Tax Service – English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
+  - {"title":"Government24 – Certificate of Income: purpose and application","url":"https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12100000021","type":"official"}
+  - {"title":"NTS – National tax certificate application and release periods","url":"https://www.nts.go.kr/taxpayer_advocate/na/ntt/selectNttInfo.do?nttSn=1302741","type":"official"}
+  - {"title":"Hometax – Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
+  - {"title":"Government24 – Government Services and Certificates","url":"https://www.gov.kr/","type":"official"}
+  - {"title":"National Tax Service – English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
 ---
 
 ### What does a certificate of income show?
@@ -74,3 +76,7 @@ If the missing amount affects a deadline, compare the selected period with your 
 ### Where can you get the certificate?
 
 Online and in-person options can change. For the practical issuance sequence, use the separate [step-by-step certificate procedure](/procedures/how-to-get-income-certificate/). If Hometax access fails, start with the [Hometax sign-up guide](/guides/hometax-sign-up-foreigner/) and confirm current alternatives through an official channel. Avoid sending identity or tax documents to unofficial helpers unless you understand the privacy and representation risks.
+
+### When a certificate shows an older year
+
+An employer wants proof for the most recent income year, but the issuance screen only offers an earlier year. Copy the exact certificate name and available period. Ask whether a withholding receipt will be accepted temporarily and when a replacement certificate must arrive. Avoid submitting the older year without explanation.

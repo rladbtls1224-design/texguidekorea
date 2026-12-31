@@ -2,7 +2,7 @@
 title: "Cash Receipt and Credit Card Deductions in Korea for Foreigners"
 description: "A guide to cash receipts, credit card spending, and year-end settlement deduction checks for foreign workers in Korea."
 pubDate: 2026-07-15
-updatedDate: 2026-07-15
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-15
 category: "Year-End Settlement"
 difficulty: "Beginner"
@@ -23,8 +23,10 @@ faqs:
   - { question: "Where do I check spending data?", answer: "Hometax year-end settlement services are commonly used, but screens and menus can change." }
   - { question: "Should I submit receipts manually?", answer: "Ask your employer. Some data may be available electronically, while missing items may need separate proof." }
 sources:
-  - { title: "National Tax Service - English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax - Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
+  - {"title":"Restriction of Special Taxation Act, Article 126-2 — card spending","url":"https://www.law.go.kr/법령/조세특례제한법/제126조의2","type":"official"}
+  - {"title":"National Tax Service - 2025 Year-End Tax Settlement Manual for Foreigners","url":"https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=10790&nttSn=1347688","type":"official"}
+  - {"title":"National Tax Service - English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax - Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
 ---
 
 ### Why spending records matter
@@ -38,3 +40,15 @@ If cash receipt records are tied to the wrong phone number, old registration det
 ### Ask payroll
 
 Employers often give a submission guide. Follow that guide and keep copies of any records you submit.
+
+### Where to look for missing spending
+
+| Situation | What to check |
+|---|---|
+| Cash receipt missing from the annual summary | Check the identifier used at purchase and the merchant’s receipt approval number. Ask the merchant to confirm issuance. |
+| Family member’s card | Identify the cardholder and check eligibility with payroll before assigning the purchase to a family member. |
+| Reimbursed work purchase | Attach the employer reimbursement record and flag it for separate treatment before including any personal spending totals. |
+
+### Spot a duplicated purchase
+
+A ₩120,000 purchase appears in a card statement and again in a merchant receipt folder. Use the transaction date, merchant and approval number to match the entries. If a ₩20,000 partial cancellation follows, attach it to the original purchase. The remaining spend is ₩100,000 before any eligibility calculation. Ask payroll to check discrepancies in the annual summary.

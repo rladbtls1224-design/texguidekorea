@@ -2,7 +2,7 @@
 title: "Korea 3.3% Tax Refund for English Teachers"
 description: "A guide for English teachers in Korea who had 3.3% tax withheld and want to understand refund checks, filing, and records."
 pubDate: 2026-07-05
-updatedDate: 2026-07-05
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-05
 category: "3.3% Freelancer Tax"
 difficulty: "Beginner"
@@ -24,8 +24,10 @@ faqs:
   - { question: "Do I need Hometax to check this?", answer: "Hometax is commonly used to check reported income, file, and review refund status, but login access can be a practical hurdle." }
   - { question: "Should I file if I had several tutoring clients?", answer: "Multiple payers can make filing more important to review. Check all records and ask a qualified professional if unsure." }
 sources:
-  - { title: "National Tax Service – English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax – Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
+  - {"title":"NTS - Prefilled refund filing: 3% national and 0.3% local withholding explained","url":"https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239072&mi=41095","type":"official"}
+  - {"title":"NTS - Withholding tax rates, including resident business income","url":"https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7703&mi=2415","type":"official"}
+  - {"title":"National Tax Service – English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax – Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
 ---
 
 ### Why English teachers see 3.3% withholding
@@ -68,3 +70,9 @@ Make a list of all teaching income for the year. Include the payer name, amount 
 ### How should teachers proceed?
 
 Start with the [3.3% freelancer tax guide](/guides/freelancer-3-3-tax-refund-korea/). If filing appears relevant, use the [Hometax income tax procedure](/procedures/how-to-file-income-tax-on-hometax/) as a navigation map. If you are unsure whether your work type was permitted under your visa, check official immigration guidance before making assumptions.
+
+For the calculation behind this example, try the [payment calculator](/guides/freelancer-3-3-tax-refund-korea/#payment-check). For a school wage adjustment, follow the [E-2 payroll refund guide](/guides/korea-tax-refund-e2-teachers/).
+
+### A teaching fee lands short
+
+A workshop agreement shows ₩500,000 and the teacher receives ₩483,500. The ₩16,500 difference matches 3.3%. Ask the organizer for the reported income category and withholding statement. If the teacher also earns a school salary, keep the workshop fee beside a separate wage record. A matching percentage alone cannot determine employment status or a refund.

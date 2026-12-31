@@ -4,7 +4,7 @@ seoTitle: "Expat Allowances and Reimbursements Tax in Korea"
 thumbnailSuggestion: "16:9 expat compensation package separated into salary, housing, school fees, home leave, business travel, and documented reimbursement, with taxable and non-taxable review lanes; navy and teal corporate editorial illustration, no currency figures."
 description: "How foreign employees in Korea should review housing, school, relocation, home-leave, per diem, tax, and business-expense payments in their taxable compensation."
 pubDate: 2026-10-03
-updatedDate: 2026-10-03
+updatedDate: 2026-12-31
 lastReviewed: 2026-10-03
 category: "Year-End Settlement"
 difficulty: "Intermediate"
@@ -24,10 +24,10 @@ faqs:
   - { question: "Is a per diem non-taxable if it is within company policy?", answer: "A policy helps but is not conclusive. The trip must have a business purpose, the amount and method must be supportable, and the payment must fit the applicable actual-expense treatment." }
   - { question: "Do benefits paid by the foreign head office belong in Korean compensation?", answer: "They may. Benefits attributable to duties performed in Korea should be included in the cross-border payroll review even when paid outside Korea." }
 sources:
-  - { title: "National Tax Service - Individual Income Tax and Benefit Guide for Foreigners 2026", url: "https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?nttSn=1350804", type: "official" }
-  - { title: "National Tax Service - 2025 Year-End Tax Settlement Manual for Foreigners", url: "https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=10790&nttSn=1347688", type: "official" }
-  - { title: "National Tax Service - Expatriate Overseas Allowances FAQ", url: "https://i.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=10796&nttSn=1605", type: "official" }
-  - { title: "Easy Law - Tax Benefits for Foreign Nationals", url: "https://m.easylaw.go.kr/MOM/SubCsmOvRetrieve.laf?ccfNo=1&cciNo=1&cnpClsNo=1&csmSeq=2497&langCd=700101", type: "official" }
+  - {"title":"National Tax Service - Individual Income Tax and Benefit Guide for Foreigners 2026","url":"https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?nttSn=1350804","type":"official"}
+  - {"title":"National Tax Service - 2025 Year-End Tax Settlement Manual for Foreigners","url":"https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=10790&nttSn=1347688","type":"official"}
+  - {"title":"National Tax Service - Expatriate Overseas Allowances FAQ","url":"https://i.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=10796&nttSn=1605","type":"official"}
+  - {"title":"Restriction of Special Taxation Act, Article 18-2 — foreign workers","url":"https://www.law.go.kr/법령/조세특례제한법/제18조의2","type":"official"}
 ---
 
 ### Build an item-by-item benefit inventory
@@ -56,3 +56,7 @@ An overseas payment can still relate to Korean work. Combine home- and host-coun
 ### Compare tax methods using total compensation
 
 A foreign employee considering the special flat-tax method should model the entire package. That method generally changes access to exclusions, deductions, reductions, and credits. Compare the result for the current year instead of assuming the lower-looking headline rate is always better.
+
+### Reconcile a travel advance
+
+An employee receives ₩500,000 for a trip, submits ₩430,000 in receipts and returns ₩70,000. Attach the repayment confirmation to the expense report. If payroll also lists ₩500,000 as an allowance, ask which entry clears the advance.

@@ -2,7 +2,7 @@
 title: "Leaving Korea Tax Checklist for Foreigners"
 description: "Before leaving Korea, check tax filing, refunds, Hometax access, payment records, pension, health insurance, and documents you may need later."
 pubDate: 2026-07-08
-updatedDate: 2026-07-08
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-08
 category: "Tax Documents"
 difficulty: "Beginner"
@@ -24,10 +24,12 @@ faqs:
   - { question: "Can I handle Korean tax from abroad?", answer: "Sometimes, but access, authentication, payment, and document issuance can be harder. Prepare before leaving if possible." }
   - { question: "Is a tax refund the same as pension refund?", answer: "No. Income tax refunds, national pension lump-sum refunds, and health insurance adjustments are different issues." }
 sources:
-  - { title: "National Tax Service - English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax - Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
-  - { title: "Wetax - Local Tax Services", url: "https://www.wetax.go.kr/", type: "official" }
-  - { title: "Hi Korea - Immigration and Visa Information", url: "https://www.hikorea.go.kr/", type: "official" }
+  - {"title":"NTS - Wage income: year-end settlement timing and calculation","url":"https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7870&mi=6591","type":"official"}
+  - {"title":"National Tax Service - Requesting Services and Certificates","url":"https://www.nts.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=238887&mi=40009","type":"official"}
+  - {"title":"National Tax Service - English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax - Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
+  - {"title":"Wetax - Local Tax Services","url":"https://www.wetax.go.kr/","type":"official"}
+  - {"title":"Hi Korea - Immigration and Visa Information","url":"https://www.hikorea.go.kr/","type":"official"}
 ---
 
 ### Why tax planning matters before departure
@@ -82,3 +84,7 @@ If you already left, start by checking whether you can still access Hometax. The
 ### Final pre-departure habit
 
 Make a simple folder with PDF copies of income certificates, tax payment certificates, withholding receipts, filing results, and payment confirmations. Add your employer and payer contacts. That folder can save hours later if a bank, immigration office, tax office, or future employer asks for Korean records.
+
+### Test access before departure
+
+A worker plans to cancel a Korean mobile number on Friday. Earlier in the week, sign in to the filing service, obtain the required receipts and verify how future notices will arrive. Agree on a secure contact method with payroll for any later corrections.

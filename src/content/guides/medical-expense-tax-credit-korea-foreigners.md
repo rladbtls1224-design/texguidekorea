@@ -4,7 +4,7 @@ seoTitle: "Korea Medical Expense Tax Credit for Foreigners"
 thumbnailSuggestion: "Hospital receipt, pharmacy bag, calculator, and year-end settlement checklist in a clean navy and teal editorial style."
 description: "A practical guide to Korea's medical expense tax credit for foreign employees, including eligible family costs, missing Hometax data, thresholds, and records."
 pubDate: 2026-08-03
-updatedDate: 2026-08-03
+updatedDate: 2026-12-31
 lastReviewed: 2026-08-03
 category: "Year-End Settlement"
 difficulty: "Intermediate"
@@ -23,8 +23,8 @@ faqs:
   - { question: "What if an expense is missing from Hometax?", answer: "Request supporting evidence from the medical provider and ask the employer how to enter additional eligible data." }
   - { question: "Can I claim reimbursed expenses?", answer: "Amounts reimbursed by insurance or another party generally require adjustment and should not be claimed twice." }
 sources:
-  - { title: "National Tax Service - 2025 Year-End Settlement Resources", url: "https://www.nts.go.kr/english/index.do", type: "official" }
-  - { title: "National Tax Service - Foreigners Year-End Settlement Manual", url: "https://www.nts.go.kr/upload/english/sub/2020%20Year-End%20Tax%20Settlement%20Manual%20for%20Foreigners_English.pdf", type: "official" }
+  - {"title":"National Tax Service - 2025 Year-End Tax Settlement Manual for Foreigners","url":"https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=10790&nttSn=1347688","type":"official"}
+  - {"title":"NTS - Easy Guide for Foreigners' Year-End Tax Settlement 2025 (published January 2026)","url":"https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=10790&nttSn=1347686","type":"official"}
 ---
 
 ### Check the tax method first
@@ -42,3 +42,7 @@ Simplified-service data is a starting point, not proof that every displayed item
 ### Preserve the calculation
 
 Keep the employer submission, receipts, reimbursement evidence, and a short worksheet explaining the amount claimed. This helps if the employer requests clarification or the deduction is reviewed later.
+
+### Reconcile a reimbursement
+
+A patient pays ₩400,000 and later receives ₩150,000 from private insurance. Link both records to the same treatment date. The household cash cost is ₩250,000. Check the relevant year's credit rules before treating that amount as eligible.

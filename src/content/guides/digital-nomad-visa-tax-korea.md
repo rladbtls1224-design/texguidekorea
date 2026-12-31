@@ -4,7 +4,7 @@ seoTitle: "Digital Nomad Visa Tax in Korea (2026)"
 thumbnailSuggestion: "16:9 editorial illustration of a remote worker in Korea with a laptop, passport, Korean skyline, and tax checklist; navy, teal, and warm red; no tiny text."
 description: "A practical 2026 tax guide for Korea digital nomad visa holders, including tax residency, foreign salary, treaties, and records to keep."
 pubDate: 2026-07-27
-updatedDate: 2026-07-27
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-27
 category: "Visa & Tax"
 difficulty: "Intermediate"
@@ -50,3 +50,6 @@ If two countries may treat you as resident or tax the same salary, review the ap
 
 Keep a travel-day calendar, Korean address history, employment contract, pay statements, bank records, and proof of foreign tax. Revisit the position before a long-stay milestone, a major remittance, a contract change, or the May filing season.
 
+### Map a mixed travel month
+
+A remote worker spends ten working days in Seoul, five in Tokyo and the rest of the month on leave. Mark work and leave separately on a calendar beside border crossings and the employment contract. Ask which dates matter for source and which for residence.

@@ -2,7 +2,7 @@
 title: "Korea Flat Tax Rate for Foreign Workers"
 description: "A cautious guide to Korea's flat tax option for some foreign workers, including eligibility checks, tradeoffs, and professional review."
 pubDate: 2026-07-04
-updatedDate: 2026-07-04
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-05
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -23,8 +23,10 @@ faqs:
   - { question: "Can I decide after filing?", answer: "Timing and process rules may apply, so check before relying on a later choice." }
   - { question: "Should my employer decide for me?", answer: "Employers can explain payroll process, but the personal tax effect should be reviewed carefully." }
 sources:
-  - { title: "National Tax Service – English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax – Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
+  - {"title":"Restriction of Special Taxation Act, Article 18-2 — foreign workers","url":"https://www.law.go.kr/법령/조세특례제한법/제18조의2","type":"official"}
+  - {"title":"NTS — foreign-worker year-end settlement guidance, January 2026 (2025 income year)","url":"https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&nttSn=1347723","type":"official"}
+  - {"title":"National Tax Service – English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax – Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
 ---
 
 ### What is the flat tax option?
@@ -73,3 +75,7 @@ Ask your employer or tax professional what information is needed to compare regu
 Ask for help before choosing if the amount is significant, if you have multiple income sources, if you changed jobs, or if you are unsure whether your employer's explanation covers your personal situation. Avoid advice that says you should always choose the flat tax rate. That kind of certainty is not appropriate for tax decisions.
 
 For background, read [Korea Tax Residency Rules for Foreigners](/guides/korea-tax-residency-foreigners/) and [Year-End Tax Settlement in Korea for Foreign Workers](/guides/year-end-tax-settlement-foreigners/).
+
+### Compare two payroll simulations
+
+Ask payroll to run both methods for the same employment period and compensation package. On separate rows list taxable pay, excluded allowances, deductions, credits, national tax and local tax. Compare the total annual charge before subtracting prior withholding. A larger projected refund can simply reflect higher amounts already withheld.

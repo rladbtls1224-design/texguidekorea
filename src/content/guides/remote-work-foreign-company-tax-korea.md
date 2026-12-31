@@ -4,7 +4,7 @@ seoTitle: "Remote Work in Korea for a Foreign Company"
 thumbnailSuggestion: "Split-screen remote worker, overseas employer building, Korea location pin, and payroll and tax arrows."
 description: "How remote work from Korea for an overseas employer can affect tax residency, Korean-source salary, payroll, treaties, foreign tax credits, and records."
 pubDate: 2026-07-28
-updatedDate: 2026-07-28
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-28
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -27,7 +27,7 @@ faqs:
 sources:
   - { title: "National Tax Service - Tax Residency FAQ", url: "https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=11742&nttSn=1643", type: "official" }
   - { title: "National Tax Service - Overseas Income From a Foreign Company", url: "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=8340&mi=6720", type: "official" }
-  - { title: "National Tax Service - Tax Treaties", url: "https://www.nts.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=8812&mi=20264", type: "official" }
+  - { title: "National Tax Service - Tax Treaties", url: "https://nts.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=8810&mi=20251", type: "official" }
 ---
 
 ### Map the arrangement before calculating tax
@@ -47,3 +47,7 @@ Employment articles often consider residence, work location, length of presence,
 ### Include employer-side risk
 
 Long-term or business-critical work from Korea can raise payroll, withholding, labor, social insurance, and permanent-establishment questions for the employer. Obtain written approval and coordinated advice before assuming the arrangement affects only the employee's personal return.
+
+### Mark work locations on a payslip calendar
+
+A remote employee spends three weeks working in Korea and one week visiting headquarters. Record travel dates, workdays and leave beside the payroll period. Ask the employer how the location split was reflected in its reporting.

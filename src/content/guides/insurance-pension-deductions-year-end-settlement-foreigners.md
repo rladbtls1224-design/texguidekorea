@@ -2,7 +2,7 @@
 title: "Insurance and Pension Deductions in Korea for Foreign Workers"
 description: "How foreign workers should understand insurance, pension, and deduction records during Korean year-end settlement."
 pubDate: 2026-07-16
-updatedDate: 2026-07-16
+updatedDate: 2026-12-31
 lastReviewed: 2026-07-16
 category: "Year-End Settlement"
 difficulty: "Beginner"
@@ -23,10 +23,12 @@ faqs:
   - { question: "Is pension refund part of tax refund?", answer: "No. Pension refund and income tax refund follow different systems." }
   - { question: "Where should I check records?", answer: "Use employer payroll records, Hometax for tax data, and relevant pension or insurance official services." }
 sources:
-  - { title: "National Tax Service - English Website", url: "https://www.nts.go.kr/english/main.do", type: "official" }
-  - { title: "Hometax - Online Tax Filing and Certificates", url: "https://www.hometax.go.kr/", type: "official" }
-  - { title: "National Pension Service", url: "https://www.nps.or.kr/", type: "official" }
-  - { title: "National Health Insurance Service", url: "https://www.nhis.or.kr/", type: "official" }
+  - {"title":"National Tax Service - 2025 Year-End Tax Settlement Manual for Foreigners","url":"https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=10790&nttSn=1347688","type":"official"}
+  - {"title":"NTS — foreign-worker year-end settlement guidance, January 2026 (2025 income year)","url":"https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&nttSn=1347723","type":"official"}
+  - {"title":"National Tax Service - English Website","url":"https://www.nts.go.kr/english/main.do","type":"official"}
+  - {"title":"Hometax - Online Tax Filing and Certificates","url":"https://www.hometax.go.kr/","type":"official"}
+  - {"title":"National Pension Service","url":"https://www.nps.or.kr/","type":"official"}
+  - {"title":"National Health Insurance Service","url":"https://www.nhis.or.kr/","type":"official"}
 ---
 
 ### Separate tax from social insurance
@@ -40,3 +42,15 @@ Check what data appears in Hometax and what your employer requests. If a deducti
 ### Before leaving Korea
 
 Keep tax, pension, and insurance records in separate folders. Each system has different rules and contact channels.
+
+### Separate three payroll records
+
+| Situation | What to check |
+|---|---|
+| 국민연금 | Compare the employee’s pension deductions with the contribution statement and investigate missing employment months. |
+| 건강보험 | Find annual reconciliation amounts and check which payroll period absorbed the adjustment. |
+| Private policy | Identify the policyholder, insured person and premium payer before checking a separate insurance credit. Avoid grouping it with payroll contributions. |
+
+### Reconcile an insurance adjustment
+
+A March payslip includes a retroactive premium adjustment. Copy the original deduction and adjustment into separate rows and compare them with the annual contribution certificate. Ask payroll whether the certificate already reflects the change. Keep employee contributions separate from any amount the employer paid on its own account.

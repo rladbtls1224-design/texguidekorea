@@ -4,7 +4,7 @@ seoTitle: "Korea Foreign Engineer Tax Reduction Guide (2026)"
 thumbnailSuggestion: "16:9 professional editorial graphic of a foreign engineer entering a Korean R&D workplace, with qualification documents, a 50% tax-reduction shield, a ten-year timeline, and a December 31, 2026 start-date marker; no corporate logos or dense text."
 description: "A 2026 guide to Korea's foreign engineer income tax reduction, including the statutory engineer test, first-service deadline, ten-year period, payroll application, and records."
 pubDate: 2026-08-25
-updatedDate: 2026-08-25
+updatedDate: 2026-12-31
 lastReviewed: 2026-08-25
 category: "Year-End Settlement"
 difficulty: "Intermediate"
@@ -49,3 +49,7 @@ The ordinary progressive method can use eligible deductions, credits, and reduct
 ### File and preserve the evidence
 
 The NTS execution standards describe an application deadline tied to the month after service begins. Payroll should confirm the current form, submission date, competent tax office, and how the reduction appears on monthly and annual records. Keep the full qualification file for later year-end settlement, job changes, corrections, or an NTS review.
+
+### Document a move between projects
+
+An engineer moves from laboratory work to sales midway through a contract. Keep dated job descriptions, project assignment letters and payroll periods. Ask which duties and employer conditions support the reduction and whether the change requires an updated application.

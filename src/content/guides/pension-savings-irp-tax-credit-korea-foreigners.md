@@ -4,7 +4,7 @@ seoTitle: "Korea Pension Savings and IRP Tax Credit"
 thumbnailSuggestion: "Pension jar and IRP folder feeding into a year-end tax credit calculator, with a long-term timeline."
 description: "A guide for foreign workers considering Korea's pension savings and IRP tax credit, including year-end settlement, contribution records, and withdrawal tradeoffs."
 pubDate: 2026-08-05
-updatedDate: 2026-08-05
+updatedDate: 2026-12-31
 lastReviewed: 2026-08-05
 category: "Year-End Settlement"
 difficulty: "Intermediate"
@@ -23,8 +23,8 @@ faqs:
   - { question: "Can a foreigner claim the pension account credit?", answer: "Eligible foreign residents using ordinary progressive taxation may qualify under the same account, contribution, and annual-limit rules." }
   - { question: "What happens if I withdraw early?", answer: "Non-pension or early withdrawal can trigger tax and product consequences, so check the current rules before contributing." }
 sources:
-  - { title: "National Tax Service - 2025 Year-End Settlement Resources", url: "https://www.nts.go.kr/english/index.do", type: "official" }
-  - { title: "National Tax Service - Foreigners Year-End Settlement Manual", url: "https://www.nts.go.kr/upload/english/sub/2020%20Year-End%20Tax%20Settlement%20Manual%20for%20Foreigners_English.pdf", type: "official" }
+  - {"title":"NTS — Pension account contributions and exclusions (Korean)","url":"https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875&mi=6608","type":"official"}
+  - {"title":"National Tax Service - 2025 Year-End Tax Settlement Manual for Foreigners","url":"https://www.nts.go.kr/english/na/ntt/selectNttInfo.do?mi=10790&nttSn=1347688","type":"official"}
 ---
 
 ### Identify the account
@@ -42,3 +42,15 @@ Model both the year-end credit and the tax treatment of future pension payments 
 ### Reconcile the certificate
 
 Match the financial institution's contribution certificate to Hometax and the employer submission. Resolve returned contributions or late deposits before claiming the credit.
+
+### Read the provider’s contribution certificate
+
+| Situation | What to check |
+|---|---|
+| Personal contribution | Check the deposit date, account type and account holder against the annual statement. |
+| Employer-funded amount | Ask the provider to identify employer deposits separately from voluntary personal payments. |
+| Reversal or cancellation | Keep both transaction references and request an updated annual total before comparing contributions with the applicable credit ceiling. |
+
+### Track contributions separately from transfers
+
+A saver moves ₩5 million between retirement accounts and adds ₩1 million of new cash. Obtain statements from both providers identifying the rollover and new contribution. Match the annual certificate to those records and ask how each entry is classified before applying a credit limit.

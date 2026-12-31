@@ -5,7 +5,7 @@
   "thumbnailSuggestion": "1200x630 navy and teal editorial illustration showing a laptop and camera beside a multi-year asset ledger. Headline EQUIPMENT TAX.",
   "description": "Learn when Korean freelancers can expense equipment immediately, how to record depreciation, and what to keep when an asset is sold.",
   "pubDate": "2026-12-04",
-  "updatedDate": "2026-12-04",
+  "updatedDate": "2026-12-31",
   "lastReviewed": "2026-12-04",
   "category": "Income Tax",
   "difficulty": "Intermediate",
@@ -140,3 +140,7 @@ The NTS simplified ledger tracks changes in business assets as well as income an
 Record repairs and upgrades separately. Spending that extends an asset's useful life or materially raises its value may be capital expenditure, subject to the repair rules and exceptions in Article 67. [Capital expenditure and repairs, Article 67](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032961405).
 
 For a sale or trade-in, retain the disposal date, proceeds or credit, and remaining book value. Article 19 includes proceeds from qualifying business asset disposals in business income for taxpayers subject to double-entry bookkeeping. Check the treatment of the specific asset and any separate VAT question before filing. [Business income, Article 19](https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033244001).
+
+### Separate installation from ongoing support
+
+An invoice includes a workstation, setup and a one-year support plan. Request prices for each item and record when the workstation became usable. Keep the service period visible so an adviser can distinguish acquisition costs from recurring support.

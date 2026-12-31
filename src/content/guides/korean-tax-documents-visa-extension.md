@@ -3,7 +3,7 @@ title: "Visa Tax Document Checklist: Fixing Missing or Wrong Records"
 seoTitle: "Visa Tax Documents: Missing Income, Wrong Year & Names"
 description: "Check a Korean visa tax-document packet for the wrong income year, unavailable certificates, name mismatches, missing payer records, and print or validity problems."
 pubDate: 2026-07-05
-updatedDate: 2026-10-26
+updatedDate: 2026-12-31
 lastReviewed: 2026-10-26
 category: "Tax Documents"
 difficulty: "Beginner"
@@ -90,3 +90,7 @@ Use filenames such as `income-certificate-2025-issued-2026-10-26` to distinguish
 For an income record or certificate issuance issue, take the error message, relevant year, payer statement, and filing receipt to the tax office. [Government24's income-certificate instructions](https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12100000021) describe identification and representative requirements; an online application cannot be made by a representative.
 
 For whether an alternative is accepted, or whether a year, format, or deadline fits the visa application, use the handling immigration office or [Hi Korea's 1345 service](https://www.hikorea.go.kr/Main.pt?locale=en). Keep a note of the date and specific question. A tax-office explanation of issuance and an immigration decision on acceptance answer different parts of the problem.
+
+### Check a rejected document packet
+
+An office returns a certificate despite the correct income year. Compare the name spelling, issue date, verification code visibility and whether the file is an original or a cropped image. Ask which specific field failed before ordering another copy.

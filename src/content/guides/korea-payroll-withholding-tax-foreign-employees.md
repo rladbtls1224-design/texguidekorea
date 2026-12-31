@@ -4,7 +4,7 @@ seoTitle: "Korea Payroll Withholding Tax for Foreign Employees"
 thumbnailSuggestion: "16:9 clean payslip explainer showing gross salary flowing through Korean income-tax withholding, local income tax, and year-end reconciliation for a foreign employee; use calculator, payroll statement, and refund-or-payment arrows; no exact salary or logos."
 description: "How monthly Korean payroll tax withholding works for foreign employees, including the simplified table, 80% or 120% choice, local income tax, flat-tax withholding, and year-end settlement."
 pubDate: 2026-08-27
-updatedDate: 2026-08-27
+updatedDate: 2026-12-31
 lastReviewed: 2026-08-27
 category: "Year-End Settlement"
 difficulty: "Beginner"
@@ -49,3 +49,7 @@ Foreign-worker flat-tax withholding is not the same as choosing 120% of the ordi
 ### Reconcile at year-end and after job changes
 
 At year-end settlement, compare final annual national and local income tax with the amounts withheld each month. If you changed jobs, give the new employer the prior-employer withholding receipt so both salary records can be combined where required. Keep the final annual receipt because it is the key record for refunds, later May filing, visa income proof, and corrections.
+
+### Explain a lower bonus deposit
+
+A bonus month includes base pay, a performance award and an insurance adjustment. Compare each deduction with a normal month. Ask payroll for the withholding calculation on the bonus before attributing the entire change in take-home pay to tax.

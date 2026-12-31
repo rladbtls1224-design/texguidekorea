@@ -4,7 +4,7 @@ seoTitle: "Korea Tax Audit Preparation Guide for Foreigners"
 thumbnailSuggestion: "Calm document-review desk with notice letter, timeline, records archive, and adviser checklist; avoid alarmist imagery."
 description: "How foreign individuals and small business owners can respond to a Korean tax inquiry or audit by preserving deadlines, records, translations, and explanations."
 pubDate: 2026-08-10
-updatedDate: 2026-08-10
+updatedDate: 2026-12-31
 lastReviewed: 2026-08-10
 category: "Income Tax"
 difficulty: "Intermediate"
@@ -42,3 +42,15 @@ Tie filed revenue, withholding, expenses, VAT, assets, overseas income, and bank
 ### Manage communication
 
 Keep a log of calls, submissions, deadlines, and questions. Provide indexed files and concise explanations, request written clarification when scope is unclear, and seek qualified representation when risk is significant.
+
+### Turn a document request into an action list
+
+| Situation | What to check |
+|---|---|
+| Scope | Copy the tax type, years, affected transactions and exact wording of each question from the notice. |
+| Gaps | Record who holds the original, when a duplicate was requested and whether the officer will accept substitute evidence. |
+| Delivery | Confirm the secure submission channel, deadline and reference number with the office. Keep a receipt and a versioned index for follow-up questions. |
+
+### Build a response index
+
+An office asks for evidence supporting five expense entries. Number them in the order requested. For each one, list the ledger reference, invoice, bank entry and explanation of business purpose. Flag any missing item and ask the named officer how to supply it securely. Keep a dated copy of what was delivered.
